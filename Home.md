@@ -72,7 +72,7 @@ Kết quả nghiên cứu sẽ được sử dụng để đánh giá, điều c
 
 ## 7. Tài liệu dự án (Project Documentation)
 
-1. [[Project Direction & Mobile Rationale](https://chatgpt.com/g/g-p-6ac8b07ce2408191b7b25c99374c93af-mobileapp-campusbite/c/Project-Direction-&-Mobile-Rationale)](Project-Direction-&-Mobile-Rationale)
+1. [[Project Direction & Mobile Rationale](https://github.com/campusbite-team/CampusBite/wiki/Project-Direction-&-Mobile-Rationale)](Project-Direction-&-Mobile-Rationale)
 2. [[Critical Assumptions & Evidence Plan](https://chatgpt.com/g/g-p-6ac8b07ce2408191b7b25c99374c93af-mobileapp-campusbite/c/Critical-Assumptions-&-Evidence-Plan)](Critical-Assumptions-&-Evidence-Plan)
 3. [[User & Market Research](https://chatgpt.com/g/g-p-6ac8b07ce2408191b7b25c99374c93af-mobileapp-campusbite/c/User-&-Market-Research)](User-&-Market-Research)
 4. [[Existing Solutions & Alternatives](https://chatgpt.com/g/g-p-6ac8b07ce2408191b7b25c99374c93af-mobileapp-campusbite/c/Existing-Solutions-&-Alternatives)](Existing-Solutions-&-Alternatives)
