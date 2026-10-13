@@ -1,181 +1,131 @@
+
 # 06 - Business Canvas
 
 ## 1. Overview
 
-CampusBite là nền tảng đặt món ăn hướng đến sinh viên và các cửa hàng địa phương quanh khu vực Làng Đại học.
+Business Canvas được sử dụng để mô tả mô hình kinh doanh dự kiến của CampusBite, từ giá trị dành cho sinh viên và cửa hàng đến cách tiếp cận người dùng, cấu trúc chi phí và nguồn doanh thu.
 
-Dự án tập trung vào hai nhóm người dùng chính:
-- **Sinh viên:** Tìm kiếm cửa hàng, xem thực đơn, đặt món và theo dõi trạng thái đơn hàng.
-- **Cửa hàng:** Tiếp nhận, xác nhận và cập nhật trạng thái đơn hàng trong một quy trình tập trung.
-
-Business Canvas được sử dụng để mô tả vấn đề, giải pháp, giá trị đề xuất, khách hàng mục tiêu, lợi thế cạnh tranh, chỉ số đánh giá, kênh tiếp cận, chi phí và nguồn doanh thu dự kiến.
-
-**Trạng thái:** Bản Canvas ban đầu, cần được cập nhật sau khi nhóm hoàn thành nghiên cứu người dùng và kiểm chứng mô hình kinh doanh.
+Ở giai đoạn hiện tại, Canvas thể hiện **mô hình mà nhóm đề xuất và cần kiểm chứng**, không phải một mô hình đã được xác nhận bằng dữ liệu thực tế.
 
 ## 2. Business Canvas
 
-### 2.1. Problem
+![Business Canvas - CampusBite](https://github.com/user-attachments/assets/0109a7fd-a4c0-4c51-b47d-731a60a47a0b)
 
-**Đối với cửa hàng:**
-- Đơn hàng nhận qua nhiều kênh như Facebook và Zalo có thể khó tổng hợp.
-- Có nguy cơ bỏ sót hoặc nhầm thông tin đơn hàng khi xử lý thủ công.
-- Việc tổng hợp và đối soát đơn có thể tốn thời gian.
+## 3. Business Model Logic
 
-**Đối với sinh viên:**
-- Có thể mất thời gian tìm kiếm thực đơn và thông tin của các cửa hàng địa phương.
-- Quy trình đặt món qua tin nhắn hoặc gọi điện có thể chưa thống nhất giữa các cửa hàng.
-- Sinh viên cần cân nhắc giá món ăn, chi phí phát sinh và sự thuận tiện khi nhận món.
+### 3.1. Mô hình hai phía: Cửa hàng và sinh viên
 
-**Cần xác minh:** Mức độ phổ biến và mức độ nghiêm trọng của những vấn đề trên thông qua khảo sát sinh viên và phỏng vấn cửa hàng.
+CampusBite cần tạo ra giá trị cho cả cửa hàng và sinh viên. Hai nhóm này có mối quan hệ phụ thuộc lẫn nhau:
 
-### 2.2. Solution
+- Cửa hàng cung cấp thực đơn, tiếp nhận đơn và xử lý việc giao hoặc nhận món.
+- Sinh viên tạo ra nhu cầu đặt món và là nguồn đơn hàng cho các cửa hàng.
+- CampusBite đóng vai trò kết nối hai nhóm thông qua một quy trình đặt món và quản lý trạng thái đơn hàng thống nhất.
 
-**Đối với cửa hàng:**
-- Cung cấp giao diện tập trung để tiếp nhận và quản lý đơn hàng.
-- Hỗ trợ xác nhận đơn và cập nhật trạng thái xử lý.
-- Chuẩn hóa thông tin về các điểm giao hoặc nhận món.
+Giá trị của nền tảng không chỉ nằm ở việc giúp sinh viên tìm và đặt món, mà còn ở khả năng hỗ trợ cửa hàng tổ chức quy trình nhận đơn. Đây là điểm quan trọng vì cửa hàng vừa là bên cung cấp dịch vụ, vừa là nhóm khách hàng dự kiến trả phí cho CampusBite.
 
-**Đối với sinh viên:**
-- Tập hợp thông tin cửa hàng và thực đơn trên một nền tảng.
-- Hỗ trợ đặt món và lựa chọn điểm nhận.
-- Hiển thị trạng thái đơn hàng để người dùng theo dõi tiến trình xử lý.
+Tuy nhiên, mô hình này có một thách thức: nếu chưa có đủ cửa hàng, sinh viên sẽ có ít lựa chọn; ngược lại, nếu chưa có đủ sinh viên đặt món, cửa hàng sẽ khó nhận thấy lợi ích khi sử dụng nền tảng.
 
-Các chức năng trên là giải pháp dự kiến. Phạm vi triển khai cuối cùng sẽ phụ thuộc vào kết quả nghiên cứu và giới hạn của MVP.
+Do đó, nhóm cần kiểm chứng nhu cầu của cả hai phía và xây dựng thử nghiệm trong một phạm vi địa lý nhỏ trước khi xem xét mở rộng.
 
-### 2.3. Value
+### 3.2. Lý do lựa chọn mô hình siêu cục bộ
 
-**Giá trị dành cho cửa hàng:**
-- Hỗ trợ tổ chức đơn hàng rõ ràng hơn.
-- Giảm thao tác quản lý thủ công nếu quy trình được thiết kế phù hợp.
-- Giúp việc theo dõi và tổng hợp đơn thuận tiện hơn.
+CampusBite định hướng phục vụ sinh viên và các cửa hàng quanh Làng Đại học thay vì cạnh tranh trực tiếp trên phạm vi rộng với những nền tảng giao đồ ăn hiện có.
 
-**Giá trị dành cho sinh viên:**
-- Dễ tìm kiếm và xem thực đơn của các cửa hàng trong khu vực mục tiêu.
-- Có quy trình đặt món và theo dõi trạng thái đơn thống nhất.
-- Có thêm lựa chọn nhận món phù hợp với lịch học và vị trí của mình.
+Phạm vi tập trung này có thể mang lại một số lợi ích:
 
-**Giả thuyết giá trị:** CampusBite có thể giúp sinh viên đặt món thuận tiện với mức chi phí phù hợp, đồng thời giúp cửa hàng quản lý đơn hiệu quả hơn. Những giá trị này cần được kiểm chứng bằng phản hồi và kết quả thử nghiệm thực tế.
+- Giúp nhóm tiếp cận trực tiếp các cửa hàng và sinh viên để nghiên cứu, thử nghiệm và nhận phản hồi.
+- Giới hạn phạm vi vận hành, phù hợp với nguồn lực của một dự án học phần.
+- Tạo điều kiện để thiết kế quy trình nhận món phù hợp với môi trường ký túc xá, nhà trọ và các địa điểm quen thuộc trong khu vực.
 
-### 2.4. Advantage
+Việc sử dụng điểm nhận món cố định cũng có thể giúp đơn giản hóa quy trình giao nhận so với việc xây dựng ngay hệ thống theo dõi tài xế theo thời gian thực.
 
-Các lợi thế cạnh tranh dự kiến của CampusBite gồm:
+Tuy vậy, đây là một sự đánh đổi. Điểm nhận cố định có thể làm giảm độ phức tạp khi triển khai, nhưng không thuận tiện với mọi sinh viên hoặc mọi cửa hàng. Vì thế, nhóm cần xác minh tính phù hợp của mô hình này trước khi xem đây là một lợi thế thực sự.
 
-- **Hyperlocal Focus:** Tập trung vào các cửa hàng phục vụ sinh viên quanh Làng Đại học.
-- **Student-Oriented:** Thiết kế quy trình phù hợp với nhu cầu và khả năng chi trả của sinh viên.
-- **Fixed Pickup Points:** Nghiên cứu mô hình nhận món tại các điểm hẹn cố định phù hợp với điều kiện của khu vực.
-- **Simplified Workflow:** Ưu tiên các chức năng đặt món và xử lý đơn thiết yếu thay vì xây dựng ngay những tính năng phức tạp như theo dõi tài xế theo thời gian thực.
-- **Proposed Low Commission:** Xem xét mức phí dự kiến 1.000 VNĐ cho mỗi đơn hoàn thành, thu từ cửa hàng.
+## 4. Revenue and Cost Feasibility
 
-**Lưu ý:** Đây là các lợi thế dự kiến, chưa phải lợi thế đã được chứng minh. Nhóm cần so sánh với các giải pháp hiện có và xác minh mức phí với cửa hàng trước khi đưa ra kết luận.
+### 4.1. Phân tích mức phí dự kiến
 
-### 2.5. Customer/User
+CampusBite đề xuất thu từ cửa hàng **1.000 VNĐ cho mỗi đơn hàng hoàn thành**.
 
-**Nhóm khách hàng và người dùng chính:**
+Mức phí thấp có thể giúp giảm rào cản tham gia, đặc biệt khi cửa hàng đang sử dụng các kênh như Facebook và Zalo. Tuy nhiên, cửa hàng chỉ có động lực trả phí nếu lợi ích nhận được đủ rõ ràng, chẳng hạn giảm thao tác xử lý đơn hoặc hạn chế nhầm lẫn trong quá trình tiếp nhận đơn.
 
-1. **Cửa hàng địa phương**
-   - Các quán ăn quanh Làng Đại học.
-   - Ưu tiên khảo sát những cửa hàng có khả năng tự giao hàng hoặc phối hợp giao, nhận tại điểm hẹn.
-   - Có nhu cầu tiếp nhận và quản lý đơn hàng thuận tiện hơn.
+Nhóm cần kiểm chứng hai vấn đề khác nhau:
 
-2. **Sinh viên**
-   - Sinh viên học tập và sinh sống quanh Làng Đại học.
-   - Bao gồm sinh viên ở ký túc xá, chung cư và nhà trọ.
-   - Quan tâm đến giá cả, sự thuận tiện, thời gian nhận món và thông tin trạng thái đơn hàng.
+1. Cửa hàng có sẵn sàng chấp nhận mức phí 1.000 VNĐ/đơn hay không?
+2. Khi sử dụng thực tế, lợi ích mà CampusBite mang lại có đủ để cửa hàng tiếp tục sử dụng và trả phí hay không?
 
-**Cần xác minh:** Đặc điểm người dùng, hành vi đặt món và mức độ sẵn sàng sử dụng ứng dụng thông qua nghiên cứu thực tế.
+Câu trả lời cho vấn đề thứ nhất chưa đủ để khẳng định mô hình có tính khả thi lâu dài, vì ý định sử dụng có thể khác với hành vi thực tế.
 
-### 2.6. Metrics
+### 4.2. Quy mô doanh thu minh họa
 
-Nhóm dự kiến sử dụng các chỉ số sau để đánh giá hiệu quả của CampusBite:
+Doanh thu gộp dự kiến được tính theo công thức:
 
-- **Successful Orders:** Số lượng đơn hàng hoàn thành thành công.
-- **Student Adoption:** Số lượng sinh viên sử dụng ứng dụng.
-- **Participating Shops:** Số lượng cửa hàng tham gia.
-- **Order Acceptance Rate:** Tỷ lệ đơn hàng được cửa hàng chấp nhận.
-- **Order Completion Rate:** Tỷ lệ đơn hàng hoàn thành trên tổng số đơn được tạo.
-- **Repeat Usage Rate:** Tỷ lệ người dùng quay lại đặt món.
-- **Order Processing Time:** Thời gian xử lý đơn hàng, nếu nhóm có thể thu thập dữ liệu đáng tin cậy.
-- **Channel Comparison:** So sánh số đơn qua CampusBite với số đơn qua Facebook hoặc Zalo trong cùng khoảng thời gian, khi có dữ liệu phù hợp.
+**Doanh thu gộp = Số đơn hoàn thành × Phí trên mỗi đơn**
 
-Các chỉ số cần có định nghĩa và khoảng thời gian đo lường rõ ràng. Trong giai đoạn MVP, nhóm sẽ chọn một số chỉ số quan trọng nhất thay vì cố đo tất cả.
+| Số đơn hoàn thành | Doanh thu gộp ở mức 1.000 VNĐ/đơn |
+|---:|---:|
+| 100 đơn | 100.000 VNĐ |
+| 500 đơn | 500.000 VNĐ |
+| 1.000 đơn | 1.000.000 VNĐ |
 
-### 2.7. Channels
+Các con số trên chỉ là ví dụ để minh họa cơ chế tính phí, không phải dự báo sản lượng đơn hàng hoặc doanh thu của dự án.
 
-Các kênh tiếp cận người dùng dự kiến:
+Từ đó, có thể thấy mức phí thấp phù hợp để nhóm thử nghiệm khả năng chấp nhận của cửa hàng, nhưng doanh thu chỉ tăng theo số lượng đơn hoàn thành. Khi sản lượng còn thấp, nguồn thu này có thể không đủ trang trải các chi phí vận hành nếu phát sinh.
 
-- Các nhóm Facebook dành cho sinh viên và cộng đồng quanh Làng Đại học, theo đúng quy định của từng nhóm.
-- Mã QR tại cửa hàng tham gia để giới thiệu ứng dụng.
-- Cửa hàng giới thiệu CampusBite cho khách hàng.
-- Các cộng đồng sinh viên và kênh truyền thông phù hợp.
-- Hoạt động giới thiệu trực tiếp trong phạm vi thử nghiệm.
+### 4.3. Khả năng trang trải chi phí
 
-Nhóm sẽ đánh giá kênh nào mang lại người dùng thực sự và phù hợp với nguồn lực triển khai.
+Tính khả thi tài chính không thể được đánh giá chỉ dựa trên mức phí thu từ mỗi đơn. Nhóm cần xem xét thêm:
 
-### 2.8. Costs
+- Chi phí hạ tầng và các dịch vụ thực sự phải thanh toán.
+- Chi phí duy trì, sửa lỗi và hỗ trợ người dùng nếu có.
+- Số lượng đơn hoàn thành có thể đạt được trong phạm vi thử nghiệm.
+- Các chi phí phát sinh khi số lượng cửa hàng và người dùng tăng lên.
 
-Các nhóm chi phí dự kiến:
+Ở giai đoạn MVP, mục tiêu trước mắt là xác minh mô hình có thể vận hành với chi phí phù hợp hay không, thay vì mặc định rằng CampusBite đã có khả năng tự duy trì tài chính.
 
-- **Infrastructure:** Máy chủ, cơ sở dữ liệu, lưu trữ và các dịch vụ hạ tầng.
-- **Domain and Services:** Tên miền và những dịch vụ cần thiết nếu được sử dụng.
-- **Development and Maintenance:** Phát triển, kiểm thử, sửa lỗi và bảo trì ứng dụng.
-- **UI/UX Design:** Thiết kế giao diện và trải nghiệm người dùng.
-- **Marketing and Outreach:** Chi phí tiếp cận cửa hàng và sinh viên.
-- **Operational Costs:** Chi phí hỗ trợ cửa hàng và người dùng trong quá trình thử nghiệm.
+## 5. Marketplace Adoption Risk
 
-Ở giai đoạn đầu, nhóm cần phân biệt chi phí thực sự phải trả với các nguồn lực chưa phát sinh chi phí trực tiếp, chẳng hạn công sức phát triển của thành viên.
+Một rủi ro quan trọng của CampusBite là nền tảng cần thu hút đồng thời cửa hàng và sinh viên.
 
-### 2.9. Revenue
+### Rủi ro từ phía cửa hàng
 
-**Nguồn doanh thu dự kiến:**
+Cửa hàng có thể không muốn thay đổi thói quen nhận đơn hiện tại hoặc không muốn sử dụng thêm một công cụ quản lý. Nếu quy trình trên ứng dụng phức tạp hơn cách làm hiện tại, lợi ích dự kiến sẽ khó thuyết phục cửa hàng tham gia.
 
-- Thu phí từ cửa hàng với mức đề xuất 1.000 VNĐ cho mỗi đơn hàng hoàn thành.
+### Rủi ro từ phía sinh viên
 
-**Các điều kiện cần kiểm chứng:**
-- Cửa hàng có chấp nhận mức phí này không?
-- Mức phí có phù hợp với lợi ích cửa hàng nhận được không?
-- Nhóm xác định và ghi nhận đơn hoàn thành như thế nào?
-- Doanh thu dự kiến có đủ bù đắp chi phí vận hành khi mở rộng không?
+Sinh viên có thể tiếp tục đặt món qua các kênh quen thuộc nếu CampusBite chưa có đủ cửa hàng, thực đơn hoặc thông tin cần thiết. Nếu ứng dụng không mang lại lợi ích rõ ràng so với quy trình hiện tại, người dùng có thể không quay lại sau lần thử đầu tiên.
 
-Hiện tại, đây là mô hình doanh thu đề xuất, chưa phải nguồn doanh thu đã được xác nhận.
+### Hướng tiếp cận giảm rủi ro
 
-## 3. Business Model Summary
+Thay vì triển khai trên phạm vi rộng ngay từ đầu, nhóm nên thử nghiệm trong một khu vực nhỏ với một số cửa hàng sẵn sàng tham gia. Cách tiếp cận này giúp nhóm quan sát toàn bộ quy trình từ lúc sinh viên tạo đơn đến khi đơn được hoàn thành.
 
-| Thành phần | Định hướng hiện tại | Trạng thái |
+Thử nghiệm cần đánh giá cả khả năng sử dụng của ứng dụng lẫn mức độ sẵn sàng tiếp tục sử dụng của hai nhóm. Việc có người đăng ký hoặc hoàn thành một đơn thử nghiệm chưa đồng nghĩa với việc mô hình đã được xác nhận.
+
+## 6. Strategic Trade-offs
+
+CampusBite cần ưu tiên những quyết định phù hợp với mục tiêu và nguồn lực của dự án.
+
+| Quyết định | Lợi ích kỳ vọng | Đánh đổi hoặc rủi ro |
 |---|---|---|
-| Problem | Khó khăn trong tìm kiếm, đặt món và quản lý đơn | Cần xác minh |
-| Solution | Nền tảng đặt món và quản lý trạng thái đơn | Đề xuất |
-| Value | Tăng sự thuận tiện cho sinh viên và hỗ trợ cửa hàng | Cần kiểm chứng |
-| Advantage | Tập trung địa phương, điểm nhận cố định, quy trình đơn giản | Giả thuyết |
-| Customer/User | Sinh viên và cửa hàng quanh Làng Đại học | Nhóm mục tiêu |
-| Metrics | Đơn hoàn thành, tỷ lệ chấp nhận đơn, người dùng quay lại | Đề xuất |
-| Channels | Cộng đồng sinh viên, cửa hàng, mã QR và mạng xã hội | Đề xuất |
-| Costs | Hạ tầng, phát triển, bảo trì, thiết kế và tiếp cận người dùng | Ước tính ban đầu |
-| Revenue | Phí dự kiến 1.000 VNĐ/đơn hoàn thành từ cửa hàng | Chưa xác minh |
+| Tập trung vào Làng Đại học | Dễ tiếp cận người dùng và giới hạn phạm vi thử nghiệm | Quy mô người dùng ban đầu nhỏ |
+| Sử dụng điểm nhận cố định | Đơn giản hóa quy trình giao nhận | Không phù hợp với mọi vị trí và nhu cầu |
+| Ưu tiên quy trình đặt và quản lý đơn cơ bản | Giảm độ phức tạp phát triển | Chưa cung cấp đầy đủ tiện ích như các nền tảng lớn |
+| Thu phí thấp trên mỗi đơn hoàn thành | Có thể giảm rào cản tham gia của cửa hàng | Doanh thu trên mỗi đơn thấp |
+| Thử nghiệm với số lượng cửa hàng giới hạn | Dễ theo dõi vấn đề và điều chỉnh | Kết quả ban đầu chưa đại diện cho thị trường rộng hơn |
 
-## 4. Key Risks and Open Questions
+Những lựa chọn trên phản ánh định hướng phát triển một sản phẩm có phạm vi hẹp, có thể kiểm thử và phù hợp với nguồn lực của nhóm. Chúng không mặc nhiên chứng minh rằng CampusBite có lợi thế cạnh tranh; điều đó phụ thuộc vào kết quả kiểm chứng sau này.
 
-Nhóm cần tiếp tục tìm câu trả lời cho các câu hỏi sau:
+## 7. Assumptions to Validate
 
-1. Những khó khăn nào thực sự phổ biến đối với sinh viên và cửa hàng?
-2. Cửa hàng có muốn sử dụng thêm một ứng dụng ngoài các kênh hiện tại không?
-3. Sinh viên có chấp nhận nhận món tại điểm hẹn cố định không?
-4. Mức phí dự kiến có phù hợp với cửa hàng không?
-5. Quy trình đặt món và cập nhật trạng thái có đủ đơn giản để sử dụng thường xuyên không?
-6. Mô hình có thể vận hành ổn định với nguồn lực hiện có của nhóm không?
+Canvas hiện tại vẫn dựa trên một số giả định quan trọng.
 
-## 5. Relationship to Other Project Pages
+| Giả định | Bằng chứng cần thu thập | Ảnh hưởng nếu không được xác nhận |
+|---|---|---|
+| Cửa hàng thấy đủ giá trị để sử dụng CampusBite | Phỏng vấn, thử nghiệm tiếp nhận đơn và phản hồi sau sử dụng | Cần đơn giản hóa quy trình hoặc xem xét lại giá trị dành cho cửa hàng |
+| Cửa hàng chấp nhận phí 1.000 VNĐ/đơn hoàn thành | Trao đổi trực tiếp và thử nghiệm với mức phí được nêu rõ | Cần điều chỉnh mô hình thu phí hoặc giá trị cung cấp |
+| Sinh viên chấp nhận điểm nhận món cố định | Khảo sát nhu cầu, thử nghiệm luồng đặt món và quan sát quá trình nhận món | Cần xem xét lại cách tổ chức giao nhận |
+| Sinh viên có lý do để chọn CampusBite thay cho kênh quen thuộc | Phản hồi khi sử dụng thử, số đơn thực tế và tỷ lệ quay lại | Cần cải thiện giá trị sản phẩm hoặc kênh tiếp cận |
+| Doanh thu có thể phù hợp với chi phí vận hành | Số liệu đơn hoàn thành và chi phí thực tế | Cần thu hẹp chi phí hoặc điều chỉnh mô hình |
 
-Business Canvas liên kết với các phần khác của dự án như sau:
+Các nội dung trong bảng là những điểm cần nghiên cứu, không phải kết quả đã được xác nhận. Nhóm sẽ sử dụng bằng chứng thu được để cập nhật Canvas và ghi lại lý do của các thay đổi quan trọng.
 
-- **Page 01 – Project Direction & Mobile Rationale:** Xác định vấn đề, người dùng và định hướng sản phẩm.
-- **Page 02 – Critical Assumptions & Evidence Plan:** Xác định các giả định cần kiểm chứng.
-- **Page 03 – User & Market Research:** Thu thập dữ liệu từ sinh viên và cửa hàng.
-- **Page 04 – Existing Solutions & Alternatives:** Phân tích các phương án thay thế.
-- **Page 05 – Evidence Evaluation & Product Decisions:** Sử dụng bằng chứng để đưa ra quyết định.
-- **Page 07 – Impact-Effort Matrix & MVP Scope:** Xác định chức năng nào nên ưu tiên phát triển.
-
-## 6. Current Status
-
-**Trạng thái:** Business Canvas bản đầu tiên.
-
-Canvas sẽ được cập nhật khi nhóm có kết quả khảo sát, phỏng vấn và thử nghiệm. Những thay đổi quan trọng cần ghi rõ bằng chứng, lý do và ảnh hưởng đến phạm vi MVP.
