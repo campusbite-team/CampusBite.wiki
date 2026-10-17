@@ -72,25 +72,25 @@ Kết quả nghiên cứu sẽ được sử dụng để đánh giá, điều c
 
 ## 7. Tài liệu dự án (Project Documentation)
 
-1. [[Project Direction & Mobile Rationale](https://github.com/campusbite-team/CampusBite/wiki/Project-Direction-&-Mobile-Rationale)](Project-Direction-&-Mobile-Rationale)
-2. [[Critical Assumptions & Evidence Plan](https://chatgpt.com/g/g-p-6ac8b07ce2408191b7b25c99374c93af-mobileapp-campusbite/c/Critical-Assumptions-&-Evidence-Plan)](Critical-Assumptions-&-Evidence-Plan)
-3. [[User & Market Research](https://chatgpt.com/g/g-p-6ac8b07ce2408191b7b25c99374c93af-mobileapp-campusbite/c/User-&-Market-Research)](User-&-Market-Research)
-4. [[Existing Solutions & Alternatives](https://chatgpt.com/g/g-p-6ac8b07ce2408191b7b25c99374c93af-mobileapp-campusbite/c/Existing-Solutions-&-Alternatives)](Existing-Solutions-&-Alternatives)
-5. [[Evidence Evaluation & Product Decisions](https://chatgpt.com/g/g-p-6ac8b07ce2408191b7b25c99374c93af-mobileapp-campusbite/c/Evidence-Evaluation-&-Product-Decisions)](Evidence-Evaluation-&-Product-Decisions)
-6. [[Business Canvas](https://chatgpt.com/g/g-p-6ac8b07ce2408191b7b25c99374c93af-mobileapp-campusbite/c/Business-Canvas)](Business-Canvas)
-7. [[Impact–Effort Matrix & MVP Scope](https://chatgpt.com/g/g-p-6ac8b07ce2408191b7b25c99374c93af-mobileapp-campusbite/c/Impact-Effort-Matrix-&-MVP-Scope)](Impact-Effort-Matrix-&-MVP-Scope)
-8. [[User Stories](https://chatgpt.com/g/g-p-6ac8b07ce2408191b7b25c99374c93af-mobileapp-campusbite/c/User-Stories)](User-Stories)
-9. [[Critical User Flows](https://chatgpt.com/g/g-p-6ac8b07ce2408191b7b25c99374c93af-mobileapp-campusbite/c/Critical-User-Flows)](Critical-User-Flows)
-10. [[Project Plan](https://chatgpt.com/g/g-p-6ac8b07ce2408191b7b25c99374c93af-mobileapp-campusbite/c/Project-Plan)](Project-Plan)
+1. [[Project Direction & Mobile Rationale](https://github.com/campusbite-team/CampusBite/wiki/01-%E2%80%90-Project-Direction-&-Mobile-Rationale)](Project-Direction-&-Mobile-Rationale)
+2. [[Critical Assumptions & Evidence Plan](https://github.com/campusbite-team/CampusBite/wiki/02-%E2%80%90-Critical-Assumptions-&-Evidence-Plan)](Critical-Assumptions-&-Evidence-Plan)
+3. [[User & Market Research](https://github.com/campusbite-team/CampusBite/wiki/03-%E2%80%90-User-&-Market-Research)](User-&-Market-Research)
+4. [[Existing Solutions & Alternatives](https://github.com/campusbite-team/CampusBite/wiki/04-%E2%80%90-Existing-Solutions-&-Alternatives)](Existing-Solutions-&-Alternatives)
+5. [[Evidence Evaluation & Product Decisions](https://github.com/campusbite-team/CampusBite/wiki/05-%E2%80%90-Evidence-Evaluation-&-Product-Decisions)](Evidence-Evaluation-&-Product-Decisions)
+6. [[Business Canvas](https://github.com/campusbite-team/CampusBite/wiki/06-%E2%80%90-Business-Canvas)](Business-Canvas)
+7. [[Impact–Effort Matrix & MVP Scope](https://github.com/campusbite-team/CampusBite/wiki/07-%E2%80%90-Impact%E2%80%90Effort-Matrix-&-MVP-Scope)](Impact-Effort-Matrix-&-MVP-Scope)
+8. [[User Stories](https://github.com/campusbite-team/CampusBite/wiki/08-%E2%80%90-User-Stories)](User-Stories)
+9. [[Critical User Flows](https://github.com/campusbite-team/CampusBite/wiki/09-%E2%80%90-Critical-User-Flows)](Critical-User-Flows)
+10. [[Project Plan](https://github.com/campusbite-team/CampusBite/wiki/10-%E2%80%90-Project-Plan)](Project-Plan)
 
 ## 8. Tài nguyên dự án (Project Resources)
 
-* **GitHub Organization:** [Bổ sung liên kết]
-* **GitHub Project:** [Bổ sung liên kết]
-* **Research Evidence:** [Bổ sung liên kết đến dữ liệu khảo sát, kết quả phỏng vấn hoặc tài liệu nghiên cứu]
+* **GitHub Organization:** [link]https://github.com/campusbite-team
+* **GitHub Project:** [link](https://github.com/orgs/campusbite-team/projects/5)
+* **Research Evidence:** [link](https://docs.google.com/spreadsheets/d/14GrYgdV_YcfOEwOTGumTs8V2pDuwr9h9V3vfj5s3MpA/edit?usp=sharing)
 
 ## 9. Trạng thái dự án (Project Status)
 
 CampusBite hiện đang trong giai đoạn nghiên cứu và xác định nền tảng sản phẩm. Các giả thuyết, định hướng giải pháp và chức năng dự kiến có thể được điều chỉnh khi nhóm thu thập và đánh giá thêm bằng chứng.
 
-Mục tiêu của nhóm không phải chứng minh rằng ý tưởng ban đầu luôn đúng, mà là xác định giải pháp phù hợp nhất với nhu cầu thực tế của người dùng và khả năng thực hiện trong phạm vi môn học.Welcome to the CampusBite wiki!
+Mục tiêu của nhóm không phải chứng minh rằng ý tưởng ban đầu luôn đúng, mà là xác định giải pháp phù hợp nhất với nhu cầu thực tế của người dùng và khả năng thực hiện trong phạm vi môn học. Welcome to the CampusBite wiki!
