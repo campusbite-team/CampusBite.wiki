@@ -102,11 +102,11 @@ Nhóm sử dụng bảng hỏi với các câu hỏi về thói quen đặt đ�
 **Survey Details**
 
 - Tên khảo sát: *Khảo sát thói quen đặt đồ ăn tại Làng Đại Học*.
-- Survey link: [Bổ sung liên kết khảo sát].
-- Thời gian thực hiện: [Bổ sung thời gian thực tế].
+- Survey link: [link khảo sát](https://forms.gle/Md7TDKaZpBmJXnRC7)
+- Thời gian thực hiện: 8/10/2026 -> 11/10/2026.
 - Tổng số phản hồi thu thập: 14.
 - Số phản hồi thuộc nhóm sinh viên mục tiêu được sử dụng trong phân tích dưới đây: 12.
-- Cách tuyển người tham gia: [Bổ sung cách tuyển thực tế].
+- Cách tuyển người tham gia: Chọn mẫu nhỏ thử là bạn sinh viên trong lớp đang học .
 - Tiêu chí phân loại phản hồi: Sinh viên thuộc bối cảnh mục tiêu của dự án, theo các thông tin sàng lọc trong bảng hỏi.
 
 Hai phản hồi còn lại không được tính vào nhóm phân tích sinh viên mục tiêu. Trong 12 phản hồi được phân tích, có một người cho biết chưa từng đặt đồ ăn giao tận nơi. Vì vậy, không nên mặc định tất cả người tham gia đều có kinh nghiệm thực tế với dịch vụ này.
@@ -330,8 +330,8 @@ Các tài liệu nghiên cứu sẽ được liên kết tại đây để các 
 
 | Artifact | Link | Status |
 |---|---|---|
-| Student Survey | [Bổ sung liên kết biểu mẫu] | Đã thực hiện |
-| Survey Response Summary | [Bổ sung liên kết bảng tổng hợp] | Đã thu thập phản hồi; cần lưu bản tổng hợp |
+| Student Survey | [link khảo sát](https://forms.gle/Md7TDKaZpBmJXnRC7) | Đã thực hiện |
+| Survey Response Summary | [link tổng hợp phản hồi](https://docs.google.com/spreadsheets/d/14GrYgdV_YcfOEwOTGumTs8V2pDuwr9h9V3vfj5s3MpA/edit?usp=sharing) | Đã thu thập phản hồi; cần lưu bản tổng hợp |
 | Student Interview Notes | [Bổ sung liên kết khi có] | Chưa cập nhật |
 | Food Shop Interview Notes | [Bổ sung liên kết khi có] | Chưa cập nhật |
 | Prototype | [Bổ sung liên kết khi có] | Chưa cập nhật |
