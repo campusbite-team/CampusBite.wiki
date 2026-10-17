@@ -85,7 +85,7 @@ Kết quả nghiên cứu sẽ được sử dụng để đánh giá, điều c
 
 ## 8. Tài nguyên dự án (Project Resources)
 
-* **GitHub Organization:** [link]https://github.com/campusbite-team
+* **GitHub Organization:** [link](https://github.com/campusbite-team)
 * **GitHub Project:** [link](https://github.com/orgs/campusbite-team/projects/5)
 * **Research Evidence:** [link](https://docs.google.com/spreadsheets/d/14GrYgdV_YcfOEwOTGumTs8V2pDuwr9h9V3vfj5s3MpA/edit?usp=sharing)
 
