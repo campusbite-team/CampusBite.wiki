@@ -12,7 +12,7 @@ Theo định hướng ban đầu, sinh viên có thể đặt đồ ăn qua Face
 
 **Problem Statement:**
 
-> CampusBite là nền tảng đặt và giao đồ ăn cục bộ kết nối trực tiếp sinh viên và quán ăn tại Làng Đại học, hướng đến việc giảm sự phụ thuộc vào các nền tảng trung gian có thu phí hoa hồng và chuẩn hóa quy trình xử lý đơn hàng thủ công qua mạng xã hội.
+> "Sinh viên nội trú tại KTX ĐHQG (Khu A, Khu B) muốn đặt đồ ăn từ các quán bình dân lân cận với chi phí thấp, nhưng việc đặt qua tin nhắn (Zalo/Facebook) khiến thông tin đơn hàng bị phân mảnh, sinh viên không biết khi nào đồ ăn tới cổng KTX, còn chủ quán vào giờ cao điểm (11h00–13h00) dễ bị trôi tin nhắn, sót đơn và mất thời gian đối soát tiền chuyển khoản.
 
 ## 2. Target Users
 
@@ -36,22 +36,20 @@ Các mô tả trên là chân dung người dùng ban đầu, chưa phải kết
 ## 3. Current User Behavior
 
 ### 3.1. Student Order Flow
-
-1. Tìm quán ăn.
-2. Xem thực đơn.
-3. Gửi tin nhắn đặt món.
-4. Chờ quán xác nhận.
-5. Thanh toán theo phương thức được hỗ trợ.
-6. Nhận đồ ăn tại địa điểm đã thống nhất.
+1. **Tìm quán ăn:** Tìm qua các hội nhóm Facebook Làng Đại học, Zalo hoặc lời giới thiệu từ bạn bè.
+2. **Xem thực đơn:** Thực đơn trên Zalo/Facebook thường là ảnh chụp tờ giấy bị mờ, dùng ảnh minh họa AI không sát thực tế, bị trôi sâu trong các bài đăng cũ, hoặc món đã hết nhưng quán không cập nhật kịp.
+3. **Gửi tin nhắn đặt món:** Phải gõ tay thủ công toàn bộ thông tin (tên món, ghi chú khẩu vị, số lượng, tòa/cổng nhận hàng, thời gian giao).
+4. **Chờ quán xác nhận:** Vào giờ cao điểm, chủ quán đang bận chế biến không rảnh tay trả lời tin nhắn ngay. Sinh viên rơi vào trạng thái bị động: không biết quán đã đọc tin nhắn chưa, đơn đã được nhận hay nên hủy để tìm quán khác.
+5. **Thanh toán theo phương thức được hỗ trợ:** Chuyển khoản qua số tài khoản/ảnh QR gửi trong khung chat (dễ trôi tin nhắn) hoặc chuẩn bị tiền mặt.
+6. **Nhận đồ ăn tại địa điểm đã thống nhất:** Không biết chính xác khi nào đồ ăn xuất phát để chủ động đi từ phòng KTX xuống cổng, phải phụ thuộc hoàn toàn vào cuộc gọi điện thoại của người giao hàng khi họ đã đứng đợi ở cổng.
 
 ### 3.2. Shop Order Flow
-
-1. Tiếp nhận tin nhắn đặt món.
-2. Kiểm tra thông tin đơn hàng.
-3. Xác nhận hoặc trao đổi lại với khách.
-4. Chuẩn bị đồ ăn.
-5. Tổ chức giao hàng và cập nhật trạng thái.
-6. Kiểm tra, đối soát thanh toán.
+1. **Tiếp nhận tin nhắn đặt món:** Nhận tin nhắn rời rạc từ nhiều tài khoản Zalo/Facebook khác nhau cùng lúc.
+2. **Kiểm tra thông tin đơn hàng:** Đọc từng dòng tin nhắn một cách thủ công, tự đối chiếu trí nhớ hoặc kiểm tra thực tế xem món khách đặt còn đủ số lượng trong bếp hay không.
+3. **Xác nhận hoặc trao đổi lại với khách:** Tốn thời gian nhắn tin hỏi lại khi hết món hoặc thiếu thông tin. Nếu sinh viên đang trong giờ học hoặc bận không trả lời ngay, quán bị kẹt trong việc quyết định nên đợi khách phản hồi hay ưu tiên làm đơn cho khách khác trước.
+4. **Chuẩn bị đồ ăn:** Ghi nhớ hoặc chép tay ra giấy để bếp chế biến, dễ nhầm lẫn ghi chú (ví dụ: không hành, thêm cơm) khi đơn dồn.
+5. **Tổ chức giao hàng và cập nhật trạng thái:** Gom các đơn cùng tòa/cổng KTX để đi giao một lượt; việc báo cho khách biết đồ ăn đang giao hoàn toàn phải nhắn tin hoặc gọi điện thủ công.
+6. **Kiểm tra, đối soát thanh toán:** Khách thanh toán lộn xộn giữa tiền mặt và chuyển khoản (gửi ảnh chụp màn hình biên lai vào khung chat), dẫn đến mất nhiều thời gian kiểm tra thủ công và dễ thất thoát vào giờ cao điểm.
 
 **Các vấn đề cần kiểm chứng:**
 
@@ -77,23 +75,20 @@ Các tính năng đang được cân nhắc:
 ## 5. Mobile Product Rationale
 
 ### 5.1. Why Mobile?
+* **Mobility & Physical Context (Tính di động & Ngữ cảnh vật lý):**
+  * **Đối với sinh viên:** Sinh viên liên tục di chuyển giữa giảng đường, thư viện và ký túc xá. Khi nhận đồ ăn tại cổng KTX hoặc sân tòa nhà (môi trường ngoài trời, không có Wi-Fi cố định, đang đứng chờ giữa đám đông), điện thoại thông minh kết nối 4G/5G là thiết bị duy nhất luôn ở trên tay để kiểm tra mã đơn, gọi nhanh cho người giao hàng hoặc quét mã thanh toán trong vài giây.
+  * **Đối với chủ quán và người giao hàng:** Các quán ăn bình dân quanh Làng Đại học thường có không gian bếp nhỏ, nóng, nhiều dầu mỡ và không có quầy thu ngân cố định để đặt máy tính (PC/Laptop). Chủ quán cần một thiết bị nhỏ gọn đặt ngay cạnh khu vực chế biến để liếc nhìn đơn và thao tác chạm một ngón tay (single-tap) xác nhận đơn. Người giao hàng cũng bắt buộc cần thiết bị di động khi đang chạy xe ngoài đường để xem danh sách điểm giao và liên hệ sinh viên.
+* **Short and Frequent Interactions (Tương tác ngắn và liên tục):** Quy trình đặt món và xử lý đơn gồm nhiều tương tác cực ngắn diễn ra nối tiếp nhau (chọn món 30 giây, bấm duyệt đơn 2 giây, bấm báo "Đang giao" 2 giây). Ứng dụng di động tối ưu hóa cho các thao tác chạm nhanh này tốt hơn việc phải mở cuộc hội thoại và gõ phím trao đổi qua lại.
+* **Relevant Mobile Capabilities (Khả năng phần cứng & hệ thống của thiết bị di động):**
+  * **System-level Push Notifications & Sound Alerts:** Đổ chuông báo đơn hàng mới cho chủ quán hoặc báo trạng thái "Đồ ăn sắp tới cổng" cho sinh viên ngay cả khi màn hình điện thoại đang khóa (Lock-screen) hoặc đang để trong túi quần.
+  * **Deep Linking (Phone Dialer & Banking Apps):** Chạm một lần để mở thẳng trình gọi điện thoại (khi shipper tới cổng KTX ồn ào) hoặc chuyển hướng/lưu mã QR sang ứng dụng ngân hàng trên cùng thiết bị để thanh toán nhanh.
 
-**Mobility:** Sinh viên thường di chuyển giữa giảng đường, ký túc xá và khu vực ăn uống. Chủ quán cũng cần xử lý đơn trong khi chuẩn bị món.
-
-**Context of Use:** Người dùng cần thực hiện các thao tác ngắn như đặt món, xác nhận đơn và kiểm tra trạng thái mà không phải liên tục trao đổi qua tin nhắn.
-
-**Mobile Capabilities:**
-
-- Push notifications: thông báo đơn hàng và cập nhật trạng thái.
-- QR code: hỗ trợ tạo thông tin chuyển khoản.
-- Phone dialer deep link: mở ứng dụng gọi điện để liên hệ nhanh.
-- Lock-screen notifications: hiển thị thông tin cập nhật nếu thiết bị hỗ trợ.
-
-### 5.2. Why Not Web/Desktop Only?
-
-Website hoặc máy tính có thể phù hợp với các tác vụ quản lý thực đơn và xem báo cáo. Tuy nhiên, ứng dụng di động phù hợp với định hướng hỗ trợ các thao tác nhanh của sinh viên và chủ quán trong quá trình đặt, xác nhận và giao nhận đồ ăn.
-
-Nhóm có thể cân nhắc nền tảng web bổ trợ trong tương lai nếu nghiên cứu cho thấy nhu cầu thực tế. Hiện tại, phát triển một nền tảng di động trước có thể giúp nhóm tập trung nguồn lực vào quy trình cốt lõi.
+### 5.2. Why Not Web/Desktop Only (or Mobile Web)?
+* **Tại sao không dùng Desktop/Web trên máy tính?** Máy tính chỉ phù hợp cho các tác vụ quản trị tĩnh (như nhập danh sách thực đơn ban đầu hoặc xem thống kê cuối ngày). Trong giờ cao điểm bán hàng (11h00–13h00) và trong lúc đi giao hàng tại cổng KTX, cả chủ quán lẫn sinh viên đều không ngồi trước máy tính.
+* **Tại sao chọn Native/Cross-platform Mobile App thay vì chỉ làm Mobile Web (Web chạy trên trình duyệt điện thoại)?**
+  * **Độ tin cậy của thông báo nền (Background Notifications):** Trình duyệt web trên di động (đặc biệt trên iOS hoặc các dòng máy Android có cơ chế tiết kiệm pin) thường chặn hoặc làm trễ thông báo đẩy khi người dùng đóng tab trình duyệt hoặc tắt màn hình. Với bài toán giao đồ ăn theo thời gian thực, việc trễ thông báo 5–10 phút sẽ dẫn đến sót đơn của quán hoặc sinh viên không biết để xuống cổng lấy đồ.
+  * **Trải nghiệm thao tác lặp lại hàng ngày:** Ăn uống là nhu cầu diễn ra 1–2 lần mỗi ngày. Một ứng dụng cài đặt sẵn trên màn hình chính (Home screen), lưu sẵn phiên đăng nhập, tòa nhà KTX mặc định và phản hồi giao diện tức thì sẽ giảm thiểu ma sát (friction) tốt hơn nhiều so với việc phải mở trình duyệt và tải lại trang web mỗi ngày.
+  * *Định hướng kết hợp:* Nhóm ưu tiên xây dựng Mobile App cho luồng vận hành cốt lõi theo thời gian thực, và có thể cân nhắc giao diện Web bổ trợ trong tương lai cho các tác vụ quản lý ít thường xuyên hơn.
 
 ### 5.3. Mobile Limitations and Constraints
 
@@ -134,7 +129,7 @@ Các tính năng mở rộng chưa được xác định là một phần của 
 4. Người dùng có tiếp tục sử dụng ứng dụng sau lần trải nghiệm đầu tiên không?
 5. Nhóm có thể xác minh thanh toán đủ tin cậy bằng phương thức đã chọn không?
 
-Những câu hỏi này sẽ được nghiên cứu trước khi chốt phạm vi MVP.
+Những câu hỏi rủi ro này là cơ sở để nhóm xác định các giả định cốt lõi và lập kế hoạch kiểm chứng ở giai đoạn tiếp theo.
 
 ## 8. Development Approach
 
@@ -148,14 +143,3 @@ Nhóm định hướng áp dụng Lean MVP kết hợp quy trình Agile:
 6. Triển khai thử nghiệm trong phạm vi phù hợp với nguồn lực nhóm.
 
 Nhóm sẽ điều chỉnh định hướng nếu kết quả nghiên cứu không ủng hộ các giả định ban đầu.
-
-## 9. Current Status
-
-**Trạng thái:** Đang xác định định hướng sản phẩm và chuẩn bị kiểm chứng giả định.
-
-- Đã xác định hai nhóm người dùng mục tiêu ban đầu.
-- Đã đề xuất vấn đề và hướng giải pháp.
-- Đã xác định lý do ưu tiên thiết bị di động.
-- Đã xác định một số câu hỏi cần nghiên cứu.
-- Chưa xác nhận các giả định bằng kết quả nghiên cứu.
-- Chưa chốt toàn bộ tính năng MVP.
