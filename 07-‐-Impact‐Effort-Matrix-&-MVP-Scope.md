@@ -1,204 +1,117 @@
-# 07 - Impact-Effort Matrix & MVP Scope
+# 07 - Impact–Effort Matrix & MVP Scope
 
 ## 1. Overview
+Trang này xác định phạm vi Sản phẩm Khả thi Tối thiểu (Minimum Viable Product – MVP) của CampusBite và giải thích cơ sở ưu tiên các tính năng dựa trên bằng chứng từ giai đoạn khám phá (Trang 03, 04) cùng các quyết định sản phẩm đã chốt (Trang 05).
 
-Trang này xác định phạm vi MVP (Minimum Viable Product) của CampusBite và giải thích cơ sở ưu tiên các chức năng trước khi chuyển sang giai đoạn thiết kế, phát triển và thử nghiệm.
+MVP của CampusBite không hướng tới việc sao chép toàn bộ tính năng của một siêu ứng dụng giao đồ ăn, mà tập trung giải quyết trọn vẹn một luồng giá trị cốt lõi: **giúp sinh viên đặt món từ các quán ăn bình dân quanh Làng Đại học với thông tin trạng thái và thời gian giao hàng minh bạch tại điểm hẹn cố định, đồng thời giúp cửa hàng tiếp nhận và cập nhật tiến độ đơn hàng tập trung chỉ bằng các thao tác chạm tối giản**.
 
-MVP của CampusBite tập trung vào một giá trị cốt lõi: **giúp sinh viên đặt món từ các quán ăn quanh Làng Đại học và giúp cửa hàng tiếp nhận, xử lý đơn trên một quy trình tập trung**.
+Phạm vi MVP được thiết kế đủ nhỏ gọn để nhóm có thể hoàn thiện thiết kế giao diện, lập trình hoạt động đầu-cuối (end-to-end), kiểm thử và thu thập phản hồi thực tế trong thời lượng của môn học.
 
-Nhóm không đặt mục tiêu triển khai đầy đủ mọi tính năng của một ứng dụng giao đồ ăn. Thay vào đó, MVP cần đủ nhỏ để nhóm có thể thiết kế, triển khai, thử nghiệm và thu thập phản hồi trong phạm vi học phần.
+---
 
-Các quyết định ưu tiên trong trang này là đánh giá ban đầu dựa trên định hướng sản phẩm, khảo sát sinh viên và nguồn lực dự kiến của nhóm. Những giả thuyết chưa có bằng chứng trực tiếp, đặc biệt liên quan đến quy trình của cửa hàng, cần được kiểm chứng trước khi mở rộng phạm vi.
-
-## 2. Primary User Goals and Core Value Path
+## 2. Primary User Goals & Core Value Path
 
 ### 2.1. Primary User Goals
+* **Đối với Sinh viên (Student Goal):** Tìm kiếm món ăn từ các quán quen quanh Làng Đại học với mức giá rõ ràng, đặt đơn nhanh đến điểm hẹn cố định tại KTX/nhà trọ, và **biết chính xác tiến độ đơn cũng như thời điểm đồ ăn tới điểm hẹn** để chủ động xuống nhận mà không phải chờ đợi mù mờ.
+* **Đối với Cửa hàng (Shop Goal):** Tiếp nhận các đơn đặt hàng từ sinh viên trên một danh sách tập trung có cấu trúc (thay vì đọc từng tin nhắn rời rạc trên Zalo/Facebook), xác nhận khả năng phục vụ kèm khung giờ giao dự kiến, và cập nhật trạng thái đơn nhanh chóng trong giờ cao điểm.
 
-- **Sinh viên:** Tìm món phù hợp, xem giá, đặt món và biết đơn hàng đang ở trạng thái nào.
-- **Cửa hàng:** Nhận thông tin đơn tập trung, xác nhận khả năng phục vụ và cập nhật trạng thái xử lý đơn.
+> **Sự phụ thuộc hai chiều (Two-sided Dependency):** Giá trị cốt lõi mà sinh viên mong đợi nhất (75,0% muốn theo dõi đơn thuận tiện, 66,7% muốn biết rõ trạng thái đơn) chỉ có thể thành hiện thực nếu giao diện phía cửa hàng đủ đơn giản để người bán duy trì việc bấm cập nhật trạng thái đơn.
 
-Hai mục tiêu này có quan hệ phụ thuộc: sinh viên chỉ nhận được giá trị từ việc theo dõi đơn khi cửa hàng có thể tiếp nhận và cập nhật đơn một cách nhất quán.
+### 2.2. Core Value Path (Luồng giá trị cốt lõi)
+MVP bắt buộc phải vận hành trơn tru luồng tương tác khép kín sau giữa hai phía:
 
-### 2.2. Core Value Path
+$$\text{Xem quán \& Thực đơn} \longrightarrow \text{Chọn món \& Điểm hẹn cố định} \longrightarrow \text{Gửi đơn \& Xem QR thanh toán} \longrightarrow \text{Quán nhận đơn \& Báo giờ giao dự kiến (ETA)} \longrightarrow \text{Quán cập nhật trạng thái (Preparing} \rightarrow \text{Delivering} \rightarrow \text{Arrived)} \longrightarrow \text{Sinh viên nhận thông báo \& Xuống điểm hẹn lấy đồ} \longrightarrow \text{Hoàn tất đơn (Completed)}$$
 
-MVP cần hỗ trợ được luồng giá trị xuyên suốt sau:
+Nếu thiếu bất kỳ mắt xích nào trong chuỗi này (ví dụ: chỉ làm giao diện cho sinh viên đặt hàng mà không có màn hình cho quán duyệt và đẩy trạng thái), sản phẩm sẽ không thể kiểm chứng được giả thuyết cốt lõi của dự án.
 
-**Xem cửa hàng và thực đơn → Tạo đơn → Cửa hàng tiếp nhận → Cửa hàng cập nhật trạng thái → Sinh viên xem trạng thái → Hoàn thành hoặc bàn giao đơn.**
+---
 
-Đây là luồng cốt lõi để kiểm tra liệu CampusBite có thể hỗ trợ cả việc đặt món của sinh viên lẫn việc xử lý đơn của cửa hàng hay không.
+## 3. Feature Prioritization via Impact–Effort Matrix
 
-Nếu chỉ xây dựng danh sách món và giao diện đặt hàng mà chưa có quy trình tiếp nhận, xử lý đơn ở phía cửa hàng, nhóm chưa kiểm chứng được đầy đủ giá trị chính của sản phẩm.
+### 3.1. Tiêu chí đánh giá (Prioritization Criteria)
+Nhóm sử dụng **Ma trận Tác động – Nỗ lực (Impact–Effort Matrix)** kết hợp trực tiếp với dữ liệu khảo sát sinh viên ($n = 12$) và quyết định sản phẩm (Product Decisions D1 – D6 ở Trang 05) để phân loại tính năng:
+* **Impact (Mức độ tác động):** Mức độ giải quyết trực tiếp nỗi đau đã được chứng minh của người dùng (đặc biệt là nỗi đau mù thông tin trạng thái đơn của 66,7%–75,0% sinh viên) hoặc mức độ bắt buộc phải có để hoàn thành Core Value Path.
+* **Effort (Nỗ lực thực hiện):** Khối lượng công việc ước tính để thiết kế UI/UX, xây dựng cơ sở dữ liệu, lập trình logic phía mobile/backend và kiểm thử trong phạm vi học phần.
 
-## 3. Prioritization Criteria
+### 3.2. Impact–Effort Matrix
 
-Nhóm sử dụng Impact–Effort Matrix để hỗ trợ lựa chọn chức năng, không xem ma trận là quy tắc quyết định tự động.
+| Phân nhóm chiến lược | Tính năng / Hạng mục (Feature) | Cơ sở bằng chứng & Quyết định (Traceability) | Impact | Effort | Quyết định cho MVP |
+| :--- | :--- | :--- | :---: | :---: | :--- |
+| **1. Must-Haves & Quick Wins**<br>*(High Impact, Low–Medium Effort)* | **F01.** Xem danh sách quán ăn & Thực đơn kèm giá rõ ràng | 41,7% (5/12) muốn thực đơn và giá rõ ràng; giải quyết lỗi menu ảnh mờ/trôi bài trên FB/Zalo. | High | Low | **Đưa vào MVP** |
+| | **F02.** Giỏ hàng, Chọn điểm nhận cố định (Fixed Pickup Point) & Tạo đơn | Hỗ trợ Quyết định **D2 (Revise)**: Chuẩn hóa điểm giao tại các cổng/sảnh KTX thay vì gõ chữ thủ công. | High | Medium | **Đưa vào MVP** |
+| | **F03.** Cửa hàng tiếp nhận, Xác nhận/Từ chối đơn & Chọn khung giờ giao dự kiến (ETA) | Giải quyết trực tiếp nỗi đau số 1: 75,0% (9/12) không biết khi nào đồ ăn đến; 41,7% phải chờ quán phản hồi lâu (**D1, D2**). | High | Medium | **Đưa vào MVP** |
+| | **F04.** Cập nhật & Đồng bộ 5 mốc trạng thái đơn hàng theo thời gian thực | 66,7% (8/12) không biết trạng thái đơn; 75,0% muốn theo dõi đơn thuận tiện (**D1 - Keep**, **D2 - Revise**). | High | Medium | **Đưa vào MVP** |
+| | **F05.** Thông báo đẩy (Push Notifications / In-app Alerts) khi đơn đổi trạng thái hoặc tới điểm hẹn | Lý do cốt lõi sử dụng nền tảng Mobile (Trang 01); giúp sinh viên biết lúc nào cần từ phòng KTX đi xuống cổng. | High | Medium | **Đưa vào MVP** |
+| | **F06.** Lịch sử đơn hàng & Xem lại thông tin đơn đã đặt | 41,7% (5/12) sinh viên khảo sát chọn lịch sử đơn hàng là động lực sử dụng ứng dụng (**D3 - Revise**). | High | Low | **Đưa vào MVP** |
+| | **F07.** Hiển thị mã QR chuyển khoản tĩnh của quán & Deep-link gọi điện nhanh | Giữ lại ưu điểm liên lạc/thanh toán nhanh của Zalo và Gọi điện truyền thống (Trang 04) với nỗ lực lập trình thấp. | Medium–High | Low | **Đưa vào MVP** |
+| | **F08.** Xác thực cơ bản & Phân quyền vai trò (Sinh viên / Cửa hàng) | Yêu cầu kỹ thuật bắt buộc để phân tách luồng đặt hàng và luồng xử lý đơn trên cùng hệ thống. | High | Low–Medium | **Đưa vào MVP (Mức tối thiểu)** |
+| **2. Scope-Reduced Features**<br>*(Medium–High Impact, Medium Effort)* | **F09.** Công cụ bật/tắt nhanh trạng thái "Còn hàng / Hết món" cho Cửa hàng | Tránh việc sinh viên đặt phải món đã hết vào giờ trưa; thay thế cho hệ thống CRUD thực đơn phức tạp. | Medium–High | Low–Medium | **Giới hạn phạm vi** *(Chỉ làm nút gạt Còn/Hết; dữ liệu món được khởi tạo sẵn)* |
+| **3. Fill-ins / Later Iterations**<br>*(Low–Medium Impact, Low–Medium Effort)* | **F10.** Tìm kiếm từ khóa & Bộ lọc nâng cao theo danh mục/giá | Trong giai đoạn MVP số lượng quán thử nghiệm quanh Làng Đại học còn ít, sinh viên có thể lướt xem trực tiếp. | Low–Medium | Low–Medium | **Hoãn (Post-MVP)** |
+| | **F11.** Đặt món theo nhóm (Group Order) chia tiền tự động | Có ích cho phòng KTX nhưng làm phức tạp luồng tạo đơn và thanh toán cốt lõi. | Medium | High | **Hoãn (Post-MVP)** |
+| **4. Excluded / Rejected**<br>*(Low–Medium Impact hoặc High Effort)* | **F12.** Hệ thống Đánh giá, Bình luận & Chấm sao quán ăn (Reviews & Ratings) | Quyết định **D4 (Reject)**: Chỉ có **8,3% (1/12)** sinh viên khảo sát quan tâm đến đánh giá từ người dùng khác. | Low | Medium | **Loại bỏ khỏi MVP (Exclude)** |
+| | **F13.** Bản đồ theo dõi vị trí tài xế trực tiếp (Live GPS Tracking Map) | Quyết định **D2 (Revise)**: 58,4% sinh viên chấp nhận không có bản đồ nếu có trạng thái + ETA rõ; chi phí kỹ thuật quá cao. | Medium | Very High | **Loại bỏ khỏi MVP (Exclude)** |
+| | **F14.** Tích hợp cổng thanh toán trung gian tự động & Ví điện tử | Đòi hỏi pháp lý, đối soát tài chính phức tạp; hiển thị QR ngân hàng tĩnh của quán đã giải quyết được nhu cầu chuyển khoản. | Medium | High | **Loại bỏ khỏi MVP (Exclude)** |
+| | **F15.** Hệ thống thu phí/khấu trừ 1.000 VNĐ/đơn tự động từ Cửa hàng | Quyết định **D5 (Investigate Further)**: Giả định A1 chưa được kiểm chứng với chủ quán; chưa xây dựng cơ chế thu tiền tự động. | Low (ở giai đoạn đầu) | High | **Loại bỏ khỏi MVP (Exclude)** |
+| | **F16.** Quản lý khuyến mãi, Voucher & Tích điểm | Không phục vụ mục tiêu kiểm chứng luồng xử lý đơn cốt lõi. | Low | Medium–High | **Loại bỏ khỏi MVP (Exclude)** |
 
-- **Impact:** Mức độ đóng góp dự kiến của chức năng đối với mục tiêu cốt lõi của sinh viên hoặc cửa hàng.
-- **Effort:** Công sức dự kiến để phân tích, thiết kế, phát triển, tích hợp và kiểm thử chức năng.
+---
 
-Mức đánh giá được hiểu như sau:
+### 3.3. Giải thích các quyết định đánh đổi quan trọng (Rationale for Key Trade-offs)
+1. **Tại sao loại bỏ Live GPS Map nhưng bắt buộc giữ Push Notifications + Khung giờ giao dự kiến (ETA)?**
+   * Dữ liệu khảo sát cho thấy sinh viên không thực sự cần ngắm nhìn chiếc xe di chuyển trên bản đồ, mà họ cần câu trả lời cho câu hỏi: *"Đơn của mình đã được làm chưa và mấy giờ thì mình phải từ tầng 5 KTX đi bộ xuống cổng B2?"*. 
+   * Bằng cách kết hợp **Điểm nhận cố định + Khung giờ ETA do quán xác nhận + Thông báo đẩy ở mốc `Delivering` và `Arrived`**, MVP giải quyết trúng nỗi đau của 75% sinh viên với nỗ lực kỹ thuật chỉ bằng 1/5 so với làm bản đồ GPS thời gian thực.
+2. **Tại sao khởi tạo sẵn dữ liệu thực đơn (Seed Data) thay vì xây dựng hệ thống Quản trị thực đơn (Full Menu CMS) cho quán?**
+   * Mục tiêu của MVP là kiểm chứng **luồng giao dịch đơn hàng hàng ngày** chứ không phải kiểm tra khả năng nhập liệu văn bản của chủ quán. Nhóm sẽ hỗ trợ nhập sẵn danh sách món và giá cho các quán tham gia thử nghiệm; trên ứng dụng của quán chỉ cần nút gạt đơn giản để đánh dấu món **"Hết hàng" (Out of stock)** trong ngày.
+3. **Tại sao dùng Mã QR tĩnh gắn theo quán thay vì Cổng thanh toán tự động (Payment Gateway)?**
+   * Tích hợp Payment Gateway hoặc VietQR động có webhook xác nhận tự động đòi hỏi đăng ký doanh nghiệp và thủ tục ngân hàng phức tạp. Trong MVP, việc hiển thị mã QR chuyển khoản của quán kèm cú pháp gợi ý (ví dụ: `CB [Mã đơn] [SĐT]`) và cho phép sinh viên chọn phương thức *Tiền mặt (COD)* hoặc *Chuyển khoản QR* là vừa đủ để chuẩn hóa thông tin thanh toán hơn hẳn việc gửi ảnh biên lai lộn xộn qua Zalo.
 
-| Mức | Impact | Effort |
-|---|---|---|
-| High | Trực tiếp hỗ trợ luồng giá trị cốt lõi hoặc kiểm chứng giả thuyết quan trọng | Cần công sức đáng kể để triển khai và kiểm thử |
-| Medium | Hỗ trợ quy trình hoặc cải thiện trải nghiệm nhưng có thể giới hạn phạm vi | Cần công sức vừa phải |
-| Low | Có thể trì hoãn mà chưa làm mất giá trị cốt lõi | Tương đối đơn giản để triển khai |
+---
 
-Mức Impact và Effort trong ma trận dưới đây là **ước lượng sơ bộ của nhóm**, không phải kết quả đo lường thực tế. Nhóm sẽ điều chỉnh sau khi làm rõ yêu cầu kỹ thuật, thiết kế luồng sử dụng và kiểm thử các chức năng cốt lõi.
+## 4. Defined MVP Scope (Phạm vi MVP Chính thức)
 
-## 4. Impact–Effort Matrix
+### 4.1. Student-Side Features (Phía Sinh viên)
+1. **Đăng nhập & Thiết lập thông tin nhận hàng mặc định:** Đăng nhập nhanh và lưu sẵn Số điện thoại cùng Điểm nhận cố định quen thuộc (ví dụ: Cổng B2 KTX Khu B, Sảnh tòa BA4).
+2. **Khám phá Quán & Xem Thực đơn:** Xem danh sách các quán ăn địa phương quanh Làng Đại học, trạng thái đóng/mở cửa, danh sách món ăn, hình ảnh thực tế, giá bán minh bạch và tình trạng còn/hết món.
+3. **Tạo đơn hàng có cấu trúc (Structured Order Creation):** Chọn món, số lượng, ghi chú khẩu vị (không hành, ít cơm...), xác nhận Điểm nhận cố định và chọn hình thức thanh toán (Tiền mặt khi nhận hàng hoặc Chuyển khoản qua mã QR của quán).
+4. **Theo dõi tiến độ đơn hàng & Khung giờ dự kiến (Order Status & ETA Tracking):** Xem tiến trình đơn hàng trực quan qua 5 mốc trạng thái (`Pending` $\rightarrow$ `Preparing` $\rightarrow$ `Delivering` $\rightarrow$ `Arrived at Pickup Point` $\rightarrow$ `Completed` / `Cancelled`) cùng khung giờ giao dự kiến do quán phản hồi.
+5. **Nhận thông báo trạng thái & Liên hệ nhanh:** Nhận thông báo khi đơn được quán xác nhận, khi bắt đầu giao và khi đồ ăn đã tới điểm hẹn; hỗ trợ nút bấm mở nhanh trình gọi điện thoại (Phone Dialer Deep-link) để gọi cho quán/người giao hàng khi cần.
+6. **Xem lịch sử đơn hàng (Order History):** Xem lại danh sách các đơn đã đặt và trạng thái chi tiết của từng đơn.
 
-| Nhóm | Chức năng | Impact | Effort | Quyết định |
-|---|---|---|---|---|
-| High Impact – Low/Medium Effort | Xem danh sách cửa hàng | High | Low | Giữ trong MVP |
-| High Impact – Low/Medium Effort | Xem thực đơn và giá món | High | Low | Giữ trong MVP |
-| High Impact – Medium Effort | Tạo đơn hàng | High | Medium | Giữ trong MVP |
-| High Impact – Medium Effort | Cửa hàng xem và xác nhận đơn | High | Medium | Giữ trong MVP |
-| High Impact – Medium Effort | Cửa hàng cập nhật trạng thái đơn | High | Medium | Giữ trong MVP |
-| High Impact – Low/Medium Effort | Sinh viên xem trạng thái đơn | High | Low–Medium | Giữ trong MVP |
-| High Impact – Medium Effort | Lưu trữ đơn và đồng bộ trạng thái giữa hai phía | High | Medium | Giữ trong MVP |
-| High Impact – Medium Effort | Xác thực và phân biệt quyền sinh viên/cửa hàng | High | Medium | Giữ ở mức tối thiểu |
-| Medium Impact – Medium Effort | Chọn điểm nhận món | Medium–High | Medium | Giới hạn phạm vi, cần kiểm chứng |
-| Medium Impact – Medium Effort | Cửa hàng tự quản lý thực đơn | Medium–High | Medium | Có thể dùng dữ liệu khởi tạo sẵn trong bản thử nghiệm đầu |
-| Medium Impact – Medium Effort | Thông báo khi trạng thái thay đổi | Medium | Medium | Hoãn nếu cập nhật trạng thái trong ứng dụng đã đủ |
-| Low–Medium Impact – Low/Medium Effort | Tìm kiếm và lọc nâng cao | Medium | Low–Medium | Hoãn |
-| Low–Medium Impact – Medium Effort | Đánh giá và xếp hạng cửa hàng | Low–Medium | Medium | Hoãn |
-| Medium Impact – High Effort | Theo dõi vị trí tài xế theo thời gian thực | Medium | High | Loại khỏi MVP ban đầu |
-| Medium Impact – High Effort | Tích hợp thanh toán trực tuyến | Medium | High | Loại khỏi MVP ban đầu |
-| Low–Medium Impact – Medium/High Effort | Khuyến mãi và tích điểm | Low–Medium | Medium–High | Loại khỏi MVP ban đầu |
-| Low Impact – High Effort | Tối ưu tuyến đường giao hàng | Low | High | Loại khỏi MVP ban đầu |
+### 4.2. Shop-Side Features (Phía Cửa hàng)
+1. **Truy cập giao diện quản lý của Cửa hàng:** Đăng nhập vào tài khoản dành riêng cho quán ăn.
+2. **Tiếp nhận & Duyệt đơn hàng mới (Order Intake & Confirmation):** Xem danh sách đơn mới (`Pending`) theo thời gian thực với đầy đủ thông tin (món ăn, số lượng, ghi chú, điểm hẹn nhận hàng, phương thức thanh toán). Hỗ trợ thao tác **Xác nhận đơn (kèm chọn nhanh khung giờ giao dự kiến, ví dụ: 15–20 phút)** hoặc **Từ chối đơn (kèm lý do chọn sẵn như: Hết món, Quá tải)**.
+3. **Cập nhật trạng thái xử lý & Giao hàng bằng 1 chạm (Single-Tap Status Update):** Chuyển trạng thái đơn tuần tự từ `Preparing (Đang chuẩn bị)` $\rightarrow$ `Delivering (Đang đi giao)` $\rightarrow$ `Arrived (Đã tới điểm hẹn)` $\rightarrow$ `Completed (Đã giao & Thu tiền)` bằng các nút bấm lớn, rõ ràng.
+4. **Quản lý nhanh tình trạng món ăn cơ bản:** Bật/tắt nhanh trạng thái "Còn món / Hết món" đối với các món trong thực đơn khởi tạo sẵn của quán.
+5. **Xem tổng hợp đơn trong ngày:** Xem danh sách các đơn đang xử lý và các đơn đã hoàn tất trong ngày (đồng thời giúp nhóm đếm số đơn hoàn tất để phục vụ nghiên cứu giả định thu phí A1 sau này).
 
-### 4.1. Interpretation of the Matrix
+### 4.3. Minimum Technical & System Requirements
+* **Đồng bộ dữ liệu thời gian thực (Real-time / Near-real-time Sync):** Khi cửa hàng bấm chuyển trạng thái đơn, màn hình của sinh viên và hệ thống thông báo phải phản ánh trạng thái mới một cách nhất quán.
+* **Kiểm soát luồng trạng thái hợp lệ (State Machine Validation):** Đảm bảo đơn hàng chỉ chuyển tiếp theo đúng trình tự hợp lệ (ví dụ: không thể chuyển sang `Delivering` khi chưa `Confirm/Preparing`, hoặc không thể hủy đơn từ phía sinh viên khi quán đã chuyển sang `Delivering`).
+* **Xử lý ngoại lệ cơ bản (Error & Edge-case Handling):** Xử lý rõ ràng trường hợp quán từ chối đơn (thông báo ngay cho sinh viên để chọn quán khác) hoặc trường hợp mất kết nối mạng tạm thời khi bấm nút.
 
-Ma trận cho thấy nhóm cần ưu tiên các chức năng trực tiếp hoàn thành luồng đặt và xử lý đơn, thay vì triển khai nhiều tính năng độc lập.
+---
 
-Một số quyết định cần giải thích cụ thể:
+## 5. Features Intentionally Excluded from MVP (Danh mục tính năng loại trừ có chủ đích)
 
-- **Trạng thái đơn được giữ trong MVP:** Khảo sát sinh viên cho thấy 8/12 người thuộc nhóm mục tiêu không biết trạng thái đơn và 6/12 gặp khó khăn khi theo dõi đơn. Đây là bằng chứng ban đầu hỗ trợ việc ưu tiên trạng thái đơn, nhưng chưa chứng minh giải pháp đã đáp ứng nhu cầu.
-- **Quy trình phía cửa hàng được giữ trong MVP:** Đây là phần thiết yếu để kiểm tra định hướng số hóa xử lý đơn. Tuy nhiên, các vấn đề thực tế của cửa hàng vẫn cần được xác minh bằng phỏng vấn hoặc thử nghiệm.
-- **Điểm nhận món được giới hạn:** Nhóm chỉ nên triển khai cách cung cấp thông tin nhận món đơn giản trong bản đầu. Mô hình điểm nhận cố định cần được kiểm chứng với sinh viên và cửa hàng trước khi mở rộng.
-- **Thanh toán trực tuyến và tracking tài xế bị hoãn:** Hai chức năng này làm tăng công sức triển khai và không bắt buộc để kiểm tra luồng tạo đơn, xử lý đơn và cập nhật trạng thái. Việc hoãn không có nghĩa các chức năng này không có giá trị đối với người dùng.
-- **Quản lý thực đơn được giới hạn:** Nhóm có thể khởi tạo dữ liệu cửa hàng và thực đơn trước khi thử nghiệm. Chỉ cần bổ sung giao diện tự quản lý nếu việc cập nhật dữ liệu thực sự cần thiết cho thử nghiệm MVP.
+Để bảo vệ tiến độ dự án và tuân thủ nguyên tắc *"Less is More"* của giai đoạn MVP, nhóm chính thức loại trừ các hạng mục sau và ghi rõ điều kiện để xem xét lại trong tương lai:
 
-## 5. Proposed MVP Scope
+| Tính năng loại trừ | Lý do loại trừ khỏi MVP (Evidence & Feasibility) | Điều kiện xem xét lại ở giai đoạn sau |
+| :--- | :--- | :--- |
+| **Bản đồ GPS theo dõi tài xế trực tiếp** | Độ phức tạp kỹ thuật cao, gây hao pin thiết bị của người giao hàng; đã được thay thế bằng cơ chế Điểm hẹn cố định + Khung giờ ETA + Trạng thái 5 mốc (**Quyết định D2**). | Khi thử nghiệm thực tế cho thấy thông báo mốc trạng thái + ETA vẫn không giúp sinh viên canh giờ xuống cổng KTX hiệu quả. |
+| **Đánh giá & Chấm sao quán ăn (Reviews/Ratings)** | Chỉ 1/12 (8,3%) sinh viên khảo sát quan tâm; không nằm trên luồng giá trị cốt lõi (**Quyết định D4**). | Khi số lượng quán ăn trên nền tảng mở rộng lớn khiến sinh viên gặp khó khăn trong việc kiểm chứng chất lượng quán lạ. |
+| **Cổng thanh toán tự động & Ví điện tử** | Tốn nhiều công sức tích hợp và kiểm soát lỗi giao dịch; hiển thị mã QR tĩnh của quán và thanh toán khi nhận đồ đã đáp ứng đủ cho MVP. | Khi lượng đơn lớn khiến việc kiểm tra chuyển khoản QR bằng mắt tại điểm giao nhận gây ùn tắc. |
+| **Thu phí tự động 1.000 VNĐ/đơn từ Quán ăn** | Giả định A1 chưa được kiểm chứng trực tiếp với chủ quán (**Quyết định D5**). | Sau khi phỏng vấn và chạy thử nghiệm thực tế chứng minh chủ quán đồng ý trả mức phí này. |
+| **Chat trực tiếp trong ứng dụng (In-app Messaging)** | Xây dựng hệ thống chat tốn nhiều thời gian trong khi biểu mẫu đặt đơn chuẩn hóa + Ghi chú đơn + Deep-link gọi điện đã giải quyết được nhu cầu giao tiếp. | Khi phát sinh nhiều tình huống cần gửi ảnh hoặc trao đổi phức tạp trong lúc chế biến mà cuộc gọi nhanh không đáp ứng tốt. |
 
-### 5.1. Student-side Features
+---
 
-MVP dành cho sinh viên bao gồm:
+## 6. MVP Validation & Success Criteria (Tiêu chí đánh giá thành công của MVP)
 
-1. Xem danh sách cửa hàng tham gia thử nghiệm.
-2. Xem thực đơn và giá món ăn.
-3. Chọn món và tạo đơn hàng.
-4. Cung cấp thông tin cần thiết để cửa hàng chuẩn bị và bàn giao đơn.
-5. Xem trạng thái đơn hàng sau khi đặt.
-6. Xem thông tin cơ bản của đơn đã tạo.
+Khi đưa nguyên mẫu thiết kế và bản cài đặt MVP vào kiểm thử (Usability & Pilot Testing) ở các giai đoạn tiếp theo của môn học, nhóm đánh giá sự thành công dựa trên các chỉ số hành vi cụ thể sau:
 
-Các chức năng này cho phép sinh viên hoàn thành luồng từ tìm món đến tạo đơn và theo dõi tiến trình xử lý.
-
-### 5.2. Shop-side Features
-
-MVP dành cho cửa hàng bao gồm:
-
-1. Truy cập khu vực chức năng dành cho cửa hàng.
-2. Xem danh sách đơn hàng mới.
-3. Xem chi tiết đơn để chuẩn bị món.
-4. Xác nhận hoặc từ chối đơn.
-5. Cập nhật trạng thái xử lý đơn.
-6. Xem thông tin cần thiết để bàn giao hoặc hoàn thành đơn.
-
-Đây là nhóm chức năng cốt lõi vì CampusBite hướng đến việc hỗ trợ cửa hàng tiếp nhận và xử lý đơn, không chỉ tạo thêm một kênh để sinh viên gửi yêu cầu đặt món.
-
-### 5.3. Minimum System Requirements
-
-Để luồng cốt lõi hoạt động nhất quán, MVP cần có:
-
-- Cơ chế xác thực và phân quyền cơ bản giữa sinh viên và cửa hàng.
-- Cơ sở dữ liệu lưu trữ cửa hàng, thực đơn và đơn hàng.
-- Quy tắc chuyển trạng thái đơn rõ ràng, tránh cập nhật trạng thái không hợp lệ.
-- Kiểm tra dữ liệu cần thiết trước khi tạo hoặc xử lý đơn.
-- Xử lý các trường hợp lỗi cơ bản, chẳng hạn tạo đơn thất bại hoặc không tìm thấy đơn.
-- Cơ chế để sinh viên xem được trạng thái mới nhất sau khi cửa hàng cập nhật.
-
-Các yêu cầu này không nhất thiết phải trở thành những chức năng giao diện riêng biệt, nhưng cần được tính đến khi thiết kế và ước lượng công sức.
-
-### 5.4. Scope Reduction for the Initial Prototype
-
-Để giảm rủi ro vượt quá nguồn lực, nhóm có thể giới hạn bản thử nghiệm đầu tiên như sau:
-
-- Chỉ đưa vào một số cửa hàng và thực đơn được chuẩn bị sẵn.
-- Chưa cần giao diện quản trị thực đơn đầy đủ nếu nhóm có thể khởi tạo dữ liệu trước khi thử nghiệm.
-- Chỉ triển khai các trạng thái đơn cần thiết để hoàn thành luồng cốt lõi.
-- Chưa tích hợp thanh toán trực tuyến; phương thức thanh toán hoặc thanh toán khi nhận món sẽ được quy định rõ trong thử nghiệm.
-- Chưa triển khai bản đồ tài xế trực tiếp, tối ưu tuyến đường hoặc hệ thống khuyến mãi.
-- Chỉ triển khai một phương án cung cấp thông tin nhận món trong giai đoạn đầu, sau khi nhóm xác định được phương án khả thi để thử nghiệm.
-
-Những giới hạn này giúp nhóm tập trung vào việc kiểm tra luồng giá trị chính thay vì xây dựng một hệ thống giao đồ ăn đầy đủ ngay từ đầu.
-
-## 6. Features Intentionally Excluded from the MVP
-
-| Chức năng bị loại hoặc hoãn | Lý do |
-|---|---|
-| Theo dõi vị trí tài xế theo thời gian thực | Tăng độ phức tạp kỹ thuật; khảo sát hiện tại chưa xác nhận rằng có thể bỏ nhu cầu này ở mọi nhóm người dùng |
-| Tích hợp thanh toán trực tuyến | Không bắt buộc để kiểm tra luồng đặt và xử lý đơn trong bản thử nghiệm đầu |
-| Khuyến mãi và tích điểm | Không trực tiếp kiểm chứng giả thuyết về quy trình xử lý đơn |
-| Đánh giá và xếp hạng nâng cao | Cần dữ liệu và người dùng thực tế; chưa phải điều kiện để hoàn thành luồng cốt lõi |
-| Tối ưu tuyến đường giao hàng | Vượt quá phạm vi kiểm chứng ban đầu |
-| Phân tích kinh doanh chuyên sâu cho cửa hàng | Có thể xem xét sau khi đã có dữ liệu vận hành |
-| Tìm kiếm và lọc nâng cao | Có thể trì hoãn khi số cửa hàng trong bản thử nghiệm còn giới hạn |
-
-Nhóm sẽ xem xét lại các chức năng này khi có bằng chứng cho thấy chúng là điều kiện quan trọng để người dùng hoàn thành tác vụ hoặc tiếp tục sử dụng sản phẩm.
-
-## 7. Evidence and Unresolved Assumptions
-
-Phạm vi MVP hiện dựa trên một số bằng chứng ban đầu và vẫn còn những giả thuyết chưa được xác minh.
-
-| Nội dung | Bằng chứng hoặc tình trạng hiện tại | Hệ quả đối với MVP |
-|---|---|---|
-| Sinh viên cần biết trạng thái đơn | 8/12 sinh viên thuộc nhóm mục tiêu cho biết họ không biết trạng thái đơn | Ưu tiên cập nhật và hiển thị trạng thái |
-| Sinh viên gặp khó khăn khi biết thời gian món đến | 9/12 cho biết họ không biết chính xác thời gian món đến | Cần đánh giá liệu trạng thái đơn có đủ hữu ích; chưa nên cam kết ETA chính xác nếu chưa có cơ chế hỗ trợ |
-| Sinh viên có chấp nhận ứng dụng không có tracking tài xế không | 2/12 chắc chắn đồng ý; 5/12 có thể cân nhắc; 3/12 chưa chắc chắn; 2/12 không đồng ý theo các mức độ khác nhau | Chưa thể kết luận việc bỏ tracking là phù hợp với tất cả người dùng; cần thử nghiệm và giới hạn tuyên bố |
-| Cửa hàng có gặp vấn đề khi nhận đơn qua nhiều kênh không | Chưa có dữ liệu trực tiếp từ cửa hàng | Cần phỏng vấn hoặc quan sát quy trình thực tế |
-| Cửa hàng có chấp nhận trả 1.000đ/đơn không | Chưa được kiểm chứng với cửa hàng | Không xem mức phí là mô hình doanh thu đã được xác nhận |
-| Sinh viên và cửa hàng có thể hoàn thành quy trình trên cùng một nền tảng không | Chưa có kết quả thử nghiệm MVP được báo cáo | Cần kiểm thử luồng đầu-cuối với người tham gia thực tế |
-
-Các số liệu khảo sát phản ánh câu trả lời tự báo cáo từ một mẫu nhỏ, không đại diện cho toàn bộ sinh viên tại Làng Đại học. Vì vậy, chúng được sử dụng để định hướng ưu tiên ban đầu, không phải bằng chứng xác nhận chắc chắn nhu cầu thị trường.
-
-## 8. MVP Success Criteria
-
-Nhóm sẽ đánh giá MVP dựa trên khả năng hoàn thành luồng cốt lõi và mức độ hữu ích đối với người dùng, thay vì chỉ đếm số chức năng đã triển khai.
-
-Các ngưỡng dưới đây là **mục tiêu thử nghiệm đề xuất**, chưa phải kết quả đã đạt được. Nhóm cần điều chỉnh chúng phù hợp với số người tham gia và thời gian thực tế.
-
-| Tiêu chí | Cách đánh giá | Mục tiêu thử nghiệm đề xuất |
-|---|---|---|
-| Sinh viên tạo được đơn | Quan sát người tham gia chọn món và gửi đơn | Ít nhất 8/10 người hoàn thành tác vụ mà không cần trợ giúp trực tiếp |
-| Cửa hàng xử lý được đơn | Quan sát cửa hàng xem, xác nhận và cập nhật trạng thái đơn thử nghiệm | Ít nhất 2 cửa hàng tham gia thử nghiệm hoàn thành quy trình nếu nhóm tuyển được đủ đối tác |
-| Trạng thái nhất quán | Đối chiếu trạng thái hiển thị ở hai phía sau khi cập nhật | Không có sai lệch trạng thái trong các trường hợp thử nghiệm đã xác định |
-| Hoàn thành luồng đầu-cuối | Thực hiện một đơn thử nghiệm từ lúc tạo đến lúc bàn giao hoặc hoàn thành | Có thể thực hiện và ghi nhận kết quả của toàn bộ luồng |
-| Khả năng sử dụng | Ghi nhận lỗi, điểm gây nhầm lẫn và nhu cầu trợ giúp | Xác định được các trở ngại chính cần sửa trước lần thử nghiệm tiếp theo |
-| Mức độ chấp nhận | Thu thập phản hồi sau khi người tham gia thực hiện tác vụ | Ghi nhận rõ lý do muốn tiếp tục sử dụng hoặc từ chối sử dụng |
-
-Nếu số lượng cửa hàng tham gia không đủ, nhóm cần ghi rõ giới hạn này và không kết luận rằng quy trình phía cửa hàng đã được xác thực.
-
-## 9. Dependencies and Constraints
-
-Các chức năng cốt lõi có quan hệ phụ thuộc như sau:
-
-- Xem thực đơn và tạo đơn phụ thuộc vào dữ liệu cửa hàng, món ăn và giá.
-- Cửa hàng xem và xác nhận đơn phụ thuộc vào việc đơn được lưu trữ và truy xuất chính xác.
-- Sinh viên theo dõi trạng thái phụ thuộc vào cơ chế cập nhật trạng thái từ cửa hàng.
-- Phân quyền phụ thuộc vào cơ chế xác thực và xác định vai trò người dùng.
-- Bàn giao hoặc hoàn thành đơn phụ thuộc vào việc nhóm xác định trạng thái kết thúc và quy trình nhận món phù hợp.
-- Thử nghiệm quy trình đầu-cuối phụ thuộc vào khả năng huy động người tham gia ở cả hai phía.
-
-Thời gian học phần, năng lực kỹ thuật và khả năng tiếp cận cửa hàng là các ràng buộc chính. Vì vậy, nhóm cần chia MVP thành những User Stories có thể triển khai và kiểm thử độc lập, đồng thời bảo đảm chúng kết nối được thành luồng giá trị hoàn chỉnh.
-
-## 10. Final Scope Decision
-
-Trong giai đoạn hiện tại, nhóm đề xuất **giữ phạm vi MVP ở luồng đặt món và xử lý đơn cơ bản cho cả sinh viên lẫn cửa hàng**.
-
-Các chức năng bắt buộc gồm xem cửa hàng và thực đơn, tạo đơn, tiếp nhận hoặc từ chối đơn, cập nhật trạng thái, xem trạng thái và lưu trữ dữ liệu nhất quán. Phân quyền và xử lý lỗi cơ bản là điều kiện kỹ thuật cần thiết để luồng này hoạt động.
-
-Các chức năng như quản lý thực đơn đầy đủ, thông báo nâng cao, tìm kiếm nâng cao, đánh giá, khuyến mãi, thanh toán trực tuyến và tracking tài xế được giới hạn hoặc hoãn để bảo đảm tính khả thi.
-
-Phạm vi này sẽ được điều chỉnh nếu phỏng vấn cửa hàng, thử nghiệm prototype hoặc kiểm thử MVP cho thấy một giả thuyết quan trọng không đúng. Mục tiêu không phải hoàn thành nhiều tính năng nhất, mà là tạo ra một sản phẩm đủ nhỏ để kiểm chứng được giá trị cốt lõi của CampusBite.
+| Nhóm mục tiêu | Tiêu chí kiểm chứng | Phương pháp đo lường | Ngưỡng mục tiêu dự kiến (Target Threshold) |
+| :--- | :--- | :--- | :--- |
+| **Khả năng hoàn thành tác vụ của Sinh viên** | Sinh viên có thể tự tìm món, chọn điểm nhận cố định, tạo đơn và hiểu đúng trạng thái đơn hàng + ETA hay không. | Kiểm thử khả năng sử dụng (Usability Testing) theo kịch bản cho trước. | **$\ge 80\%$ (8/10) sinh viên** hoàn thành luồng đặt món trong dưới 2 phút mà không cần người hướng dẫn can thiệp. |
+| **Khả năng thao tác của Cửa hàng** | Người bán có thể nhận đơn, chọn ETA và bấm chuyển trạng thái đơn một cách nhanh chóng mà không bị nhầm lẫn hay không. | Kiểm thử tác vụ trực tiếp với người xử lý đơn tại quán ăn. | Hoàn thành thao tác duyệt và chuyển trạng thái mỗi đơn trong **dưới 10 giây**; không xảy ra lỗi bấm nhầm trạng thái. |
+| **Độ tin cậy của luồng đầu-cuối (End-to-End Flow)** | Sự đồng bộ trạng thái từ lúc Sinh viên đặt đơn đến khi Cửa hàng hoàn tất đơn. | Chạy kiểm thử kịch bản tích hợp giữa tài khoản Sinh viên và tài khoản Cửa hàng. | **100% các lần chuyển trạng thái** (bao gồm cả luồng chính và luồng Từ chối đơn) hiển thị nhất quán ở cả hai phía. |
+| **Kiểm chứng Giả định còn bỏ ngỏ (A1 & A2)** | Mức độ hài lòng với cơ chế Điểm nhận cố định + ETA (thay cho GPS) và phản hồi của chủ quán về mức phí 1.000 VNĐ/đơn sau khi dùng thử luồng MVP. | Phỏng vấn ngắn sau khi người dùng trải nghiệm nguyên mẫu / MVP. | Thu thập được câu trả lời định tính rõ ràng từ ít nhất **3–5 chủ quán thực tế** để chốt quyết định cho Giả định A1. |
