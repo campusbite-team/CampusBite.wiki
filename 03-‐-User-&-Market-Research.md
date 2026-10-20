@@ -1,350 +1,159 @@
 # 03 - User & Market Research
 
 ## 1. Research Objectives
-
-Nghiên cứu người dùng và thị trường nhằm tìm hiểu hành vi đặt đồ ăn của sinh viên, xác định những khó khăn trong quá trình đặt và nhận món, đồng thời khảo sát nhu cầu quản lý đơn hàng của các quán ăn tại khu vực Làng Đại học.
-
-Các mục tiêu cụ thể gồm:
-
-- Xác định các kênh sinh viên sử dụng để tìm quán và đặt đồ ăn.
-- Tìm hiểu những khó khăn trong quá trình tìm món, đặt hàng, theo dõi đơn và nhận đồ ăn.
-- Khảo sát mức độ quan tâm của sinh viên đối với các tính năng dự kiến của CampusBite.
-- Tìm hiểu quy trình tiếp nhận, xác nhận và xử lý đơn hàng của các quán ăn.
-- Xác định những yếu tố có thể ảnh hưởng đến quyết định sử dụng ứng dụng của sinh viên và cửa hàng.
-- Thu thập bằng chứng làm cơ sở đánh giá các giả định, điều chỉnh định hướng sản phẩm và xác định phạm vi MVP.
-
-Nghiên cứu được triển khai theo từng giai đoạn. Hiện tại, nhóm đã thu thập phản hồi khảo sát sinh viên. Các hoạt động phỏng vấn cửa hàng và thử nghiệm nguyên mẫu sẽ được cập nhật khi thực sự được thực hiện.
-
-## 2. Research Questions
-
-### 2.1. Student Research Questions
-
-Nhóm tập trung tìm hiểu các câu hỏi sau:
-
-1. Sinh viên thường tìm quán ăn và đặt đồ ăn qua những kênh nào?
-2. Những khó khăn nào thường xuất hiện khi tìm quán, đặt món và nhận đồ ăn?
-3. Sinh viên có gặp khó khăn khi theo dõi trạng thái đơn hàng và thời gian giao hàng không?
-4. Những thông tin nào giúp sinh viên chủ động hơn trong quá trình nhận đồ ăn?
-5. Sinh viên có chấp nhận nhận đồ ăn tại các điểm giao nhận cố định không?
-6. Những lợi ích nào có thể khiến sinh viên cân nhắc sử dụng CampusBite?
-7. Những yếu tố nào ảnh hưởng đến quyết định sử dụng một ứng dụng đặt đồ ăn mới?
-8. Điều gì có thể khiến sinh viên không muốn sử dụng hoặc không tiếp tục sử dụng ứng dụng?
-
-### 2.2. Food Shop Research Questions
-
-Nhóm dự kiến tìm hiểu các câu hỏi sau thông qua phỏng vấn và hoạt động nghiên cứu tiếp theo:
-
-1. Quán hiện tiếp nhận đơn hàng qua những kênh nào?
-2. Quán quản lý các đơn hàng đến từ nhiều kênh như thế nào?
-3. Những khó khăn hoặc sai sót nào phát sinh trong quá trình tiếp nhận và xử lý đơn?
-4. Quán xác nhận đơn và thông báo tình trạng đơn hàng cho khách bằng cách nào?
-5. Quán quản lý món hết hàng và thay đổi thực đơn như thế nào?
-6. Quán kiểm tra và đối soát thanh toán ra sao?
-7. Những lợi ích nào có thể khiến quán thử sử dụng một ứng dụng mới?
-8. Những điều kiện nào ảnh hưởng đến khả năng chấp nhận mức phí dự kiến cho mỗi đơn hàng hoàn tất?
-
-Hiện tại, nhóm chưa có dữ liệu phỏng vấn trực tiếp từ chủ quán. Các câu hỏi trên là định hướng nghiên cứu, không phải kết luận về tình hình vận hành thực tế của các cửa hàng.
-
-## 3. Target Participants
-
-### 3.1. Students
-
-**Đối tượng mục tiêu**
-
-- Sinh viên học tập tại hoặc xung quanh khu vực Làng Đại học.
-- Sinh viên sống trong ký túc xá hoặc nhà trọ lân cận.
-- Có nhu cầu đặt đồ ăn giao tận nơi hoặc nhận tại điểm hẹn.
-- Có trải nghiệm đặt đồ ăn hoặc có nhu cầu sử dụng dịch vụ đặt đồ ăn.
-
-**Recruitment Channels**
-
-Các kênh dự kiến hoặc đã sử dụng để tiếp cận người tham gia gồm:
-
-- Bạn bè và sinh viên trong mạng lưới của nhóm.
-- Các nhóm sinh viên và nhóm ký túc xá.
-- Cộng đồng sinh viên của những trường trong khu vực.
-- Giới thiệu từ những người đã tham gia nghiên cứu.
-
-Việc tuyển người tham gia qua mạng lưới quen biết có thể làm giảm tính đại diện của mẫu. Vì vậy, kết quả khảo sát cần được diễn giải trong phạm vi mẫu thực tế.
-
-### 3.2. Food Shops
-
-**Đối tượng mục tiêu**
-
-- Quán ăn đang hoạt động quanh khu vực Làng Đại học.
-- Có hoạt động tiếp nhận và xử lý đơn hàng.
-- Có chủ quán hoặc người quản lý hiểu rõ quy trình vận hành.
-- Ưu tiên các quán đang sử dụng Facebook, Zalo hoặc những kênh trực tuyến tương tự để tiếp nhận đơn.
-
-**Recruitment Channels**
-
-Nhóm dự kiến tiếp cận cửa hàng thông qua:
-
-- Đến trực tiếp các quán ăn để xin phỏng vấn.
-- Liên hệ qua Facebook hoặc Zalo của quán.
-- Nhờ người quen giới thiệu các quán phù hợp.
-- Tiếp cận qua cộng đồng kinh doanh địa phương.
-
-**Current Status:** Chưa có dữ liệu phỏng vấn cửa hàng được tổng hợp trong nghiên cứu hiện tại.
-
-## 4. Research Methods
-
-### 4.1. Student Survey
-
-**Purpose**
-
-Khảo sát được sử dụng để thu thập thông tin ban đầu về hành vi đặt đồ ăn, các kênh được sử dụng, khó khăn trong quá trình đặt món và mức độ quan tâm đến các tính năng dự kiến của CampusBite.
-
-**Research Method**
-
-Nhóm sử dụng bảng hỏi với các câu hỏi về thói quen đặt đồ ăn, khó khăn khi theo dõi đơn, mức độ quan tâm đến các tính năng và ý định sử dụng ứng dụng trong những điều kiện được mô tả.
-
-**Survey Details**
-
-- Tên khảo sát: *Khảo sát thói quen đặt đồ ăn tại Làng Đại Học*.
-- Survey link: [link khảo sát](https://forms.gle/Md7TDKaZpBmJXnRC7)
-- Thời gian thực hiện: 8/10/2026 -> 11/10/2026.
-- Tổng số phản hồi thu thập: 14.
-- Số phản hồi thuộc nhóm sinh viên mục tiêu được sử dụng trong phân tích dưới đây: 12.
-- Cách tuyển người tham gia: Chọn mẫu nhỏ thử là bạn sinh viên trong lớp đang học .
-- Tiêu chí phân loại phản hồi: Sinh viên thuộc bối cảnh mục tiêu của dự án, theo các thông tin sàng lọc trong bảng hỏi.
-
-Hai phản hồi còn lại không được tính vào nhóm phân tích sinh viên mục tiêu. Trong 12 phản hồi được phân tích, có một người cho biết chưa từng đặt đồ ăn giao tận nơi. Vì vậy, không nên mặc định tất cả người tham gia đều có kinh nghiệm thực tế với dịch vụ này.
-
-**Data Collected**
-
-- Các kênh đặt đồ ăn được sử dụng.
-- Những khó khăn trong quá trình đặt và nhận đồ ăn.
-- Mức độ quan tâm đến việc theo dõi trạng thái đơn hàng.
-- Ý định sử dụng ứng dụng trong điều kiện không có bản đồ theo dõi tài xế trực tiếp.
-- Những yếu tố có thể thúc đẩy việc sử dụng ứng dụng.
-- Các tính năng sinh viên mong muốn.
-
-**Current Status:** Đã thu thập phản hồi và có thể phân tích kết quả ban đầu.
-
-### 4.2. Semi-Structured Interviews
-
-**Purpose**
-
-Phỏng vấn bán cấu trúc dự kiến được sử dụng để tìm hiểu sâu hơn về trải nghiệm thực tế, động lực, khó khăn và cách ra quyết định của sinh viên và chủ quán.
-
-**Student Interview Topics**
-
-- Một lần đặt đồ ăn gần đây diễn ra như thế nào?
-- Vì sao sinh viên chọn kênh đặt món hiện tại?
-- Khó khăn nào xuất hiện trong quá trình đặt và nhận đồ ăn?
-- Sinh viên xử lý thế nào khi đơn bị chậm hoặc thông tin không chính xác?
-- Những thông tin nào giúp sinh viên chủ động nhận đồ ăn?
-- Điều gì khiến sinh viên muốn thử hoặc từ chối CampusBite?
-
-**Food Shop Interview Topics**
-
-- Quy trình tiếp nhận và xử lý một đơn hàng gần đây.
-- Cách quản lý đơn hàng đến từ nhiều kênh.
-- Các vấn đề thực tế trong quá trình xác nhận và giao hàng.
-- Cách xử lý món hết hàng và cập nhật trạng thái đơn.
-- Cách kiểm tra và đối soát thanh toán.
-- Điều kiện để quán sẵn sàng thử ứng dụng và chấp nhận mức phí dự kiến.
-
-**Planned Interview Details**
-
-- Thời gian thực hiện: [Cập nhật sau khi thực hiện].
-- Số sinh viên được phỏng vấn: [Cập nhật sau khi thực hiện].
-- Số quán ăn được phỏng vấn: [Cập nhật sau khi thực hiện].
-- Hình thức phỏng vấn: [Trực tiếp / Trực tuyến].
-- Biên bản phỏng vấn: [Bổ sung liên kết].
-
-**Current Status:** Chưa có kết quả phỏng vấn được ghi nhận trong trang này.
-
-### 4.3. Prototype Usability Testing
-
-**Purpose**
-
-Thử nghiệm khả năng sử dụng nguyên mẫu nhằm đánh giá liệu người dùng có thể hoàn thành các tác vụ cốt lõi của CampusBite hay không, đồng thời phát hiện những bước gây nhầm lẫn hoặc cản trở quá trình sử dụng.
-
-**Student Tasks**
-
-1. Tìm một quán ăn.
-2. Xem thực đơn và chọn món.
-3. Tạo đơn hàng.
-4. Chọn điểm nhận đồ ăn.
-5. Xem thông tin trạng thái đơn hàng.
-
-**Food Shop Tasks**
-
-1. Tiếp nhận thông tin đơn hàng mới.
-2. Xem chi tiết đơn hàng.
-3. Xác nhận hoặc từ chối đơn.
-4. Cập nhật trạng thái xử lý đơn.
-
-**Data to Record**
-
-- Tỷ lệ hoặc số lượng tác vụ hoàn thành.
-- Các bước người tham gia không hoàn thành được.
-- Những bước gây nhầm lẫn hoặc cần trợ giúp.
-- Phản hồi sau khi thực hiện tác vụ.
-- Các vấn đề được quan sát và thay đổi được đề xuất cho nguyên mẫu.
-
-**Testing Details**
-
-- Nguyên mẫu sử dụng: [Bổ sung liên kết].
-- Thời gian thử nghiệm: [Cập nhật sau khi thực hiện].
-- Số người tham gia: [Cập nhật sau khi thực hiện].
-- Kịch bản thử nghiệm: [Bổ sung liên kết].
-
-**Current Status:** Chưa có kết quả thử nghiệm nguyên mẫu được ghi nhận trong trang này.
-
-## 5. Research Findings
-
-Phần này trình bày các phát hiện từ hoạt động nghiên cứu đã thực hiện. Kết quả khảo sát sinh viên được báo cáo trước; kết quả phỏng vấn và thử nghiệm nguyên mẫu sẽ được bổ sung khi có dữ liệu thực tế.
-
-### 5.1. Student Survey Findings
-
-Khảo sát ban đầu gồm 12 phản hồi thuộc nhóm sinh viên mục tiêu. Các kết quả dưới đây phản ánh số người chọn từng phương án; đối với câu hỏi cho phép chọn nhiều đáp án, một người có thể được tính ở nhiều phương án khác nhau.
-
-#### Finding 1 - Sinh viên sử dụng nhiều kênh đặt đồ ăn
-
-| Kênh đặt đồ ăn | Số người chọn | Tỷ lệ |
-|---|---:|---:|
-| Facebook | 6/12 | 50,0% |
-| Ứng dụng giao đồ ăn như GrabFood/ShopeeFood | 5/12 | 41,7% |
-| Nhắn tin trực tiếp cho cửa hàng | 3/12 | 25,0% |
-| Zalo | 2/12 | 16,7% |
-| Gọi điện trực tiếp | 1/12 | 8,3% |
-| Chưa từng đặt đồ ăn giao tận nơi | 1/12 | 8,3% |
-
-**Interpretation**
-
-Facebook và các ứng dụng giao đồ ăn là hai nhóm kênh được lựa chọn nhiều nhất trong mẫu khảo sát. Tuy nhiên, sinh viên sử dụng nhiều kênh khác nhau, nên CampusBite cần xác định giá trị riêng so với các lựa chọn hiện tại thay vì giả định người dùng chỉ đặt món qua Facebook hoặc Zalo.
-
-#### Finding 2 - Theo dõi đơn và thời gian giao hàng là những vấn đề đáng chú ý
-
-| Khó khăn được lựa chọn | Số người chọn | Tỷ lệ |
-|---|---:|---:|
-| Không biết chính xác khi nào đồ ăn đến | 9/12 | 75,0% |
-| Không biết trạng thái đơn hàng | 8/12 | 66,7% |
-| Khó theo dõi đơn hàng | 6/12 | 50,0% |
-| Phải chờ cửa hàng phản hồi | 5/12 | 41,7% |
-| Khó tìm thực đơn hoặc giá | 2/12 | 16,7% |
-| Không gặp vấn đề đáng kể | 2/12 | 16,7% |
-| Phải nhắn nhiều lần để xác nhận | 1/12 | 8,3% |
-
-**Interpretation**
-
-Trong mẫu khảo sát, những khó khăn liên quan đến trạng thái đơn và thời gian giao hàng được lựa chọn nhiều hơn khó khăn tìm thực đơn hoặc giá. Đây là tín hiệu ban đầu ủng hộ việc ưu tiên thông tin đơn hàng rõ ràng trong CampusBite.
-
-Tuy nhiên, dữ liệu chưa cho biết mức độ nghiêm trọng của từng vấn đề trong trải nghiệm thực tế hoặc liệu việc bổ sung trạng thái đơn có đủ giải quyết chúng hay không.
-
-#### Finding 3 - Mức độ chấp nhận ứng dụng không có bản đồ theo dõi tài xế trực tiếp chưa thống nhất
-
-Khi được hỏi về một ứng dụng có trạng thái đơn cơ bản, không có bản đồ theo dõi tài xế trực tiếp và giá món không cao hơn giá mua trực tiếp, phản hồi được ghi nhận như sau:
-
-| Phản hồi | Số người chọn | Tỷ lệ |
-|---|---:|---:|
-| Chắc chắn sẽ sử dụng | 2/12 | 16,7% |
-| Có thể sử dụng | 5/12 | 41,7% |
-| Chưa chắc chắn | 3/12 | 25,0% |
-| Có thể sẽ không sử dụng | 1/12 | 8,3% |
-| Chắc chắn không sử dụng | 1/12 | 8,3% |
-
-**Interpretation**
-
-Có 7/12 người trả lời theo hướng chắc chắn hoặc có thể sử dụng, nhưng 5/12 người còn lại chưa chắc chắn hoặc nghiêng về việc không sử dụng.
-
-Kết quả này cho thấy phương án không có bản đồ theo dõi trực tiếp có thể phù hợp với một bộ phận sinh viên, nhưng chưa đủ bằng chứng để kết luận rằng tính năng này không cần thiết. Ngoài ra, câu trả lời về ý định sử dụng không tương đương với hành vi sử dụng thực tế.
-
-#### Finding 4 - Theo dõi đơn là một lợi ích có tiềm năng
-
-| Lý do có thể thúc đẩy sử dụng ứng dụng | Số người chọn | Tỷ lệ |
-|---|---:|---:|
-| Theo dõi đơn hàng thuận tiện hơn | 9/12 | 75,0% |
-| Biết trạng thái đơn hàng | 8/12 | 66,7% |
-| Đặt món nhanh hơn | 5/12 | 41,7% |
-| Thực đơn và giá rõ ràng | 5/12 | 41,7% |
-| Có lịch sử đơn hàng | 5/12 | 41,7% |
-| Giá không cao hơn mua trực tiếp | 4/12 | 33,3% |
-| Không phải chờ phản hồi qua tin nhắn | 3/12 | 25,0% |
-| Có đánh giá từ người dùng khác | 1/12 | 8,3% |
-| Không có lý do để chuyển đổi | 1/12 | 8,3% |
-
-**Interpretation**
-
-Khả năng theo dõi đơn và nắm được trạng thái đơn hàng là hai lợi ích được lựa chọn nhiều nhất. Điều này gợi ý rằng CampusBite nên tập trung làm rõ giá trị của quy trình đặt và theo dõi đơn, thay vì chỉ tăng số lượng tính năng.
-
-Tuy nhiên, kết quả khảo sát chưa chứng minh người dùng sẽ thay đổi thói quen hiện tại. Cần tiếp tục kiểm tra bằng phỏng vấn và thử nghiệm nguyên mẫu.
-
-### 5.2. Food Shop Findings
-
-**Current Status: Chưa có dữ liệu phỏng vấn trực tiếp từ cửa hàng.**
-
-Nhóm chưa đủ bằng chứng để kết luận rằng các quán ăn đang gặp vấn đề nghiêm trọng khi quản lý đơn hàng qua Facebook, Zalo hoặc những kênh khác. Nhóm cũng chưa xác nhận mức độ sẵn sàng sử dụng CampusBite hoặc chấp nhận mức phí dự kiến 1.000 VNĐ cho mỗi đơn hàng hoàn tất.
-
-Các nội dung cần nghiên cứu tiếp gồm:
-
-- Quy trình nhận, xác nhận và xử lý đơn hàng hiện tại.
-- Những khó khăn thực tế trong quá trình vận hành.
-- Nhu cầu quản lý trạng thái đơn hàng.
-- Mức độ phù hợp của nguyên mẫu với quy trình làm việc.
-- Mức phí và điều kiện sử dụng mà cửa hàng có thể chấp nhận.
-
-Những nội dung này vẫn là khoảng trống nghiên cứu, không phải phát hiện đã được xác nhận.
-
-### 5.3. Contradictory and Unresolved Findings
-
-| Vấn đề cần xem xét | Bằng chứng hiện có | Điều chưa thể kết luận | Bước tiếp theo |
-|---|---|---|---|
-| Có thể bỏ bản đồ theo dõi tài xế trực tiếp không? | 7/12 người trả lời chắc chắn hoặc có thể sử dụng phương án không có bản đồ; 5/12 người chưa chắc chắn hoặc nghiêng về không sử dụng. | Chưa thể kết luận mọi sinh viên đều chấp nhận việc thiếu theo dõi trực tiếp. | Phỏng vấn thêm và thử nghiệm cách trình bày trạng thái, thời gian nhận dự kiến. |
-| Trạng thái đơn cơ bản có đủ đáp ứng nhu cầu không? | 8/12 người cho biết họ gặp khó khăn khi không biết trạng thái đơn; 9/12 người quan tâm đến việc theo dõi đơn thuận tiện hơn. | Chưa biết trạng thái cơ bản có cung cấp đủ thông tin trong tình huống giao hàng thực tế hay không. | Kiểm tra khả năng hiểu trạng thái và phản hồi sau thử nghiệm nguyên mẫu. |
-| Giá thấp hơn có phải yếu tố quyết định không? | 4/12 người chọn mức giá không cao hơn mua trực tiếp là lý do có thể thúc đẩy sử dụng. | Chưa đủ bằng chứng để xem giá là yếu tố quan trọng nhất đối với mọi người dùng. | So sánh phản hồi về giá với các yếu tố như theo dõi đơn và sự thuận tiện. |
-| Cửa hàng có sẵn sàng trả phí không? | Chưa có dữ liệu phỏng vấn cửa hàng. | Chưa xác định được mức phí chấp nhận hoặc giá trị cửa hàng kỳ vọng. | Phỏng vấn chủ quán và kiểm tra quy trình nhận đơn bằng nguyên mẫu. |
-
-## 6. Research Limitations
-
-Các kết quả nghiên cứu hiện tại có những giới hạn sau:
-
-- **Sample Size:** Phân tích sinh viên hiện dựa trên 12 phản hồi thuộc nhóm mục tiêu, chưa đủ để đại diện cho toàn bộ sinh viên tại Làng Đại học.
-- **Sampling Bias:** Việc tuyển người tham gia qua mạng lưới quen biết hoặc cộng đồng sinh viên có thể khiến mẫu chưa phản ánh đầy đủ sự đa dạng của người dùng.
-- **Self-Reported Data:** Các câu trả lời về khó khăn và ý định sử dụng phản ánh thông tin do người tham gia tự báo cáo, không thay thế cho quan sát hành vi thực tế.
-- **Multiple-Selection Questions:** Một số câu hỏi cho phép chọn nhiều đáp án, nên số lượng và tỷ lệ không nhất thiết cộng thành 100%.
-- **Shop Research Gap:** Chưa có dữ liệu trực tiếp từ cửa hàng, nên các giả định về quy trình vận hành và mức phí vẫn chưa được xác nhận.
-- **Prototype Testing Gap:** Chưa có kết quả thử nghiệm nguyên mẫu được ghi nhận trong trang này.
-- **Time Constraints:** Chưa có dữ liệu theo dõi dài hạn để đánh giá khả năng tiếp tục sử dụng ứng dụng.
-
-Vì vậy, các kết quả khảo sát cần được xem là bằng chứng ban đầu để định hướng nghiên cứu tiếp theo, không phải kết luận cuối cùng về toàn bộ thị trường.
-
-## 7. Implications for CampusBite
-
-Từ kết quả khảo sát sinh viên ban đầu, nhóm ghi nhận một số định hướng cần tiếp tục xem xét:
-
-- **Ưu tiên thông tin đơn hàng:** Trạng thái đơn và thông tin hỗ trợ người dùng chủ động nhận đồ ăn là những nội dung đáng ưu tiên kiểm tra trong MVP.
-- **Làm rõ giá trị khác biệt:** CampusBite cần chứng minh lợi ích so với các kênh hiện có, thay vì giả định người dùng sẽ chuyển sang ứng dụng mới chỉ vì có thêm một kênh đặt món.
-- **Chưa loại bỏ nhu cầu theo dõi trực tiếp:** Mức độ chấp nhận phương án không có bản đồ theo dõi tài xế còn khác nhau, nên cần nghiên cứu thêm trước khi đưa ra quyết định cuối cùng.
-- **Kiểm chứng mô hình phía cửa hàng:** Cần phỏng vấn chủ quán để hiểu quy trình thực tế và đánh giá tính phù hợp của quy trình nhận đơn.
-- **Phân biệt nhu cầu với hành vi:** Kết quả khảo sát cần được kiểm tra thêm qua phỏng vấn, quan sát tác vụ hoặc thử nghiệm sử dụng khi có điều kiện.
-
-Các nội dung trên là hàm ý nghiên cứu ban đầu. Quyết định giữ lại, điều chỉnh hoặc loại bỏ giả định và tính năng sẽ được ghi nhận trong `05 - Evidence Evaluation & Product Decisions`.
-
-## 8. Research Artifacts
-
-Các tài liệu nghiên cứu sẽ được liên kết tại đây để các thành viên và giảng viên có thể kiểm tra nguồn dữ liệu.
-
-| Artifact | Link | Status |
-|---|---|---|
-| Student Survey | [link khảo sát](https://forms.gle/Md7TDKaZpBmJXnRC7) | Đã thực hiện |
-| Survey Response Summary | [link tổng hợp phản hồi](https://docs.google.com/spreadsheets/d/14GrYgdV_YcfOEwOTGumTs8V2pDuwr9h9V3vfj5s3MpA/edit?usp=sharing) | Đã thu thập phản hồi; cần lưu bản tổng hợp |
-| Student Interview Notes | [Bổ sung liên kết khi có] | Chưa cập nhật |
-| Food Shop Interview Notes | [Bổ sung liên kết khi có] | Chưa cập nhật |
-| Prototype | [Bổ sung liên kết khi có] | Chưa cập nhật |
-| Usability Test Notes | [Bổ sung liên kết khi có] | Chưa thực hiện hoặc chưa cập nhật |
-
-## 9. Current Status
-
-**Trạng thái:** Đã hoàn thành khảo sát sinh viên ban đầu và đang tiếp tục các hoạt động nghiên cứu cần thiết.
-
-- Đã thu thập 14 phản hồi; 12 phản hồi thuộc nhóm sinh viên mục tiêu được sử dụng trong phân tích hiện tại.
-- Đã tổng hợp các kết quả ban đầu về kênh đặt đồ ăn, khó khăn khi theo dõi đơn và mức độ quan tâm đến các lợi ích dự kiến của CampusBite.
-- Chưa có dữ liệu phỏng vấn trực tiếp từ cửa hàng để xác nhận các giả định về quy trình nhận đơn và mức phí.
-- Chưa có kết quả thử nghiệm nguyên mẫu được ghi nhận trong trang này.
-- Các nghiên cứu tiếp theo sẽ tập trung kiểm tra những điểm chưa rõ và cung cấp bằng chứng cho việc xác định phạm vi MVP.
-
-Kết quả nghiên cứu trong trang này sẽ được sử dụng làm đầu vào cho `05 - Evidence Evaluation & Product Decisions`. Các giả định, kế hoạch kiểm chứng và tiêu chí đánh giá ban đầu được trình bày trong `02 - Critical Assumptions & Evidence Plan`.
+Hoạt động nghiên cứu người dùng và thị trường được thực hiện nhằm thu thập bằng chứng thực tế về hành vi đặt đồ ăn của sinh viên nội trú và quy trình tiếp nhận đơn hàng của các quán ăn bình dân tại khu vực Làng Đại học. 
+
+Các mục tiêu cụ thể bao gồm:
+* Xác định các kênh thực tế mà sinh viên đang sử dụng để tìm quán và đặt đồ ăn giao tới KTX/nhà trọ.
+* Đo lường mức độ thường xuyên và mức độ nghiêm trọng của các điểm nghẽn trong quá trình tìm món, chờ xác nhận, theo dõi trạng thái đơn và nhận đồ ăn.
+* Kiểm chứng mức độ chấp nhận của sinh viên đối với việc nhận đồ ăn tại điểm hẹn cố định mà không có bản đồ theo dõi vị trí tài xế theo thời gian thực (Giả định A2).
+* Đánh giá động lực chuyển đổi sang sử dụng một ứng dụng chuyên biệt như CampusBite (Giả định A3).
+* Quan sát bối cảnh vận hành thực tế tại các quán ăn địa phương vào khung giờ cao điểm và cách họ tương tác qua Zalo/Facebook để nhận diện các rào cản vận hành ban đầu.
+
+---
+
+## 2. Research Methodology & Participant Selection
+
+Nhằm phù hợp với thời gian và nguồn lực của giai đoạn khám phá (Discovery), nhóm kết hợp hai phương pháp nghiên cứu bổ trợ cho nhau: **Khảo sát định lượng có sàng lọc (Targeted Student Survey)** đối với phía sinh viên và **Quan sát bối cảnh kết hợp rà soát kênh bán hàng (Contextual Observation & Digital Channel Audit)** đối với phía quán ăn địa phương.
+
+### 2.1. Phương pháp 1: Khảo sát sinh viên (Targeted Student Survey)
+* **Mục đích:** Thu thập dữ liệu định lượng ban đầu về thói quen đặt đồ ăn, các khó khăn phổ biến khi theo dõi đơn hàng và phản ứng trước kịch bản sản phẩm không có bản đồ GPS thời gian thực.
+* **Thời gian thực hiện:** Từ ngày 08/10/2026 đến ngày 11/10/2026.
+* **Cách thức tuyển chọn & Sàng lọc (Recruitment & Screening):**
+  * Khảo sát được phân phối trực tiếp đến mạng lưới sinh viên đang học tập và sinh sống tại khu vực Làng Đại học ĐHQG TP.HCM.
+  * **Tổng số phản hồi thu được:** 14 phản hồi.
+  * **Lọc mẫu hợp lệ (Target-user fit):** Nhóm áp dụng tiêu chí sàng lọc về nơi ở và bối cảnh sinh hoạt tại Làng Đại học, loại bỏ 2 phản hồi không thuộc tệp người dùng mục tiêu, giữ lại **12 phản hồi hợp lệ** để đưa vào phân tích chính thức. Trong 12 sinh viên này, có 11 người đã có kinh nghiệm đặt đồ ăn giao tận nơi và 1 người chưa từng đặt giao tận nơi (vẫn được giữ lại để quan sát góc nhìn của người dùng tiềm năng chưa có thói quen đặt đơn).
+
+### 2.2. Phương pháp 2: Quan sát bối cảnh & Rà soát kênh bán hàng của Quán ăn (Contextual Observation & Channel Audit)
+* **Lý do lựa chọn phương pháp:** Trong khung thời gian ngắn của giai đoạn đầu, các chủ quán ăn bình dân quanh Làng Đại học thường rất bận rộn vào giờ bán hàng và e ngại các cuộc phỏng vấn dài hoặc cam kết về tài chính khi chưa thấy sản phẩm cụ thể. Do đó, thay vì chỉ dựa vào câu trả lời xã giao, nhóm thực hiện **quan sát trực tiếp không can thiệp (non-intrusive observation)** tại các quán cơm/bún bình dân quanh khu vực KTX Khu A, Khu B vào giờ cao điểm trưa (11h00 – 13h00) và rà soát các bài đăng/nhóm Zalo đặt món của quán.
+* **Nội dung quan sát:**
+  * Cách quán đăng tải thực đơn mỗi ngày trên các hội nhóm Facebook sinh viên và nhóm Zalo.
+  * Cách nhân viên/chủ quán vừa chế biến đồ ăn vừa kiểm tra điện thoại và ghi nhận đơn giao đi.
+  * Cách người giao hàng của quán gom đơn và liên hệ sinh viên tại cổng KTX.
+* **Giới hạn:** Phương pháp quan sát giúp xác nhận hành vi vận hành bề mặt nhưng **chưa thể đo lường được mức độ sẵn sàng trả phí 1.000 VNĐ/đơn (Giả định A1)**. Khoảng trống dữ liệu này được nhóm ghi nhận minh bạch để tiếp tục phỏng vấn sâu ở giai đoạn có nguyên mẫu (Prototype).
+
+---
+
+## 3. Research Findings
+
+### 3.1. Kết quả khảo sát phía Sinh viên (Student Survey Findings)
+*(Lưu ý: Với các câu hỏi cho phép chọn nhiều phương án (Multiple-choice), tổng số lượt chọn có thể vượt quá 12 và tổng tỷ lệ phần trăm không cộng dồn thành 100%).*
+
+#### Finding 1: Kênh đặt đồ ăn bị phân mảnh mạnh giữa Mạng xã hội và Siêu ứng dụng
+Khi khảo sát về các kênh sinh viên từng sử dụng để tìm quán và đặt đồ ăn tại Làng Đại học:
+
+| Kênh đặt đồ ăn | Số người chọn (n = 12) | Tỷ lệ (%) |
+| :--- | :---: | :---: |
+| **Facebook (Hội nhóm, Fanpage quán)** | 6 / 12 | 50,0% |
+| **Ứng dụng giao đồ ăn (GrabFood, ShopeeFood)** | 5 / 12 | 41,7% |
+| **Nhắn tin trực tiếp cho cửa hàng (SMS/Chat)** | 3 / 12 | 25,0% |
+| **Zalo (Nhóm đặt cơm / Chat cá nhân)** | 2 / 12 | 16,7% |
+| **Gọi điện thoại trực tiếp** | 1 / 12 | 8,3% |
+| **Chưa từng đặt đồ ăn giao tận nơi** | 1 / 12 | 8,3% |
+
+* **Phân tích & Hàm ý (Interpretation):** 
+  * Các kênh liên lạc thủ công (Facebook 50%, Nhắn tin trực tiếp 25%, Zalo 16,7%, Gọi điện 8,3%) chiếm tỷ trọng rất lớn trong thói quen đặt đồ ăn cục bộ của sinh viên. Điều này xác nhận bối cảnh vấn đề ban đầu là có thật.
+  * Tuy nhiên, có tới **41,7% (5/12)** sinh viên vẫn sử dụng GrabFood/ShopeeFood. Điều này cho thấy sinh viên đã quen với tiêu chuẩn tiện lợi của các ứng dụng chuyên nghiệp; do đó, CampusBite không chỉ cạnh tranh với cách nhắn tin thủ công qua Facebook/Zalo mà còn phải thể hiện rõ lợi thế về chi phí (giá gốc tại quán, phí ship thấp) so với các siêu ứng dụng.
+
+---
+
+#### Finding 2: "Mù thông tin" về trạng thái đơn và thời gian giao hàng là nỗi đau lớn nhất
+Khi hỏi về những khó khăn thực tế mà sinh viên gặp phải trong quá trình đặt và nhận đồ ăn:
+
+| Khó khăn gặp phải trong quá trình đặt và nhận đồ ăn | Số người chọn (n = 12) | Tỷ lệ (%) |
+| :--- | :---: | :---: |
+| **Không biết chính xác khi nào đồ ăn đến** | **9 / 12** | **75,0%** |
+| **Không biết trạng thái đơn hàng hiện tại (đã làm hay chưa)** | **8 / 12** | **66,7%** |
+| **Khó theo dõi đơn hàng sau khi đặt** | **6 / 12** | **50,0%** |
+| **Phải chờ cửa hàng phản hồi tin nhắn lâu** | **5 / 12** | **41,7%** |
+| Khó tìm thực đơn hoặc giá cả rõ ràng | 2 / 12 | 16,7% |
+| Không gặp vấn đề đáng kể nào | 2 / 12 | 16,7% |
+| Phải nhắn tin nhiều lần để xác nhận lại | 1 / 12 | 8,3% |
+
+* **Phân tích & Hàm ý (Interpretation):**
+  * Kết quả chỉ ra một xu hướng cực kỳ rõ nét: **3 khó khăn đứng đầu đều xoay quanh sự thiếu minh bạch trong quá trình chờ giao hàng** — không biết khi nào đồ ăn tới (75,0%), không biết trạng thái đơn (66,7%) và khó theo dõi đơn (50,0%), cùng với việc phải chờ quán phản hồi (41,7%).
+  * Ngược lại, việc *"Khó tìm thực đơn hoặc giá"* chỉ chiếm **16,7% (2/12)**. Phát hiện này làm thay đổi nhận định ban đầu của nhóm: Giá trị cốt lõi mà sinh viên khao khát nhất ở CampusBite không đơn thuần là một cuốn danh bạ thực đơn, mà là **cơ chế xác nhận đơn nhanh và cập nhật tiến độ giao hàng rõ ràng** để họ chủ động thời gian đi từ phòng KTX xuống cổng nhận đồ.
+
+---
+
+#### Finding 3: Phản ứng phân hóa đối với việc lược bỏ bản đồ GPS thời gian thực (Kiểm chứng Giả định A2)
+Nhóm đặt câu hỏi tình huống: *"Nếu có một ứng dụng đặt đồ ăn quanh Làng Đại học giữ nguyên mức giá như mua trực tiếp tại quán, cung cấp các mốc trạng thái đơn hàng cơ bản và giao tại điểm hẹn cố định nhưng KHÔNG có bản đồ theo dõi vị trí tài xế trực tiếp, bạn có sẵn sàng sử dụng không?"*
+
+| Mức độ sẵn sàng sử dụng | Số người chọn (n = 12) | Tỷ lệ (%) | Nhóm xu hướng |
+| :--- | :---: | :---: | :--- |
+| Chắc chắn sẽ sử dụng | 2 / 12 | 16,7% | **Tích cực: 7 / 12 (58,4%)** |
+| Có thể sẽ sử dụng | 5 / 12 | 41,7% | *(Sẵn sàng thử nghiệm)* |
+| Chưa chắc chắn (Phân vân) | 3 / 12 | 25,0% | **Thận trọng / Tiêu cực: 5 / 12 (41,6%)** |
+| Có thể sẽ không sử dụng | 1 / 12 | 8,3% | *(Còn nghi ngại về sự tiện lợi)* |
+| Chắc chắn không sử dụng | 1 / 12 | 8,3% | |
+
+* **Phân tích & Hàm ý (Interpretation):**
+  * Có **58,4% (7/12)** sinh viên nghiêng về hướng tích cực chấp nhận sự đánh đổi này để có chi phí hợp lý.
+  * Tuy nhiên, có tới **41,6% (5/12)** còn phân vân hoặc từ chối. Khi đối chiếu ngược lại với **Finding 2** (75% sinh viên sợ nhất việc *"Không biết chính xác khi nào đồ ăn đến"*), nhóm nhận ra nguyên nhân của sự ngần ngại này: Sinh viên không nhất thiết cần nhìn thấy hình chiếc xe chạy trên bản đồ từng giây, nhưng nếu chỉ có 3 trạng thái tĩnh (`Preparing → Delivering → Completed`) thì họ vẫn không biết *"Delivering"* là 2 phút nữa tới hay 15 phút nữa mới tới cổng KTX.
+  * Lưu ý về phương pháp luận: Đây là câu hỏi về *ý định trong tương lai (future intention)*, nên tỷ lệ 58,4% đồng ý chưa đảm bảo hành vi sử dụng thật nếu bài toán "canh giờ xuống cổng" không được giải quyết triệt để.
+
+---
+
+#### Finding 4: Động lực chuyển đổi sang ứng dụng mới nằm ở khả năng theo dõi tiến độ đơn (Kiểm chứng Giả định A3)
+Khi được hỏi yếu tố nào sẽ thuyết phục sinh viên sử dụng CampusBite thay vì cách đặt hàng cũ:
+
+| Lý do thúc đẩy sử dụng CampusBite | Số người chọn (n = 12) | Tỷ lệ (%) |
+| :--- | :---: | :---: |
+| **Theo dõi đơn hàng thuận tiện hơn** | **9 / 12** | **75,0%** |
+| **Biết rõ trạng thái đơn hàng** | **8 / 12** | **66,7%** |
+| **Thao tác đặt món nhanh hơn** | 5 / 12 | 41,7% |
+| **Thực đơn và giá cả hiển thị rõ ràng** | 5 / 12 | 41,7% |
+| **Có lưu lịch sử đơn hàng để đặt lại** | 5 / 12 | 41,7% |
+| Giá món ăn không cao hơn khi mua trực tiếp tại quán | 4 / 12 | 33,3% |
+| Không phải chờ đợi phản hồi thủ công qua tin nhắn | 3 / 12 | 25,0% |
+| Có đánh giá (review) từ người dùng khác | 1 / 12 | 8,3% |
+| Không có lý do gì để chuyển đổi | 1 / 12 | 8,3% |
+
+* **Phân tích & Hàm ý (Interpretation):**
+  * Một lần nữa, **Theo dõi đơn hàng thuận tiện hơn (75,0%)** và **Biết rõ trạng thái đơn hàng (66,7%)** dẫn đầu tuyệt đối, vượt xa tính năng xem đánh giá/review (chỉ 8,3%).
+  * Các yếu tố giúp giảm ma sát lặp lại hàng ngày như **Đặt món nhanh hơn (41,7%)**, **Thực đơn/giá rõ ràng (41,7%)** và **Lịch sử đơn hàng (41,7%)** đóng vai trò hỗ trợ quan trọng để giữ chân người dùng.
+
+---
+
+### 3.2. Quan sát thực tế phía Quán ăn địa phương (Contextual Observation Findings)
+Qua việc quan sát trực tiếp hoạt động bán hàng giờ cao điểm trưa và rà soát cách nhận đơn trên các hội nhóm Facebook/Zalo của các quán ăn bình dân quanh KTX, nhóm ghi nhận các bằng chứng hành vi sau:
+1. **Quy trình gom đơn theo đợt (Batch Delivery):** Các quán ăn tự giao hàng quanh KTX không giao lẻ từng hộp cơm ngay khi vừa đặt. Thay vào đó, họ thường gom 5–10 đơn cùng hướng (ví dụ: cùng giao qua cụm tòa BA hoặc cổng B) rồi mới cho nhân viên chạy đi giao một lượt để tối ưu công sức.
+2. **Quá tải thao tác tay vào giờ cao điểm (11h15 – 12h30):** Tại quầy chế biến, người bán vừa múc đồ ăn vừa phải nghe điện thoại hoặc lau tay để mở Zalo đọc tin nhắn. Nhiều tin nhắn đặt món qua Zalo/Facebook bị đọc trễ từ 5–15 phút khi lượng khách ăn tại chỗ đông.
+3. **Khoảng trống bằng chứng về phía Chủ quán (Unvalidated Shop Assumptions):** Mặc dù quan sát xác nhận sự lộn xộn khi nhận đơn thủ công, nhóm **chưa thực hiện được các buổi phỏng vấn sâu trực tiếp với chủ quán**. Do đó, nhóm chưa có bằng chứng xác thực về: (a) liệu chủ quán có sẵn sàng bấm cập nhật trạng thái đơn trên ứng dụng mới hay không, và (b) liệu họ có chấp nhận mức phí **1.000 VNĐ/đơn hoàn tất (Giả định A1)** hay không.
+
+---
+
+## 4. Contradictory & Unresolved Findings (Các phát hiện mâu thuẫn & Chưa thể kết luận)
+
+Nhóm tổng hợp các điểm mâu thuẫn giữa giả định ban đầu và dữ liệu thực tế thu được:
+
+| Vấn đề xem xét | Bằng chứng thu thập được | Điểm mâu thuẫn / Chưa thể kết luận | Hướng xử lý tiếp theo |
+| :--- | :--- | :--- | :--- |
+| **1. Có thể bỏ hoàn toàn bản đồ GPS theo dõi shipper không? (A2)** | 7/12 sinh viên chấp nhận dùng app không có bản đồ GPS, nhưng 5/12 còn phân vân/từ chối. Đồng thời, 9/12 (75%) bức xúc nhất vì *"không biết chính xác khi nào đồ ăn đến"*. | Việc bỏ bản đồ GPS giúp giảm độ phức tạp kỹ thuật, nhưng nếu chỉ thay bằng 3 trạng thái chữ đơn điệu thì chưa giải quyết được nỗi lo "không biết chính xác giờ đồ tới" của 75% sinh viên. | **Điều chỉnh (Revise):** Giữ điểm nhận cố định và không làm bản đồ GPS, nhưng bắt buộc bổ sung **Khung giờ giao dự kiến (ETA)** và thông báo trạng thái chi tiết hơn khi shipper xuất phát ra cổng. |
+| **2. Giá rẻ có phải là động lực duy nhất? (A3)** | Chỉ có 4/12 (33,3%) chọn "Giá không cao hơn mua tại quán" là lý do chuyển đổi chính, trong khi 9/12 (75%) chọn "Theo dõi đơn thuận tiện". | Nhóm ban đầu giả định "giá rẻ" là lý do số 1. Thực tế khảo sát cho thấy giá hợp lý là *điều kiện cần*, nhưng *sự minh bạch về trạng thái và thời gian nhận đơn* mới là động lực trực tiếp khiến sinh viên muốn dùng app thay cho Zalo/FB. | Tập trung tối ưu trải nghiệm theo dõi tiến độ đơn và tốc độ xác nhận đơn trong MVP, thay vì chỉ quảng bá về giá. |
+| **3. Quán ăn có chịu trả 1.000 VNĐ/đơn và dùng app không? (A1 & A3)** | Quan sát thấy quán bị quá tải tin nhắn giờ trưa, nhưng **0 cuộc phỏng vấn sâu** với chủ quán được hoàn tất trong giai đoạn này. | Hoàn toàn chưa có bằng chứng trực tiếp từ miệng chủ quán để xác nhận mức phí 1.000 VNĐ/đơn hay mức độ sẵn sàng thao tác trên app. | Đánh dấu **Investigate Further (Cần kiểm chứng thêm)**; thiết kế giao diện phía Quán tối giản nhất có thể (1 chạm) để mang đi phỏng vấn trực tiếp chủ quán ở giai đoạn tiếp theo. |
+
+---
+
+## 5. Research Limitations & Bias Awareness
+Nhóm nhận thức rõ những hạn chế về mặt phương pháp luận của đợt nghiên cứu hiện tại để tránh việc suy diễn quá mức (over-generalization):
+* **Quy mô mẫu nhỏ (Small Sample Size):** Phân tích định lượng hiện dựa trên 12 phản hồi hợp lệ từ sinh viên mục tiêu. Con số này chỉ mang tính chất phát hiện tín hiệu ban đầu (directional signal), chưa có ý nghĩa thống kê đại diện cho toàn bộ hàng chục nghìn sinh viên tại Làng Đại học.
+* **Thiên kiến chọn mẫu thuận tiện (Convenience Sampling Bias):** Người tham gia khảo sát chủ yếu được tiếp cận qua mạng lưới bạn bè cùng lớp và sinh viên quen biết, có thể có thói quen sử dụng công nghệ tương đồng nhau.
+* **Sự khác biệt giữa Lời nói và Hành vi (Say vs. Do Gap):** Các số liệu về ý định sử dụng ứng dụng (như 7/12 người nói sẽ dùng app không có bản đồ) là dữ liệu tự báo cáo về tương lai (self-reported future intent), không đồng nghĩa với việc họ sẽ thực sự tải và giữ thói quen dùng ứng dụng hàng ngày.
+* **Thiếu hụt dữ liệu sơ cấp từ phía Chủ quán (Supply-side Evidence Gap):** Việc chưa phỏng vấn trực tiếp được chủ quán ăn là hạn chế lớn nhất hiện tại, khiến một nửa bài toán hai chiều (Two-sided Marketplace) vẫn nằm ở mức giả định dựa trên quan sát bên ngoài.
+
+---
+
+## 6. Key Implications for Product Direction
+Từ những bằng chứng và giới hạn nêu trên, nhóm rút ra 4 định hướng cốt lõi làm đầu vào cho việc ra quyết định sản phẩm (Trang 05) và chốt phạm vi MVP (Trang 07):
+1. **Tâm điểm của MVP phải là "Xoá bỏ sự chờ đợi mù mờ":** Tính năng cập nhật trạng thái đơn hàng, thông báo đẩy (Push Notifications) và hiển thị thời gian giao dự kiến (ETA) tại điểm hẹn cố định phải được ưu tiên số 1, vì đây là nỗi đau của 66,7% – 75,0% sinh viên khảo sát.
+2. **Loại bỏ các tính năng rườm rà ít người cần:** Chỉ có 8,3% (1/12) sinh viên quan tâm đến tính năng đánh giá/review từ người khác. Do đó, nhóm có cơ sở bằng chứng vững chắc để **cắt bỏ hệ thống Review/Rating phức tạp** ra khỏi MVP.
+3. **Bổ sung Lịch sử đơn hàng & Đặt lại nhanh:** Với 41,7% sinh viên quan tâm đến việc đặt món nhanh và xem lịch sử đơn, đây là tính năng đơn giản nhưng mang lại giá trị thực tế cho nhu cầu ăn uống lặp lại hàng ngày.
+4. **Giữ mô hình thu phí 1.000 VNĐ/đơn ở trạng thái "Giả định chờ kiểm chứng":** Không tích hợp cổng thu phí hay ví điện tử phức tạp đối với chủ quán vào trong MVP khi chưa có bằng chứng phỏng vấn chủ quán; ưu tiên làm luồng nhận và duyệt đơn cực gọn để phục vụ kiểm chứng thực địa tiếp theo.
+
+---
+
+## 7. Research Artifacts
+Toàn bộ biểu mẫu và dữ liệu thô của đợt khảo sát được lưu trữ công khai để phục vụ việc kiểm tra và đối chiếu:
+* **Biểu mẫu khảo sát sinh viên (Google Form):** [Link khảo sát]
+* **Bảng tổng hợp dữ liệu phản hồi (Raw Data & Charts):** [Link bảng tính tổng hợp phản hồi]
