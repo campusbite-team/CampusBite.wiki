@@ -1,127 +1,115 @@
 # 08 - User Stories
 
 ## 1. Overview
+Trang này chuyển hóa các quyết định sản phẩm (Trang 05) và phạm vi tính năng MVP (Trang 07) thành danh sách **User Stories** cụ thể cùng các tiêu chí nghiệm thu (**Acceptance Criteria**).
 
-Trang này xác định các User Stories quan trọng cho MVP của CampusBite, dựa trên phạm vi đề xuất tại trang `07 - Impact-Effort Matrix & MVP Scope`.
+Mỗi User Story được xây dựng nghiêm ngặt theo cấu trúc chuẩn nhằm tập trung vào giá trị thực tế mang lại cho người dùng chứ không mô tả tác vụ lập trình đơn thuần:
 
-User Stories mô tả mục tiêu và giá trị mà người dùng mong muốn đạt được, theo cấu trúc:
+> **As a** `[User Role]`, **I want to** `[Goal / Action]`, **so that** `[Value / Benefit]`.  
+> *(Là một `[Vai trò người dùng]`, tôi muốn `[Mục tiêu / Hành động]`, để `[Giá trị / Lợi ích nhận được]`.)*
 
-> As a [user], I want to [goal], so that [value].
+Hệ thống CampusBite phục vụ hai nhóm tác nhân chính có sự phụ thuộc lẫn nhau trên luồng giá trị cốt lõi:
+* **Sinh viên (Student):** Khám phá quán ăn địa phương, đặt món có cấu trúc đến điểm hẹn cố định quanh KTX và theo dõi sát tiến độ giao hàng cùng khung giờ dự kiến.
+* **Cửa hàng (Shop Owner / Staff):** Tiếp nhận đơn hàng tập trung, phản hồi khả năng phục vụ kèm giờ giao dự kiến và cập nhật nhanh trạng thái đơn bằng các thao tác chạm tối giản.
 
-CampusBite có hai nhóm người dùng chính:
+---
 
-- **Sinh viên:** tìm cửa hàng, xem thực đơn, đặt món và theo dõi trạng thái đơn hàng.
-- **Chủ hoặc quản lý cửa hàng:** tiếp nhận đơn, kiểm tra thông tin và cập nhật tiến trình xử lý đơn hàng.
+## 2. Priority Levels Definition
 
-Các User Stories được đề xuất dựa trên bằng chứng khảo sát hiện có, định hướng sản phẩm và những giả thuyết cần kiểm chứng. Mức ưu tiên có thể thay đổi sau khi nhóm phỏng vấn cửa hàng, thử nghiệm prototype và đánh giá tính khả thi kỹ thuật.
+| Mức ưu tiên | Ý nghĩa trong phạm vi MVP |
+| :--- | :--- |
+| **P1 – Must Have** | Bắt buộc phải có để vận hành trọn vẹn luồng giá trị cốt lõi (Core Value Path) đầu-cuối của MVP và giải quyết các nỗi đau lớn nhất từ khảo sát. |
+| **P2 – Should Have (Scope-Reduced)** | Hỗ trợ giảm ma sát vận hành quan trọng cho người dùng nhưng được thiết kế ở mức tối giản nhất để tiết kiệm nỗ lực kỹ thuật. |
+| **P3 – Out of Scope (Post-MVP)** | Đã bị loại bỏ (`Reject`) hoặc tạm hoãn (`Defer`) khỏi MVP dựa trên bằng chứng khảo sát và giới hạn nguồn lực. |
 
-## 2. User Story Prioritization
+---
 
-| Priority | Ý nghĩa |
-|---|---|
-| P1 – Must Have | Cần thiết để hoàn thành luồng giá trị cốt lõi của MVP. |
-| P2 – Should Have | Có ích nhưng có thể giới hạn hoặc hoãn mà không làm mất luồng cốt lõi. |
-| P3 – Could Have / Out of Scope | Chưa triển khai trong MVP ban đầu. |
+## 3. Student User Stories (Phía Sinh viên)
 
-Mức ưu tiên thể hiện quyết định phạm vi hiện tại, không phải mức độ quan trọng tuyệt đối đối với mọi người dùng.
+| Story ID | User Story (`As a... I want to... So that...`) | Priority | MVP Feature | Acceptance Criteria (Tiêu chí nghiệm thu) |
+| :--- | :--- | :---: | :---: | :--- |
+| **US-ST01** | **Là một** sinh viên ở KTX/nhà trọ, **tôi muốn** xem danh sách các quán ăn địa phương quanh Làng Đại học cùng thực đơn, giá bán và tình trạng còn/hết món rõ ràng, **để** dễ dàng chọn món phù hợp ngân sách mà không phải lục tìm trong các bài đăng hay tin nhắn cũ bị mờ trên Facebook/Zalo. | **P1** | **F01** | • Hiển thị danh sách quán ăn kèm trạng thái Đang mở cửa / Đóng cửa.<br>• Hiển thị danh sách món của từng quán với tên món, ảnh, giá bán minh bạch.<br>• Các món được quán đánh dấu "Hết hàng" hiển thị trạng thái làm mờ và không cho phép bấm thêm vào giỏ. |
+| **US-ST02** | **Là một** sinh viên, **tôi muốn** chọn món, số lượng, ghi chú khẩu vị và chọn sẵn một Điểm nhận cố định (như cổng KTX, sảnh tòa nhà) khi tạo đơn, **để** gửi yêu cầu đặt hàng chuẩn xác chỉ trong vài chạm thay vì phải gõ tay từng dòng tin nhắn mỗi ngày. | **P1** | **F02** | • Cho phép tăng/giảm số lượng món và nhập ghi chú ngắn (ví dụ: *không hành, ít cơm*).<br>• Cho phép chọn Điểm nhận cố định từ danh sách chuẩn hóa quanh KTX/Làng Đại học (và lưu làm mặc định cho lần sau).<br>• Hiển thị rõ tổng số tiền cần thanh toán trước khi bấm gửi đơn. |
+| **US-ST03** | **Là một** sinh viên sau khi đặt món, **tôi muốn** xem được phương thức thanh toán đã chọn (Tiền mặt hoặc Mã QR ngân hàng của quán kèm nội dung chuyển khoản gợi ý), **để** chuẩn bị sẵn tiền mặt hoặc chuyển khoản nhanh chóng mà không sợ nhầm lẫn thông tin. | **P2** | **F07** | • Cho phép chọn *Tiền mặt khi nhận hàng (COD)* hoặc *Chuyển khoản QR*.<br>• Nếu chọn *Chuyển khoản QR*, màn hình đơn hàng hiển thị rõ ảnh mã QR tĩnh của quán, số tài khoản, số tiền và cú pháp gợi ý (`CB [Mã đơn]`). |
+| **US-ST04** | **Là một** sinh viên đang chờ đồ ăn, **tôi muốn** biết đơn hàng của mình đã được quán xác nhận chưa, đang ở mốc trạng thái nào và dự kiến mấy giờ sẽ tới điểm hẹn (ETA), **để** yên tâm học tập/nghỉ ngơi trên phòng mà không phải nhắn tin hỏi giục quán hay lo lắng không biết quán đã đọc đơn chưa. | **P1** | **F03, F04** | • Hiển thị trực quan tiến trình đơn hàng qua 5 mốc trạng thái rõ ràng.<br>• Ngay khi quán xác nhận đơn, màn hình hiển thị **Khung giờ giao dự kiến (ETA)** (ví dụ: *Dự kiến tới Cổng B2 trong 15–20 phút / lúc 11:50*).<br>• Nếu quán từ chối đơn (`Rejected`), hiển thị rõ lý do từ chối để sinh viên kịp đặt quán khác. |
+| **US-ST05** | **Là một** sinh viên nội trú trên tầng cao KTX, **tôi muốn** nhận được thông báo đẩy (Push Notification) ngay khi đơn hàng bắt đầu được giao đi (`Delivering`) và khi đã tới điểm hẹn (`Arrived`), **để** canh đúng thời điểm đi bộ xuống cổng nhận đồ ăn mà không phải đứng đợi lâu dưới trời nắng/mưa. | **P1** | **F05** | • Thiết bị nhận được thông báo khi đơn chuyển sang các mốc quan trọng (`Preparing + ETA`, `Delivering`, `Arrived at Pickup Point`, `Rejected`).<br>• Cung cấp nút bấm gọi điện nhanh (**Phone Dialer Deep-link**) ngay trên màn hình đơn hàng để liên hệ người giao hàng khi đã xuống tới cổng. |
+| **US-ST06** | **Là một** sinh viên đặt cơm hàng ngày, **tôi muốn** xem lại lịch sử các đơn hàng đã đặt trước đó và chi tiết từng đơn, **để** dễ dàng kiểm tra lại thông tin hoặc nhanh chóng chọn lại quán quen cho bữa ăn tiếp theo. | **P2** | **F06** | • Hiển thị danh sách các đơn hàng đang xử lý (`Active`) và đã kết thúc (`Completed` / `Rejected`).<br>• Bấm vào từng đơn xem lại được đầy đủ danh sách món, giá tiền, điểm nhận và thời gian đặt. |
 
-## 3. Student User Stories
+---
 
-| ID | User Story | Priority | Acceptance Criteria |
-|---|---|---|---|
-| US-ST01 | Là sinh viên, tôi muốn xem các cửa hàng đang tham gia CampusBite để tìm nơi phù hợp với nhu cầu đặt món của mình. | P1 | Danh sách hiển thị các cửa hàng đang được cung cấp trên hệ thống cùng thông tin cơ bản cần thiết để lựa chọn. |
-| US-ST02 | Là sinh viên, tôi muốn xem thực đơn và giá món ăn để lựa chọn món phù hợp trước khi đặt. | P1 | Sinh viên xem được tên món, giá và thông tin tình trạng món nếu dữ liệu này được cung cấp. |
-| US-ST03 | Là sinh viên, tôi muốn chọn món và số lượng rồi xác nhận đơn hàng để đặt món mà không phải trao đổi từng thông tin qua nhiều tin nhắn. | P1 | Sinh viên chọn được món, số lượng, xem lại chi tiết và tổng tiền trước khi gửi đơn. Hệ thống thông báo khi tạo đơn thành công hoặc thất bại. |
-| US-ST04 | Là sinh viên, tôi muốn cung cấp thông tin nhận món khi đặt hàng để biết đơn sẽ được bàn giao ở đâu hoặc theo cách nào. | P1 – cần xác minh quy trình | Đơn hàng lưu thông tin nhận món đã chọn hoặc cung cấp. Thông tin này được hiển thị cho cả sinh viên và cửa hàng. |
-| US-ST05 | Là sinh viên, tôi muốn biết đơn hàng đang ở trạng thái nào để chủ động theo dõi việc xử lý đơn. | P1 | Sinh viên xem được trạng thái hiện tại tương ứng với trạng thái do cửa hàng cập nhật. |
-| US-ST06 | Là sinh viên, tôi muốn xem lại chi tiết đơn đã đặt để kiểm tra món, số lượng, giá và thông tin nhận món. | P1 | Chi tiết đơn phản ánh đúng nội dung đã được ghi nhận khi đặt hàng; các thông tin quan trọng không bị thay đổi ngoài quy tắc đã thiết kế. |
+## 4. Shop Owner / Staff User Stories (Phía Cửa hàng)
 
-**Cơ sở ưu tiên:** Khảo sát 12 sinh viên thuộc nhóm mục tiêu cho thấy 8/12 không biết trạng thái đơn, 6/12 gặp khó khăn khi theo dõi đơn và 9/12 không biết chính xác thời gian món đến. Đây là bằng chứng ban đầu hỗ trợ ưu tiên trạng thái đơn và thông tin đơn hàng, nhưng chưa xác nhận rằng các chức năng đề xuất đã giải quyết triệt để những vấn đề này.
+| Story ID | User Story (`As a... I want to... So that...`) | Priority | MVP Feature | Acceptance Criteria (Tiêu chí nghiệm thu) |
+| :--- | :--- | :---: | :---: | :--- |
+| **US-SH01** | **Là một** chủ quán ăn bận rộn vào giờ trưa, **tôi muốn** nhận và xem toàn bộ đơn hàng mới của sinh viên trong một danh sách tập trung có cấu trúc, **để** không bị trôi tin nhắn, sót đơn hay phải chuyển qua lại giữa nhiều cuộc trò chuyện Zalo và Facebook. | **P1** | **F03** | • Các đơn hàng mới (`Pending`) xuất hiện ngay lập tức trên đầu danh sách kèm âm báo/thông báo.<br>• Mỗi thẻ đơn hiển thị rõ: Mã đơn, danh sách món + số lượng, ghi chú khẩu vị, Điểm nhận cố định, SĐT sinh viên và hình thức thanh toán. |
+| **US-SH02** | **Là một** chủ quán, **tôi muốn** xác nhận nhận đơn kèm chọn nhanh khung giờ giao dự kiến (ETA) hoặc từ chối đơn chỉ bằng vài thao tác chạm đơn giản, **để** phản hồi cho sinh viên ngay lập tức trong lúc đang bận chế biến mà không cần phải gõ chữ nhắn tin. | **P1** | **F03** | • Khi bấm **Xác nhận (Accept)**, hiển thị các nút chọn nhanh thời gian dự kiến giao (ví dụ: *15 phút, 20 phút, 30 phút*) để chuyển đơn sang `Preparing`.<br>• Khi bấm **Từ chối (Reject)**, cho phép chọn nhanh lý do có sẵn (*Hết món, Quán quá tải, Đã đóng cửa*) và thông báo ngay cho sinh viên. |
+| **US-SH03** | **Là một** người xử lý và giao đơn của quán, **tôi muốn** cập nhật trạng thái đơn hàng (`Đang giao` $\rightarrow$ `Đã tới điểm hẹn` $\rightarrow$ `Hoàn tất`) bằng một nút bấm lớn trên màn hình, **để** báo tự động cho sinh viên xuống cổng KTX lấy đồ ăn theo đợt mà không tốn thời gian gọi điện hay nhắn tin cho từng người. | **P1** | **F04, F05** | • Giao diện hiển thị nút hành động kế tiếp rõ ràng theo đúng trình tự: `Bắt đầu giao (Delivering)` $\rightarrow$ `Đã tới điểm hẹn (Arrived)` $\rightarrow$ `Hoàn tất đơn (Completed)`.<br>• Hỗ trợ nút bấm gọi điện trực tiếp cho sinh viên nếu sinh viên xuống trễ.<br>• Cập nhật trạng thái thành công đồng bộ ngay sang thiết bị của sinh viên. |
+| **US-SH04** | **Là một** chủ quán ăn bình dân, **tôi muốn** bật hoặc tắt nhanh trạng thái "Còn món / Hết món" cho từng món ăn trong ngày chỉ bằng một nút gạt (toggle), **để** sinh viên không đặt nhầm vào những món vừa bán hết mà tôi không phải mất thời gian nhắn tin báo lại. | **P2** | **F09** | • Danh sách thực đơn phía Cửa hàng có nút gạt `Còn hàng / Hết hàng` cho từng món.<br>• Khi gạt sang `Hết hàng`, món ăn lập tức được khóa chọn trên giao diện đặt món của Sinh viên. |
 
-## 4. Shop Owner / Manager User Stories
+---
 
-| ID | User Story | Priority | Acceptance Criteria |
-|---|---|---|---|
-| US-SH01 | Là chủ hoặc quản lý cửa hàng, tôi muốn xem các đơn hàng mới tại một nơi để tiếp nhận yêu cầu đặt món mà không phải tìm kiếm thông tin qua nhiều kênh. | P1 | Cửa hàng xem được danh sách đơn mới thuộc phạm vi quản lý, cùng các thông tin cần thiết để xử lý. |
-| US-SH02 | Là chủ hoặc quản lý cửa hàng, tôi muốn xem chi tiết từng đơn để chuẩn bị đúng món, số lượng và thông tin bàn giao. | P1 | Chi tiết đơn hiển thị nhất quán các món, số lượng và thông tin nhận món cần thiết. |
-| US-SH03 | Là chủ hoặc quản lý cửa hàng, tôi muốn xác nhận hoặc từ chối đơn để phản hồi yêu cầu đặt món phù hợp với khả năng phục vụ của quán. | P1 | Cửa hàng có thể xác nhận hoặc từ chối đơn đang chờ xử lý; kết quả được lưu và phản ánh đúng trên phía sinh viên. |
-| US-SH04 | Là chủ hoặc quản lý cửa hàng, tôi muốn cập nhật trạng thái xử lý đơn để sinh viên biết tiến trình chuẩn bị và bàn giao món. | P1 | Cửa hàng chỉ thực hiện được các chuyển trạng thái hợp lệ; trạng thái mới được lưu và hiển thị cho sinh viên. |
-| US-SH05 | Là chủ hoặc quản lý cửa hàng, tôi muốn sử dụng quy trình xử lý đơn đơn giản để tiếp nhận và cập nhật đơn mà không mất quá nhiều thời gian làm quen. | P1 – giả thuyết cần kiểm chứng | Người tham gia thử nghiệm có thể thực hiện các thao tác chính theo kịch bản; nhóm ghi nhận lỗi, điểm gây nhầm lẫn và nhu cầu trợ giúp. |
+## 5. Supporting System Requirements (Yêu cầu Kỹ thuật Hệ thống)
 
-**Cơ sở ưu tiên:** Các chức năng phía cửa hàng là điều kiện để kiểm chứng định hướng số hóa quy trình xử lý đơn của CampusBite. Tuy nhiên, nhóm chưa có dữ liệu trực tiếp từ chủ hoặc quản lý cửa hàng, nên nhu cầu thực tế và mức độ dễ sử dụng vẫn là các giả thuyết cần kiểm chứng.
+Theo nguyên tắc thiết kế User Story chuẩn, các tác vụ hạ tầng kỹ thuật (như phân quyền hay kiểm tra ràng buộc dữ liệu) không được viết giả danh thành *"As a developer..."* mà được quản lý như các **System Requirements** làm nền tảng cho các User Stories ở trên:
 
-## 5. System Requirements Supporting the User Stories
+| Req ID | System Requirement | Hỗ trợ User Stories | Tiêu chí kiểm thử hệ thống (Verification Criteria) |
+| :--- | :--- | :---: | :--- |
+| **SYS-01** | **Phân quyền truy cập theo vai trò (Role-Based Access Control)** | US-ST02, US-SH01, US-SH02, US-SH03, US-SH04 | Hệ thống xác thực và phân tách rõ tài khoản `Student` và `Shop` (**F08**). Tài khoản sinh viên không thể truy cập màn hình duyệt đơn hoặc sửa trạng thái món của quán. |
+| **SYS-02** | **Đồng bộ dữ liệu đơn hàng & Trạng thái nhất quán (Data & State Sync)** | US-ST04, US-ST05, US-SH01, US-SH02, US-SH03 | Dữ liệu đơn hàng khi tạo mới và mọi lần chuyển trạng thái từ phía Cửa hàng phải được lưu trữ bền vững vào Cơ sở dữ liệu và cập nhật nhất quán sang phía Sinh viên. |
+| **SYS-03** | **Kiểm soát máy trạng thái đơn hàng chặt chẽ (Order State Machine Validation)** | US-ST04, US-SH02, US-SH03 | Hệ thống chỉ cho phép chuyển trạng thái theo luồng hợp lệ; ngăn chặn việc cập nhật lùi trạng thái hoặc chuyển trạng thái đối với đơn đã `Completed` hoặc `Rejected`. |
+| **SYS-04** | **Kiểm tra tính hợp lệ dữ liệu đầu vào & Xử lý lỗi (Input Validation & Error Handling)** | US-ST02, US-SH02 | Ngăn chặn tạo đơn rỗng (giỏ hàng 0 món) hoặc thiếu Điểm nhận hàng cố định; hiển thị thông báo lỗi thân thiện khi mất kết nối mạng hoặc khi món ăn vừa bị quán khóa "Hết hàng" ngay trước lúc bấm đặt. |
 
-Các yêu cầu dưới đây hỗ trợ thực hiện User Stories. Chúng không thay thế User Stories và không được xem là giá trị độc lập mà người dùng trực tiếp tìm kiếm.
+---
 
-| ID | System Requirement | Stories liên quan | Acceptance Criteria |
-|---|---|---|---|
-| SYS01 | Lưu trữ và truy xuất dữ liệu đơn hàng nhất quán. | US-ST03, US-ST06, US-SH01, US-SH02 | Nội dung đơn được hiển thị nhất quán trên hai phía trong các trường hợp kiểm thử đã xác định. |
-| SYS02 | Phân biệt quyền truy cập của sinh viên và cửa hàng. | US-ST03, US-SH01, US-SH03, US-SH04 | Tài khoản sinh viên không thể thực hiện các thao tác chỉ dành cho cửa hàng. |
-| SYS03 | Quy định các trạng thái và chuyển trạng thái hợp lệ. | US-ST05, US-SH03, US-SH04 | Hệ thống từ chối các chuyển trạng thái không hợp lệ theo quy tắc đã thiết kế. |
-| SYS04 | Kiểm tra dữ liệu bắt buộc và xử lý lỗi cơ bản. | US-ST03, US-SH03 | Hệ thống không tạo đơn khi thiếu thông tin bắt buộc và cung cấp phản hồi phù hợp khi thao tác thất bại. |
+## 6. Standardized Order Status Workflow (Luồng Trạng thái Đơn hàng Chuẩn hóa)
 
-Cơ chế xác thực, phân quyền, lưu trữ dữ liệu và đồng bộ trạng thái sẽ được xác định trong giai đoạn thiết kế. Bảng này mô tả kết quả hệ thống cần bảo đảm, không khẳng định nhóm đã chọn một công nghệ hoặc kiến trúc cụ thể.
+Nhằm giải quyết trực tiếp bài toán **"75% sinh viên không biết khi nào đồ ăn đến"** và **"66,7% không biết trạng thái đơn"** mà không cần dùng bản đồ GPS phức tạp, hệ thống vận hành theo máy trạng thái (State Machine) gồm 5 mốc chính và 1 nhánh từ chối như sau:
 
-## 6. Proposed Order Status Workflow
 
-Để hỗ trợ US-ST05 và US-SH03–US-SH04, nhóm đề xuất quy trình trạng thái đơn cơ bản:
+```mermaid
+flowchart LR
+    A["1. Pending"] -->|Shop Accepts + Sets ETA| B["2. Preparing"]
+    B -->|Shop Starts Batch Delivery| C["3. Delivering"]
+    C -->|Arrives at KTX Gate| D["4. Arrived at Pickup Point"]
+    D -->|Handover + Payment| E["5. Completed"]
+    A -->|Shop Declines + Reason| F["6. Rejected"]
 
-1. **Pending:** Đơn đã được tạo và đang chờ cửa hàng phản hồi.
-2. **Accepted:** Cửa hàng đã xác nhận đơn.
-3. **Preparing:** Cửa hàng đang chuẩn bị món.
-4. **Ready for Pickup / Handover:** Món đã sẵn sàng để bàn giao theo phương án nhận món đã thống nhất.
-5. **Completed:** Đơn đã được xác nhận hoàn tất.
-6. **Rejected:** Cửa hàng từ chối đơn khi đơn còn ở trạng thái chờ xử lý.
+    style F fill:#ffe0e0,stroke:#cc3333,color:#990000
+    style E fill:#d9f7d9,stroke:#228822,color:#155724
+```
 
-Các quy tắc cần thống nhất trước khi triển khai:
+| Trạng thái (State) | Tác nhân kích hoạt | Ý nghĩa đối với Sinh viên & Hệ thống |
+| :--- | :--- | :--- |
+| **1. `Pending` (Chờ xác nhận)** | Sinh viên bấm Tạo đơn | Đơn hàng đã gửi tới quán; sinh viên biết đơn đã vào hệ thống và đang chờ quán bấm duyệt. |
+| **2. `Preparing` (Đang chuẩn bị + ETA)** | Cửa hàng bấm Xác nhận & Chọn ETA | Sinh viên nhận thông báo quán đã nhận đơn, đang nấu và biết **Khung giờ giao dự kiến (ETA)** tại cổng KTX. |
+| **3. `Delivering` (Đang giao ra điểm hẹn)** | Cửa hàng bấm Bắt đầu giao | Người giao hàng đã xuất phát mang đợt đơn ra cổng/sảnh KTX; sinh viên nhận thông báo chuẩn bị đi xuống. |
+| **4. `Arrived at Pickup Point` (Đã tới điểm hẹn)** | Cửa hàng/Shipper bấm Đã tới nơi | Đồ ăn đã có mặt tại điểm hẹn cố định; sinh viên nhận thông báo khẩn để ra lấy ngay. |
+| **5. `Completed` (Hoàn tất)** | Cửa hàng xác nhận đã giao & thu tiền | Giao dịch kết thúc thành công; đơn hàng được lưu vào Lịch sử đơn và ghi nhận vào bộ đếm đơn hoàn tất của quán. |
+| **6. `Rejected` (Từ chối đơn)** | Cửa hàng bấm Từ chối (từ trạng thái `Pending`) | Quán không thể phục vụ (do hết món/quá tải); sinh viên nhận thông báo ngay kèm lý do để chuyển sang đặt quán khác. |
 
-- Chỉ đơn ở trạng thái `Pending` mới được xác nhận hoặc từ chối.
-- Đơn bị từ chối không tiếp tục chuyển sang các trạng thái chuẩn bị hoặc hoàn tất.
-- Chỉ những trạng thái được cho phép mới có thể chuyển tiếp sang trạng thái tiếp theo.
-- Cần xác định ai xác nhận đơn hoàn tất và xử lý trường hợp bàn giao không thành công.
+---
 
-Đây là quy trình đề xuất cho MVP. Nhóm cần kiểm tra tính phù hợp của nó với quy trình thực tế của cửa hàng và phương án giao/nhận món.
+## 7. Out-of-Scope User Stories (Các User Stories Loại trừ / Tạm hoãn)
 
-## 7. Out-of-Scope User Stories
+Các User Stories dưới đây được ghi nhận từ phân tích thị trường nhưng chủ động **không đưa vào MVP** dựa trên kết quả đánh giá bằng chứng ở Trang 05 và Trang 07:
 
-Các User Stories sau chưa thuộc phạm vi MVP ban đầu:
+| ID | Out-of-Scope User Story | Quyết định & Lý do loại trừ khỏi MVP (Evidence-based Rationale) |
+| :--- | :--- | :--- |
+| **US-EX01** | Là sinh viên, tôi muốn xem chấm sao và đọc bình luận đánh giá của người khác về quán ăn để quyết định có nên đặt hay không. | **Rejected (Quyết định D4 - Trang 05):** Khảo sát thực tế cho thấy chỉ có **8,3% (1/12)** sinh viên quan tâm đến tính năng review. Cắt bỏ hoàn toàn khỏi MVP để tránh lãng phí nguồn lực. |
+| **US-EX02** | Là sinh viên, tôi muốn nhìn thấy biểu tượng người giao hàng di chuyển trực tiếp từng giây trên bản đồ GPS để biết họ đang ở con đường nào. | **Revised / Excluded (Quyết định D2 - Trang 05):** Chi phí kỹ thuật rất cao và gây hao pin cho quán; nhu cầu thực sự của 75% sinh viên là biết *thời điểm xuống cổng lấy đồ*, đã được giải quyết bằng `US-ST04` (ETA) và `US-ST05` (Trạng thái `Delivering` & `Arrived` tại điểm cố định). |
+| **US-EX03** | Là chủ quán, tôi muốn nạp tiền vào ví ứng dụng để hệ thống tự động trừ 1.000 VNĐ cho mỗi đơn hàng hoàn tất. | **Investigate Further (Quyết định D5 - Trang 05):** Giả định thu phí A1 chưa được kiểm chứng trực tiếp với chủ quán. MVP chỉ đếm số đơn `Completed` chứ chưa code hệ thống thu tiền tự động. |
+| **US-EX04** | Là sinh viên, tôi muốn tạo phòng đặt đơn nhóm (Group Order) để nhiều bạn cùng phòng KTX tự chọn món vào chung một giỏ hàng và tự chia tiền. | **Deferred (Post-MVP):** Mặc dù phù hợp bối cảnh KTX, tính năng đồng bộ giỏ hàng nhiều người làm phức tạp hóa luồng tạo đơn cốt lõi. Trong MVP, một sinh viên có thể chọn nhiều phần ăn trên cùng một máy (`US-ST02`). |
 
-| ID | User Story | Lý do chưa ưu tiên |
-|---|---|---|
-| US-OS01 | Là sinh viên, tôi muốn theo dõi vị trí tài xế theo thời gian thực để biết vị trí giao hàng. | Tăng độ phức tạp triển khai; khảo sát hiện tại chưa chứng minh rằng có thể bỏ qua nhu cầu này đối với mọi người dùng. |
-| US-OS02 | Là sinh viên, tôi muốn thanh toán trực tuyến trong ứng dụng để hoàn tất thanh toán ngay khi đặt món. | Cần xác định phương thức thanh toán, yêu cầu tích hợp và quy trình xử lý giao dịch. |
-| US-OS03 | Là sinh viên, tôi muốn sử dụng mã giảm giá hoặc tích điểm để tiết kiệm chi phí. | Chưa cần thiết để kiểm chứng luồng đặt và xử lý đơn cơ bản. |
-| US-OS04 | Là sinh viên, tôi muốn đánh giá và nhận xét cửa hàng sau khi đặt món để hỗ trợ người dùng khác lựa chọn. | Có thể xem xét sau khi quy trình cốt lõi hoạt động và có đủ dữ liệu sử dụng. |
-| US-OS05 | Là chủ cửa hàng, tôi muốn xem báo cáo doanh thu và phân tích kinh doanh nâng cao để đánh giá hoạt động bán hàng. | Không phải điều kiện bắt buộc để kiểm chứng quy trình tiếp nhận và xử lý đơn trong phạm vi hiện tại. |
+---
 
-Việc hoãn các User Stories này là quyết định giới hạn phạm vi, không phải kết luận rằng chúng không có giá trị đối với sản phẩm về lâu dài.
+## 8. End-to-End Traceability Matrix (Ma trận Truy vết Toàn diện)
 
-## 8. Traceability: Evidence → User Need → Requirement → User Story → MVP Feature
+Bảng dưới đây chứng minh tính liên kết chặt chẽ và không đứt gãy của mọi User Story trong MVP, bắt nguồn từ **Bằng chứng khảo sát/Quan sát (Trang 03)** $\rightarrow$ **Quyết định sản phẩm (Trang 05)** $\rightarrow$ **Nhu cầu người dùng** $\rightarrow$ **Yêu cầu hệ thống** $\rightarrow$ **User Story (Trang 08)** $\rightarrow$ **Tính năng MVP (Trang 07)**:
 
-Các User Stories cần có cơ sở rõ ràng để tránh phát triển tính năng chỉ vì nhóm cho rằng tính năng đó hữu ích.
-
-| Evidence / Hypothesis | User Need | Requirement | User Story | MVP Feature |
-|---|---|---|---|---|
-| 8/12 sinh viên thuộc nhóm mục tiêu cho biết họ không biết trạng thái đơn; 6/12 gặp khó khăn khi theo dõi đơn. | Sinh viên cần biết đơn đang được xử lý đến đâu. | Cửa hàng cập nhật trạng thái hợp lệ và sinh viên xem được trạng thái hiện tại. | US-ST05, US-SH04 | Cập nhật và xem trạng thái đơn. |
-| 9/12 sinh viên không biết chính xác thời gian món đến. | Sinh viên cần thông tin rõ ràng hơn về tiến trình đơn, dù chưa chắc cần bản đồ tài xế trực tiếp. | Cung cấp trạng thái đơn dễ hiểu và xác định thông tin nhận món. | US-ST04, US-ST05 | Thông tin nhận món và trạng thái đơn; cần kiểm chứng thêm về mức độ đáp ứng nhu cầu. |
-| 6/12 chọn Facebook là một trong các kênh đặt đồ ăn hiện tại; 5/12 cho biết gặp khó khăn khi chờ quán phản hồi. | Sinh viên cần một quy trình đặt món có thông tin rõ ràng và ít phụ thuộc vào trao đổi thủ công. | Hiển thị thực đơn, cho phép tạo đơn và lưu thông tin đơn tập trung. | US-ST01, US-ST02, US-ST03 | Danh sách cửa hàng, thực đơn và tạo đơn. |
-| Giả thuyết: cửa hàng có thể gặp khó khăn khi tiếp nhận đơn từ nhiều kênh. Chưa có bằng chứng trực tiếp từ cửa hàng. | Cửa hàng có thể cần một nơi tập trung để xem và xử lý đơn. | Cửa hàng xem, xác nhận hoặc từ chối đơn và cập nhật trạng thái. | US-SH01, US-SH02, US-SH03, US-SH04 | Giao diện tiếp nhận và xử lý đơn; cần kiểm chứng bằng phỏng vấn hoặc thử nghiệm. |
-| Giả thuyết: điểm nhận cố định có thể phù hợp với sinh viên và cửa hàng. Chưa được xác minh trực tiếp. | Hai phía cần thống nhất cách bàn giao món. | Đơn lưu và hiển thị thông tin nhận món. | US-ST04, US-SH02 | Cung cấp thông tin nhận món với phạm vi giới hạn. |
-| Yêu cầu sản phẩm: dữ liệu đơn và trạng thái cần nhất quán giữa hai phía. | Sinh viên và cửa hàng cần làm việc trên cùng thông tin đơn. | Lưu trữ dữ liệu đơn, phân quyền và kiểm soát chuyển trạng thái. | US-ST03, US-ST05, US-SH01, US-SH04 | Các thành phần hệ thống hỗ trợ luồng đặt và xử lý đơn. |
-
-Các kết quả trên dựa trên khảo sát sinh viên với mẫu nhỏ và các giả thuyết thiết kế. Chúng chưa chứng minh khả năng chấp nhận sản phẩm trong thực tế hoặc nhu cầu của cửa hàng.
-
-Đối với giả thuyết về phí 1.000đ/đơn, nhóm chưa tạo User Story thu phí trong MVP vì chưa có bằng chứng từ cửa hàng xác nhận mức phí này. Đây là giả thuyết mô hình kinh doanh cần kiểm chứng riêng, không phải chức năng cốt lõi bắt buộc để hoàn thành luồng đặt và xử lý đơn.
-
-## 9. Validation Plan
-
-Trước khi chốt User Stories và Acceptance Criteria, nhóm dự kiến:
-
-- **Phỏng vấn cửa hàng:** xác minh quy trình nhận đơn hiện tại, vấn đề thường gặp, cách xác nhận đơn và nhu cầu quản lý trạng thái.
-- **Kiểm tra phương án nhận món:** xác minh liệu điểm nhận cố định có khả thi với sinh viên và cửa hàng hay cần một phương án khác.
-- **Thử nghiệm prototype:** yêu cầu sinh viên tìm món, tạo đơn và xem trạng thái; yêu cầu cửa hàng tiếp nhận, xác nhận và cập nhật trạng thái đơn.
-- **Ghi nhận kết quả:** quan sát tỷ lệ hoàn thành tác vụ, lỗi thao tác, nhu cầu trợ giúp và phản hồi sau thử nghiệm.
-- **Điều chỉnh phạm vi:** cập nhật Priority và Acceptance Criteria dựa trên kết quả, thay vì mặc định tất cả User Stories ban đầu đều cần triển khai.
-
-Các hoạt động này chưa được xem là đã hoàn thành cho đến khi nhóm có dữ liệu và ghi nhận kết quả thực tế.
+| Evidence / Observation (Trang 03 & 04) | Product Decision (Trang 05) | User Need (Nhu cầu thực tế) | Product Requirement | User Story ID | MVP Feature (Trang 07) |
+| :--- | :---: | :--- | :--- | :---: | :--- |
+| • **75,0% (9/12)** sinh viên gặp khó khăn vì không biết chính xác khi nào đồ ăn đến.<br>• **58,4% (7/12)** chấp nhận bỏ bản đồ GPS nhưng **41,6%** còn phân vân nếu chỉ có 3 trạng thái sơ sài. | **D2 (`Revise`)** | Sinh viên cần biết khung giờ đồ ăn dự kiến tới cổng KTX và được báo ngay khi đồ tới điểm hẹn để chủ động đi từ phòng xuống lấy. | Hiển thị khung giờ giao dự kiến (ETA), nâng cấp lên 5 mốc trạng thái (có mốc `Arrived`) và gửi Push Notification. | **US-ST04**<br>**US-ST05**<br>**US-SH02**<br>**US-SH03** | **F03, F04, F05** |
+| • **66,7% (8/12)** không biết trạng thái đơn.<br>• **75,0% (9/12)** chọn "Theo dõi đơn thuận tiện" là lý do số 1 để dùng app mới. | **D1 (`Keep`)** | Sinh viên muốn nắm bắt rõ đơn hàng đã được quán nhận làm hay chưa mà không phải nhắn tin hỏi lại nhiều lần. | Đồng bộ trạng thái đơn hàng theo thời gian thực giữa màn hình Cửa hàng và màn hình Sinh viên (`SYS-02`, `SYS-03`). | **US-ST04**<br>**US-SH03** | **F04** |
+| • **50,0% (6/12)** đặt qua Facebook, **25,0%** nhắn tin trực tiếp, **16,7%** qua Zalo.<br>• **41,7% (5/12)** muốn thực đơn/giá rõ ràng và đặt món nhanh hơn.<br>• **41,7%** phải chờ quán phản hồi tin nhắn lâu. | **D3 (`Revise`)** | Sinh viên cần xem thực đơn cập nhật rõ ràng (không bị trôi bài/mờ ảnh) và tạo đơn chuẩn hóa tới điểm hẹn cố định nhanh hơn việc gõ chat. | Số hóa danh sách quán & thực đơn, hỗ trợ nút gạt báo "Hết món" (`F09`), chuẩn hóa biểu mẫu giỏ hàng và Điểm nhận cố định. | **US-ST01**<br>**US-ST02**<br>**US-SH04** | **F01, F02, F09** |
+| • **41,7% (5/12)** sinh viên chọn "Có lịch sử đơn hàng" là yếu tố thúc đẩy sử dụng ứng dụng.<br>• Thói quen gửi QR và gọi điện khi nhận đồ ở cổng KTX (Trang 04). | **D3 (`Revise`)** | Sinh viên muốn xem lại các đơn cơm đã đặt hàng ngày, xem nhanh mã QR chuyển khoản của quán và gọi nhanh cho người giao hàng khi ở cổng KTX. | Lưu trữ lịch sử đơn hàng, hiển thị mã QR tĩnh gắn theo đơn và tích hợp Deep-link mở trình gọi điện thoại. | **US-ST03**<br>**US-ST05**<br>**US-ST06** | **F06, F07** |
+| • Quan sát thực địa (Trang 03): Quán ăn bình dân bị quá tải tin nhắn Zalo/FB vào giờ trưa (11h00–13h00) và thường gom đơn giao theo đợt ra cổng KTX. | **D6 (`Investigate Further`)** | Chủ quán cần một màn hình tập trung để nhận đơn và bấm duyệt/cập nhật trạng thái cực nhanh bằng 1 chạm mà không phải gõ phím trả lời khách. | Giao diện quản lý đơn phía Cửa hàng tối giản, dùng nút chọn nhanh ETA và nút bấm lớn chuyển trạng thái tuần tự (`SYS-01`). | **US-SH01**<br>**US-SH02**<br>**US-SH03** | **F03, F04, F08** |
