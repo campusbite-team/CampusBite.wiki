@@ -1,211 +1,151 @@
 # 09 - Critical User Flows
 
 ## 1. Overview
+Trang này mô tả chi tiết logic tương tác và luồng xử lý của sản phẩm thông qua hai **Critical User Flows** đại diện cho trục giá trị cốt lõi (Core Value Path) của MVP CampusBite:
+1. **Flow 1 — Student Ordering & Pickup Tracking Flow (Luồng Đặt món & Theo dõi nhận hàng tại điểm cố định của Sinh viên).**
+2. **Flow 2 — Shop Order Intake, ETA Setting & Batch Delivery Flow (Luồng Tiếp nhận đơn, Báo giờ giao dự kiến & Cập nhật giao hàng của Cửa hàng).**
 
-Trang này mô tả các luồng sử dụng quan trọng của MVP CampusBite thông qua sơ đồ User Flow. Mục tiêu là thể hiện cách người dùng tương tác với hệ thống, các quyết định quan trọng và kết quả mong đợi trong quá trình sử dụng sản phẩm.
+Hai luồng này hoạt động song song và đồng bộ trạng thái với nhau theo thời gian thực: hành động tạo đơn ở **Flow 1** là điểm kích hoạt (trigger) cho **Flow 2**, và mỗi thao tác chuyển trạng thái đơn của Cửa hàng ở **Flow 2** sẽ cập nhật trực tiếp màn hình theo dõi cũng như gửi thông báo đẩy (Push Notification) về thiết bị của Sinh viên ở **Flow 1**.
 
-CampusBite có hai nhóm người dùng chính: sinh viên đặt món và cửa hàng tiếp nhận, xử lý đơn. Vì vậy, hai luồng cốt lõi được lựa chọn là:
+Các sơ đồ dưới đây tập trung thể hiện **logic sản phẩm, điểm quyết định (decision nodes) và các nhánh ngoại lệ/thất bại (alternative & failure paths)**, làm cơ sở trực tiếp cho giai đoạn thiết kế giao diện (UI/UX Wireframes & Prototype) tiếp theo.
 
-1. **Student Order Flow:** Sinh viên tìm món, tạo đơn và theo dõi trạng thái đơn hàng.
-2. **Shop Order Processing Flow:** Cửa hàng tiếp nhận hoặc từ chối đơn, xử lý món và cập nhật trạng thái.
+---
 
-Hai luồng có quan hệ trực tiếp với nhau: thao tác tạo đơn của sinh viên khởi tạo quy trình xử lý phía cửa hàng; các cập nhật từ cửa hàng cung cấp thông tin trạng thái cho sinh viên.
+## 2. Flow 1 — Student Ordering & Pickup Tracking Flow
 
-Các sơ đồ dưới đây mô tả logic tương tác ở mức sản phẩm. Chúng chưa quy định bố cục màn hình, màu sắc, thành phần giao diện hoặc công nghệ triển khai.
+### 2.1. Mục tiêu & Liên kết Truy vết (Goal & Traceability)
+* **Mục tiêu người dùng (User Goal):** Giúp sinh viên tìm quán ăn quanh Làng Đại học, chọn món còn bán với giá rõ ràng, đặt giao tới điểm hẹn cố định tại KTX và nắm bắt chính xác tiến độ đơn cùng thời điểm đồ ăn tới cổng để chủ động xuống nhận.
+* **User Stories đáp ứng:** `US-ST01`, `US-ST02`, `US-ST03`, `US-ST04`, `US-ST05`, `US-ST06`.
+* **Tính năng MVP & Yêu cầu hệ thống:** `F01`, `F02`, `F04`, `F05`, `F06`, `F07` | `SYS-01`, `SYS-02`, `SYS-04`.
 
-## 2. Flow 1 — Student Order Flow
-
-### 2.1. Goal
-
-Giúp sinh viên tìm cửa hàng, lựa chọn món và tạo đơn hàng, sau đó theo dõi tiến trình xử lý để biết đơn đã được tiếp nhận hay chưa và khi nào có thể nhận món theo phương án đã thống nhất.
-
-### 2.2. User Stories liên quan
-
-- US-ST01: Xem danh sách cửa hàng.
-- US-ST02: Xem thực đơn và giá món.
-- US-ST03: Chọn món và tạo đơn.
-- US-ST04: Cung cấp thông tin nhận món.
-- US-ST05: Theo dõi trạng thái đơn.
-- US-ST06: Xem lại thông tin đơn hàng.
-
-### 2.3. User Flow Diagram
+### 2.2. Sơ đồ Luồng tương tác (Student User Flow Diagram)
 
 ```mermaid
 flowchart TD
-    A([Bắt đầu: Sinh viên muốn đặt món])
-    B[Xem danh sách cửa hàng]
-    C{Có cửa hàng phù hợp?}
-    D[Xem thực đơn và giá món]
-    E{Có món phù hợp và còn bán?}
-    F[Chọn món và số lượng]
-    G[Kiểm tra chi tiết đơn và tổng tiền]
-    H{Thông tin đơn chính xác?}
-    I[Cung cấp thông tin nhận món]
-    J[Xác nhận đặt hàng]
-    K{Tạo đơn thành công?}
-    L[Hiển thị lỗi và cho phép thử lại]
-    M[Hệ thống ghi nhận đơn ở trạng thái Pending]
-    N[Xem trạng thái đơn hàng]
-    O{Cửa hàng xử lý đơn thế nào?}
-    P[Thông báo đơn bị từ chối]
-    Q[Hiển thị trạng thái xử lý mới nhất]
-    R{Đơn đã sẵn sàng bàn giao?}
-    S[Hiển thị thông tin nhận món]
-    T([Kết thúc: Đơn hoàn tất])
-    U[Quay lại danh sách cửa hàng]
-    V[Điều chỉnh món hoặc số lượng]
-
-    A --> B --> C
-    C -- Không --> U
-    U --> B
-    C -- Có --> D --> E
-    E -- Không --> D
-    E -- Có --> F --> G --> H
-    H -- Không --> V
-    V --> F
-    H -- Có --> I --> J --> K
-    K -- Không --> L
-    L --> J
-    K -- Có --> M --> N --> O
-    O -- Từ chối --> P --> T
-    O -- Tiếp nhận --> Q --> R
-    R -- Chưa --> N
-    R -- Rồi --> S --> T
+    Start(["Bắt đầu: Sinh viên mở ứng dụng CampusBite"]) --> A["Xem danh sách quán ăn quanh Làng ĐH & Trạng thái Đóng/Mở cửa (US-ST01)"]
+    A --> B{"Chọn được quán đang mở cửa?"}
+    B -- "Không" --> A
+    B -- "Có" --> C["Xem thực đơn, giá bán & tình trạng Còn/Hết món (US-ST01)"]
+    
+    C --> D{"Món muốn ăn còn hàng?"}
+    D -- "Đã khóa Hết món" --> C
+    D -- "Còn hàng" --> E["Chọn món, số lượng & nhập ghi chú khẩu vị vào Giỏ hàng (US-ST02)"]
+    
+    E --> F["Kiểm tra Giỏ hàng, chọn Điểm nhận cố định tại KTX & Thanh toán Tiền mặt/QR (US-ST02, US-ST03)"]
+    F --> G{"Thông tin hợp lệ & Xác nhận đặt?"}
+    G -- "Chỉnh sửa lại" --> E
+    G -- "Bấm Đặt đơn" --> H{"Hệ thống kiểm tra kết nối & tình trạng món (SYS-04)"}
+    
+    H -- "Lỗi mạng hoặc Món vừa hết" --> I["Hiển thị thông báo lỗi rõ ràng & Yêu cầu cập nhật lại giỏ hàng"]
+    I --> E
+    
+    H -- "Hợp lệ" --> J["Tạo đơn thành công ở trạng thái 1. Pending & Lưu vào Lịch sử đơn (US-ST04, US-ST06)"]
+    J --> K{"Phương thức thanh toán đã chọn?"}
+    K -- "Chuyển khoản QR" --> L["Hiển thị mã QR tĩnh của quán + Số tiền + Cú pháp gợi ý CB-MãĐơn (US-ST03)"]
+    K -- "Tiền mặt COD" --> M["Màn hình Theo dõi trạng thái đơn hàng (US-ST04)"]
+    L --> M
+    
+    M --> N{"Quán phản hồi đơn thế nào?"}
+    N -- "Từ chối: 6. Rejected" --> O["Nhận Push Notification báo quán từ chối kèm lý do: Hết món/Quá tải (US-ST04)"]
+    O --> P(["Kết thúc nhánh hủy: Quay lại chọn quán khác"])
+    P -.-> A
+    
+    N -- "Xác nhận: 2. Preparing + ETA" --> Q["Nhận Push Notification: Quán đang chuẩn bị + Hiển thị Khung giờ giao dự kiến ETA (US-ST04, US-ST05)"]
+    Q --> R["Quán cập nhật 3. Delivering: Nhận thông báo người giao đang đi ra cổng KTX (US-ST05)"]
+    R --> S["Sinh viên chủ động chuẩn bị đi từ phòng KTX xuống Điểm nhận cố định"]
+    S --> T["Quán cập nhật 4. Arrived at Pickup Point: Nhận thông báo đồ ăn đã tới điểm hẹn (US-ST05)"]
+    
+    T --> U{"Tìm thấy người giao hàng tại điểm hẹn?"}
+    U -- "Chưa thấy / Đông người" --> V["Bấm nút gọi nhanh Phone Dialer Deep-link liên hệ người giao hàng (US-ST05)"]
+    V --> W["Nhận đồ ăn & Hoàn tất thanh toán / Đối chiếu QR tại điểm hẹn"]
+    U -- "Thấy ngay" --> W
+    
+    W --> X["Đơn hàng chuyển sang 5. Completed & Lưu trữ trong Lịch sử đơn (US-ST06)"]
+    X --> End(["Kết thúc: Sinh viên nhận đồ ăn thành công"])
 ```
 
-### 2.4. Flow Explanation
+### 2.3. Giải thích chi tiết các bước & Nhánh ngoại lệ (Step-by-Step Logic & Edge Cases)
+1. **Khám phá & Kiểm tra tình trạng món (`US-ST01`):** Sinh viên chọn quán đang mở cửa và xem thực đơn. Các món đã bị quán gạt nút "Hết hàng" sẽ bị làm mờ ngay từ đầu để ngăn chặn lỗi đặt nhầm món hết (giảm thiểu việc quán phải nhắn tin hỏi đổi món như trên Zalo/Facebook).
+2. **Thiết lập đơn hàng có cấu trúc (`US-ST02`, `US-ST03`):** Sinh viên chọn số lượng, nhập ghi chú ngắn, chọn **Điểm nhận cố định** từ danh sách chuẩn hóa (ví dụ: *Cổng B2 KTX Khu B*, *Sảnh tòa BA4*) và chọn hình thức thanh toán (*Tiền mặt* hoặc *Chuyển khoản QR*).
+3. **Xử lý lỗi lúc tạo đơn (Failure Path – `SYS-04`):** Nếu đúng lúc sinh viên bấm gửi đơn mà kết nối mạng bị đứt hoặc quán vừa khóa món đó sang "Hết hàng", hệ thống chặn việc tạo đơn lỗi và báo ngay để sinh viên điều chỉnh giỏ hàng.
+4. **Thanh toán QR không cần cổng trung gian (`US-ST03`):** Khi đơn được tạo ở trạng thái `1. Pending`, nếu sinh viên chọn chuyển khoản, màn hình hiển thị ngay mã QR ngân hàng của quán cùng cú pháp chuyển khoản chuẩn hóa (`CB [Mã đơn]`), giúp sinh viên thanh toán nhanh mà không cần gửi ảnh chụp biên lai qua khung chat.
+5. **Nhánh rẽ khi Cửa hàng Từ chối đơn (Alternative Path – `Rejected`):** Nếu quán quá tải hoặc hết nguyên liệu đột xuất và bấm Từ chối, sinh viên nhận được thông báo đẩy ngay lập tức kèm lý do cụ thể để nhanh chóng quay về danh sách chọn quán khác (không bị rơi vào cảnh chờ đợi vô vọng 15–20 phút như khi nhắn tin Messenger).
+6. **Theo dõi tiến độ & Chủ động xuống cổng nhận đồ (`US-ST04`, `US-ST05`):**
+   * Khi quán duyệt đơn sang `2. Preparing`, sinh viên biết ngay **Khung giờ giao dự kiến (ETA)** (ví dụ: *11:45 – 11:55*).
+   * Khi quán bấm `3. Delivering` (bắt đầu chạy xe ra KTX) và `4. Arrived at Pickup Point` (đã đứng ở cổng KTX), Push Notification báo về máy giúp sinh viên canh đúng thời điểm đi bộ từ phòng xuống cổng.
+   * **Nhánh hỗ trợ liên lạc tại cổng:** Nếu cổng KTX giờ trưa quá đông, sinh viên bấm nút gọi điện nhanh (**Deep-link**) ngay trên màn hình đơn hàng để gặp người giao hàng, nhận đồ và kết thúc đơn ở trạng thái `5. Completed`.
 
-1. **Tìm cửa hàng:** Sinh viên xem danh sách cửa hàng đang tham gia. Nếu chưa tìm thấy cửa hàng phù hợp, sinh viên có thể quay lại danh sách để lựa chọn phương án khác.
-2. **Chọn món:** Sinh viên xem thực đơn, giá và tình trạng món nếu có dữ liệu. Nếu món không phù hợp hoặc không còn bán, sinh viên tiếp tục xem thực đơn.
-3. **Kiểm tra đơn:** Sinh viên chọn món, số lượng và kiểm tra lại chi tiết đơn cùng tổng tiền trước khi xác nhận.
-4. **Cung cấp thông tin nhận món:** Sinh viên nhập hoặc lựa chọn thông tin cần thiết theo phương án giao/nhận mà nhóm thống nhất cho MVP.
-5. **Tạo đơn:** Hệ thống kiểm tra dữ liệu và tạo đơn. Nếu thao tác thất bại, hệ thống hiển thị lỗi để sinh viên có thể thử lại.
-6. **Theo dõi trạng thái:** Sau khi tạo đơn thành công, sinh viên có thể xem trạng thái đơn. Nếu cửa hàng từ chối, sinh viên được thông báo. Nếu cửa hàng tiếp nhận, sinh viên theo dõi các trạng thái tiếp theo.
-7. **Nhận món:** Khi đơn sẵn sàng bàn giao, sinh viên xem thông tin nhận món và hoàn tất quy trình theo phương án đã thống nhất.
+---
 
-### 2.5. Expected Outcome
+## 3. Flow 2 — Shop Order Intake, ETA Setting & Batch Delivery Flow
 
-- Đơn hàng được tạo với thông tin món, số lượng, giá và thông tin nhận món cần thiết.
-- Sinh viên biết đơn đã được ghi nhận hay chưa.
-- Sinh viên xem được trạng thái hiện tại và biết cách nhận món khi đơn sẵn sàng.
-- Các trường hợp tạo đơn thất bại hoặc bị cửa hàng từ chối có phản hồi rõ ràng.
+### 3.1. Mục tiêu & Liên kết Truy vết (Goal & Traceability)
+* **Mục tiêu người dùng (User Goal):** Giúp chủ quán và người giao hàng tiếp nhận đơn mới tập trung, phản hồi khả năng phục vụ kèm khung giờ giao dự kiến chỉ bằng vài chạm, và cập nhật trạng thái giao hàng nhanh chóng mà không cần gõ tin nhắn trả lời từng sinh viên.
+* **User Stories đáp ứng:** `US-SH01`, `US-SH02`, `US-SH03`, `US-SH04`.
+* **Tính năng MVP & Yêu cầu hệ thống:** `F03`, `F04`, `F05`, `F08`, `F09` | `SYS-01`, `SYS-02`, `SYS-03`.
 
-**Lưu ý:** Sơ đồ chưa bao gồm thanh toán trực tuyến hoặc theo dõi vị trí tài xế theo thời gian thực vì hai chức năng này nằm ngoài phạm vi MVP ban đầu.
-
-## 3. Flow 2 — Shop Order Processing Flow
-
-### 3.1. Goal
-
-Giúp cửa hàng xem các đơn hàng mới, quyết định có thể phục vụ hay không, cập nhật tiến trình xử lý và hoàn thành việc bàn giao đơn. Luồng này nhằm kiểm tra định hướng hỗ trợ cửa hàng xử lý đơn tập trung của CampusBite.
-
-### 3.2. User Stories liên quan
-
-- US-SH01: Xem các đơn hàng mới.
-- US-SH02: Xem chi tiết đơn.
-- US-SH03: Xác nhận hoặc từ chối đơn.
-- US-SH04: Cập nhật trạng thái đơn.
-- US-SH05: Sử dụng quy trình xử lý đơn đơn giản.
-
-### 3.3. User Flow Diagram
+### 3.2. Sơ đồ Luồng tương tác (Shop User Flow Diagram)
 
 ```mermaid
 flowchart TD
-    A([Bắt đầu: Cửa hàng truy cập hệ thống])
-    B[Truy cập khu vực dành cho cửa hàng]
-    C{Có quyền truy cập hợp lệ?}
-    D[Thông báo lỗi truy cập]
-    E[Xem danh sách đơn hàng mới]
-    F{Có đơn cần xử lý?}
-    G[Chọn và xem chi tiết đơn]
-    H{Có thể phục vụ đơn?}
-    I[Từ chối đơn và ghi nhận lý do nếu cần]
-    J[Cập nhật trạng thái Rejected]
-    K[Hệ thống lưu trạng thái và thông báo kết quả cho sinh viên]
-    L[Xác nhận tiếp nhận đơn]
-    M[Cập nhật trạng thái Accepted]
-    N[Chuẩn bị món]
-    O[Cập nhật trạng thái Preparing]
-    P{Món đã sẵn sàng?}
-    Q[Tiếp tục chuẩn bị]
-    R[Cập nhật trạng thái Ready for Pickup / Handover]
-    S[Bàn giao món theo phương án đã thống nhất]
-    T{Bàn giao hoàn tất?}
-    U[Xác nhận trạng thái Completed]
-    V[Giải quyết tình huống bàn giao chưa thành công]
-    W([Kết thúc: Đơn đã hoàn tất])
-    X([Kết thúc: Không có đơn cần xử lý])
-
-    A --> B --> C
-    C -- Không --> D
-    C -- Có --> E --> F
-    F -- Không --> X
-    F -- Có --> G --> H
-    H -- Không --> I --> J --> K
-    H -- Có --> L --> M --> N --> O --> P
-    P -- Chưa --> Q --> N
-    P -- Rồi --> R --> S --> T
-    T -- Có --> U --> W
-    T -- Không --> V --> S
+    Start(["Bắt đầu: Cửa hàng mở giao diện Quản lý đơn CampusBite"]) --> A{"Kiểm tra phiên đăng nhập & Quyền Cửa hàng (SYS-01)"}
+    A -- "Không hợp lệ" --> B["Yêu cầu đăng nhập đúng tài khoản Cửa hàng"]
+    B --> A
+    
+    A -- "Hợp lệ" --> C["Hiển thị Danh sách đơn hàng theo tab & Nhận âm báo khi có đơn 1. Pending mới (US-SH01)"]
+    C --> D["Bấm xem chi tiết đơn mới: Món ăn, Số lượng, Ghi chú, Điểm hẹn KTX, Thanh toán (US-SH01)"]
+    
+    D --> E{"Quán có đủ món & khả năng giao đơn này?"}
+    
+    E -- "Không thể phục vụ" --> F["Bấm Từ chối đơn & Chọn nhanh lý do: Hết món / Quá tải / Đóng cửa (US-SH02)"]
+    F --> G["Hệ thống chuyển đơn sang 6. Rejected & Gửi Push Notification báo ngay cho Sinh viên (SYS-02)"]
+    G --> H{"Lý do từ chối là do vừa bán hết món?"}
+    H -- "Có" --> I["Chủ quán gạt nút khóa món đó sang Hết hàng trên thực đơn (US-SH04)"]
+    H -- "Không" --> C
+    I --> C
+    
+    E -- "Có thể phục vụ" --> J["Bấm Xác nhận đơn & Chọn nhanh nút Khung giờ giao dự kiến ETA: 15p / 20p / 30p (US-SH02)"]
+    J --> K["Hệ thống chuyển trạng thái sang 2. Preparing + ETA & Thông báo cho Sinh viên (SYS-02, SYS-03)"]
+    
+    K --> L["Bếp chế biến món ăn, đóng hộp & Gom các đơn cùng Điểm hẹn KTX"]
+    L --> M["Bấm nút Bắt đầu giao khi người giao hàng xuất phát"]
+    M --> N["Hệ thống chuyển trạng thái sang 3. Delivering & Gửi Push Notification cho Sinh viên (US-SH03)"]
+    
+    N --> O["Người giao hàng di chuyển tới Điểm nhận cố định tại cổng/sảnh KTX"]
+    O --> P["Bấm nút Đã tới điểm hẹn trên ứng dụng"]
+    P --> Q["Hệ thống chuyển trạng thái sang 4. Arrived at Pickup Point & Báo khẩn cho Sinh viên xuống nhận (US-SH03)"]
+    
+    Q --> R{"Sinh viên đã xuống nhận đồ trong thời gian chờ?"}
+    R -- "Chưa thấy xuống" --> S["Bấm nút gọi điện nhanh Phone Dialer Deep-link gọi trực tiếp cho Sinh viên (US-SH03)"]
+    S --> R
+    
+    R -- "Đã gặp & Giao đồ" --> T["Kiểm tra tiền mặt COD hoặc xác nhận màn hình chuyển khoản QR của Sinh viên"]
+    T --> U["Bấm nút Hoàn tất đơn hàng (US-SH03)"]
+    U --> V["Hệ thống chuyển đơn sang 5. Completed & Cộng 1 vào bộ đếm đơn hoàn tất trong ngày"]
+    V --> End(["Kết thúc: Hoàn thành xử lý đơn hàng"])
 ```
 
-### 3.4. Flow Explanation
+### 3.3. Giải thích chi tiết các bước & Nhánh ngoại lệ (Step-by-Step Logic & Edge Cases)
+1. **Tiếp nhận đơn hàng tập trung (`US-SH01`):** Khi sinh viên tạo đơn, đơn hàng lập tức xuất hiện ở tab `Chờ xác nhận (Pending)` trên máy của quán kèm âm báo. Chủ quán nhìn thấy ngay danh sách món, ghi chú và Điểm nhận cố định mà không cần mở nhiều cuộc hội thoại chat.
+2. **Quyết định Duyệt đơn kèm ETA hoặc Từ chối 1 chạm (`US-SH02`):**
+   * **Nhánh Tiếp nhận (Happy Path):** Chủ quán bấm **Xác nhận** và chạm chọn 1 trong các mốc thời gian dự kiến có sẵn (ví dụ: *15–20 phút*, *20–30 phút*). Đơn chuyển ngay sang `2. Preparing` và gửi giờ ETA về máy sinh viên mà chủ quán không cần gõ một chữ nào trên bàn phím.
+   * **Nhánh Từ chối & Khóa món hết (Alternative Path – `US-SH02`, `US-SH04`):** Nếu món sinh viên đặt vừa bán hết tại quầy, chủ quán bấm **Từ chối**, chọn lý do *"Hết món"*, sau đó gạt luôn công tắc món đó sang **Hết hàng** (`F09`) để các sinh viên sau không đặt trùng nữa.
+3. **Gom đơn & Cập nhật tiến độ giao hàng ra cổng KTX (`US-SH03`):**
+   * Sau khi chuẩn bị xong các phần ăn cùng hướng giao (ví dụ: cùng giao ra Cổng B2), người giao hàng bấm **`Bắt đầu giao (Delivering)`** trước khi lên xe để sinh viên trên lầu chuẩn bị đi xuống.
+   * Khi vừa dừng xe tại cổng KTX, người giao hàng bấm **`Đã tới điểm hẹn (Arrived)`** để hệ thống phát thông báo nhắc sinh viên ra lấy ngay.
+4. **Xử lý ngoại lệ tại điểm giao & Đóng đơn (`US-SH03`):** Nếu sinh viên chưa kịp xuống hoặc không nghe thấy thông báo đẩy do tắt mạng, người giao hàng bấm nút gọi điện trực tiếp (**Deep-link**) ngay trên thẻ đơn hàng. Sau khi trao đồ ăn và nhận tiền mặt (hoặc kiểm tra giao dịch QR), người giao hàng bấm **`Hoàn tất (Completed)`** để kết thúc vòng đời đơn hàng.
 
-1. **Truy cập hệ thống:** Cửa hàng vào khu vực dành cho người quản lý. Hệ thống kiểm tra quyền truy cập trước khi cho phép xem và xử lý đơn.
-2. **Xem đơn mới:** Cửa hàng xem danh sách đơn cần phản hồi. Nếu chưa có đơn mới, quy trình kết thúc tại thời điểm đó và cửa hàng có thể kiểm tra lại sau.
-3. **Kiểm tra khả năng phục vụ:** Cửa hàng xem chi tiết đơn, bao gồm món, số lượng và thông tin nhận món cần thiết.
-4. **Quyết định tiếp nhận:** Nếu không thể phục vụ, cửa hàng từ chối đơn và hệ thống ghi nhận trạng thái tương ứng để sinh viên biết kết quả. Nếu có thể phục vụ, cửa hàng xác nhận đơn.
-5. **Chuẩn bị món:** Cửa hàng cập nhật trạng thái khi bắt đầu xử lý và khi món đã sẵn sàng bàn giao.
-6. **Bàn giao đơn:** Cửa hàng thực hiện việc bàn giao theo phương án đã thống nhất. Nếu chưa bàn giao thành công, tình huống cần được xử lý trước khi đơn được xác nhận hoàn tất.
-7. **Hoàn thành:** Khi việc bàn giao được xác nhận, đơn chuyển sang trạng thái `Completed`.
+---
 
-### 3.5. Expected Outcome
+## 4. Cross-Flow Interaction & State Synchronization Rules
 
-- Cửa hàng xem được đơn mới và đủ thông tin để quyết định có phục vụ hay không.
-- Kết quả tiếp nhận hoặc từ chối được ghi nhận rõ ràng.
-- Các trạng thái xử lý được cập nhật theo quy trình thống nhất.
-- Sinh viên có thể xem trạng thái tương ứng ở phía mình.
-- Đơn chỉ được xem là hoàn tất sau khi quy trình bàn giao đã được xác nhận.
+Bảng dưới đây tóm tắt các quy tắc nghiệp vụ (Business Rules) đảm bảo hai luồng của Sinh viên và Cửa hàng luôn khớp nhau và không xảy ra xung đột trạng thái (`SYS-02`, `SYS-03`):
 
-**Lưu ý:** Quy trình trên là mô hình đề xuất. Nhóm cần xác minh cách cửa hàng thực tế xác nhận đơn, xử lý đơn bị từ chối và xác nhận bàn giao trước khi chốt quy tắc triển khai.
-
-## 4. Shared Business Rules and Alternative Paths
-
-Hai luồng trên cần tuân theo các quy tắc chung:
-
-- Đơn mới được tạo ở trạng thái `Pending`.
-- Cửa hàng chỉ có thể xác nhận hoặc từ chối đơn đang chờ xử lý.
-- Đơn đã bị từ chối không tiếp tục chuyển sang các trạng thái chuẩn bị hoặc hoàn tất.
-- Trạng thái đơn phải được lưu nhất quán để cả sinh viên và cửa hàng xem được cùng một kết quả.
-- Không hiển thị đơn là hoàn tất nếu việc bàn giao chưa được xác nhận.
-- Khi tạo đơn hoặc cập nhật trạng thái thất bại, hệ thống cần phản hồi rõ ràng và không hiển thị thành công khi dữ liệu chưa được lưu.
-
-Các trường hợp cần được làm rõ thêm trong giai đoạn thiết kế gồm: cửa hàng không phản hồi, món hết sau khi sinh viên đặt, sinh viên muốn hủy đơn, và việc bàn giao không thành công. Nhóm chỉ nên đưa những tình huống cần thiết cho MVP vào phạm vi triển khai, nhưng cần xác định cách hệ thống phản hồi trước khi thử nghiệm với người dùng.
-
-## 5. Connection to Evidence and MVP Scope
-
-| Evidence / Hypothesis | User Need | Flow liên quan | MVP Feature |
-|---|---|---|---|
-| 8/12 sinh viên thuộc nhóm mục tiêu cho biết họ không biết trạng thái đơn; 6/12 gặp khó khăn khi theo dõi đơn. | Sinh viên cần biết tiến trình xử lý đơn. | Student Order Flow; Shop Order Processing Flow | Cập nhật và hiển thị trạng thái đơn. |
-| 9/12 sinh viên cho biết họ không biết chính xác thời gian món đến. | Sinh viên cần thông tin rõ hơn về tiến trình và cách nhận món. | Student Order Flow | Trạng thái đơn và thông tin nhận món; cần kiểm chứng liệu như vậy đã đủ hữu ích hay chưa. |
-| Khảo sát ghi nhận sinh viên đang sử dụng nhiều kênh đặt món, trong đó Facebook được chọn bởi 6/12 người. | Sinh viên cần một quy trình tìm món và gửi yêu cầu đặt món rõ ràng. | Student Order Flow | Danh sách cửa hàng, thực đơn và tạo đơn. |
-| Giả thuyết chưa được xác minh: cửa hàng có thể cần quy trình tiếp nhận đơn tập trung. | Cửa hàng cần xem và xử lý yêu cầu đặt món có hệ thống. | Shop Order Processing Flow | Danh sách đơn, xác nhận/từ chối và cập nhật trạng thái. |
-
-Khảo sát sinh viên là bằng chứng ban đầu cho nhu cầu liên quan đến trạng thái đơn và trải nghiệm đặt món. Tuy nhiên, nhóm chưa có dữ liệu trực tiếp từ cửa hàng hoặc kết quả thử nghiệm hai luồng đầu-cuối. Vì vậy, luồng phía cửa hàng và quy trình nhận món cần được kiểm chứng trước khi kết luận MVP đáp ứng nhu cầu thực tế.
-
-## 6. Validation Plan
-
-Nhóm dự kiến đánh giá hai luồng bằng cách:
-
-- Cho sinh viên thực hiện kịch bản tìm cửa hàng, chọn món, tạo đơn và xem trạng thái.
-- Cho cửa hàng thực hiện kịch bản xem đơn, xác nhận hoặc từ chối, cập nhật trạng thái và xác nhận bàn giao.
-- Kiểm tra các nhánh lỗi như tạo đơn thất bại, cửa hàng từ chối và thao tác chuyển trạng thái không hợp lệ.
-- Ghi nhận tác vụ hoàn thành, lỗi, điểm gây nhầm lẫn và nhu cầu trợ giúp.
-- Cập nhật User Stories, Acceptance Criteria và phạm vi MVP dựa trên kết quả thử nghiệm.
-
-Đây là kế hoạch kiểm chứng dự kiến, không phải kết quả thử nghiệm đã hoàn thành.
-
-## 7. Conclusion
-
-Hai Critical User Flows được chọn đại diện cho hai phía của giá trị cốt lõi CampusBite: sinh viên đặt món và cửa hàng xử lý đơn. Khi kết hợp, chúng mô tả được quy trình từ lúc tạo đơn đến lúc bàn giao hoặc từ chối đơn, đồng thời thể hiện các quyết định và nhánh thay thế quan trọng.
-
-Nhóm sẽ sử dụng hai luồng này làm cơ sở cho thiết kế prototype và triển khai MVP, sau đó điều chỉnh dựa trên bằng chứng thu thập được từ sinh viên và cửa hàng.
+| Tình huống tương tác (Scenario) | Hành động phía Cửa hàng (Flow 2) | Phản hồi hệ thống & Trạng thái phía Sinh viên (Flow 1) | Quy tắc ràng buộc (Validation Rule) |
+| :--- | :--- | :--- | :--- |
+| **Mới gửi đơn hàng** | Nhận thông báo có đơn mới trong tab `Pending`. | Màn hình hiển thị trạng thái `1. Pending (Chờ quán xác nhận)`. | Sinh viên chỉ có thể yêu cầu hủy đơn khi đơn còn ở trạng thái `Pending`. |
+| **Quán xác nhận đơn** | Bấm `Xác nhận` + Chọn khung giờ `ETA`. | Nhận Push Notification; trạng thái đổi sang `2. Preparing` kèm khung giờ giao dự kiến. | Không cho phép bấm `Xác nhận` nếu không chọn khung giờ ETA dự kiến. |
+| **Quán từ chối đơn** | Bấm `Từ chối` + Chọn lý do từ chối. | Nhận Push Notification báo đơn bị từ chối (`6. Rejected`) kèm lý do. | Đơn đã `Rejected` bị đóng vĩnh viễn, không thể chuyển sang trạng thái khác. |
+| **Xuất phát đi giao** | Bấm `Bắt đầu giao` trên các đơn trong đợt giao. | Nhận Push Notification; trạng thái đổi sang `3. Delivering`. | Chỉ các đơn đang ở `2. Preparing` mới được phép chuyển sang `3. Delivering`. |
+| **Tới cổng/điểm hẹn KTX** | Bấm `Đã tới điểm hẹn` tại cổng KTX. | Nhận Push Notification khẩn; trạng thái đổi sang `4. Arrived at Pickup Point`; làm nổi bật nút Gọi nhanh. | Chỉ các đơn đang ở `3. Delivering` mới được phép chuyển sang `4. Arrived`. |
+| **Giao nhận & Thu tiền xong** | Bấm `Hoàn tất đơn hàng`. | Trạng thái đổi sang `5. Completed`; đơn chuyển vào danh sách Lịch sử đơn hàng. | Chỉ Cửa hàng mới có quyền bấm xác nhận `Completed` sau khi đã bàn giao món và kiểm tra thanh toán. |
