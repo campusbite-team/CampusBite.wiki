@@ -20,7 +20,7 @@ Phạm vi MVP được thiết kế đủ nhỏ gọn để nhóm có thể hoà
 ### 2.2. Core Value Path (Luồng giá trị cốt lõi)
 MVP bắt buộc phải vận hành trơn tru luồng tương tác khép kín sau giữa hai phía:
 
-$$\text{Xem quán \& Thực đơn} \longrightarrow \text{Chọn món \& Điểm hẹn cố định} \longrightarrow \text{Gửi đơn \& Xem QR thanh toán} \longrightarrow \text{Quán nhận đơn \& Báo giờ giao dự kiến (ETA)} \longrightarrow \text{Quán cập nhật trạng thái (Preparing} \rightarrow \text{Delivering} \rightarrow \text{Arrived)} \longrightarrow \text{Sinh viên nhận thông báo \& Xuống điểm hẹn lấy đồ} \longrightarrow \text{Hoàn tất đơn (Completed)}$$
+$$\text{Xem quán và Thực đơn} \longrightarrow \text{Chọn món và Điểm hẹn cố định} \longrightarrow \text{Gửi đơn và Xem QR thanh toán} \longrightarrow \text{Quán nhận đơn và Báo giờ giao dự kiến (ETA)} \longrightarrow \text{Quán cập nhật trạng thái (Preparing} \rightarrow \text{Delivering} \rightarrow \text{Arrived)} \longrightarrow \text{Sinh viên nhận thông báo và Xuống điểm hẹn lấy đồ} \longrightarrow \text{Hoàn tất đơn (Completed)}$$
 
 Nếu thiếu bất kỳ mắt xích nào trong chuỗi này (ví dụ: chỉ làm giao diện cho sinh viên đặt hàng mà không có màn hình cho quán duyệt và đẩy trạng thái), sản phẩm sẽ không thể kiểm chứng được giả thuyết cốt lõi của dự án.
 
