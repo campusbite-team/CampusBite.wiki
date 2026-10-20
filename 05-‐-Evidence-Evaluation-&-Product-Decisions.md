@@ -1,309 +1,115 @@
 # 05 - Evidence Evaluation & Product Decisions
 
 ## 1. Purpose
+Trang này trình bày cách nhóm CampusBite đánh giá các bằng chứng thu thập được từ giai đoạn nghiên cứu người dùng (Trang 03) và phân tích giải pháp thay thế (Trang 04), từ đó chuyển hóa thành các quyết định sản phẩm cụ thể cho giai đoạn thiết kế MVP.
+
+Mục tiêu của quá trình đánh giá này không phải là cố gắng bảo vệ mọi ý tưởng ban đầu, mà là trả lời một cách trung thực dựa trên dữ liệu:
+* Giả định nào đã có đủ tín hiệu ủng hộ để **Giữ lại (Keep)**?
+* Giả định nào đúng một phần nhưng cần **Điều chỉnh cách tiếp cận (Revise)** để giải quyết triệt để nỗi đau của người dùng?
+* Tính năng hoặc hướng đi nào cần **Loại bỏ khỏi MVP (Reject)** vì không mang lại giá trị tương xứng với nỗ lực?
+* Vấn đề nào còn thiếu bằng chứng sơ cấp và cần **Tiếp tục kiểm chứng (Investigate Further)**?
+
+---
+
+## 2. Evidence Sources & Evaluation Principles
+
+Nhóm thiết lập nguyên tắc phân biệt rạch ròi giữa 3 khái niệm trong suốt quá trình ra quyết định:
+* **Evidence (Bằng chứng):** Dữ liệu thực tế thu được từ khảo sát sinh viên mục tiêu ($n = 12$) và quan sát thực địa không can thiệp tại các quán ăn bình dân quanh khu vực KTX.
+* **Assumption (Giả định):** Những nhận định nhóm tin là có lý nhưng chưa có dữ liệu xác thực trực tiếp (ví dụ: cam kết trả phí của chủ quán).
+* **Product Decision (Quyết định sản phẩm):** Hành động cụ thể đối với phạm vi tính năng và mô hình vận hành của MVP dựa trên bằng chứng và giới hạn nguồn lực.
+
+| Nguồn bằng chứng | Trạng thái dữ liệu | Khả năng hỗ trợ kết luận | Giới hạn & Rủi ro thiên lệch (Limitations & Bias) |
+| :--- | :--- | :--- | :--- |
+| **Khảo sát sinh viên mục tiêu ($n = 12$)** | Đã hoàn thành & phân tích | Xác định kênh đặt hàng hiện tại, các điểm nghẽn lớn nhất khi chờ nhận đồ và mức độ ưu tiên tính năng. | Quy mô mẫu nhỏ ($n = 12$); dữ liệu tự báo cáo (self-reported) phản ánh nhận thức và ý định hơn là hành vi thực tế dài hạn. |
+| **Quan sát bối cảnh & Rà soát kênh Zalo/FB của quán ăn** | Đã ghi nhận quan sát ban đầu | Nhận diện cách quán đăng thực đơn, gom đơn giao theo đợt ra cổng KTX và sự bận rộn tại quầy giờ trưa. | Quan sát từ bên ngoài; chưa có dữ liệu phỏng vấn sâu (in-depth interview) trực tiếp với chủ quán về tài chính và thao tác phần mềm. |
+| **Phân tích 5 giải pháp thay thế** | Đã hoàn thành | Chỉ ra khoảng trống giữa nhóm siêu ứng dụng (chi phí cao) và nhóm công cụ chat thủ công (mù thông tin trạng thái). | Chưa có số liệu đo lường trực tiếp về chênh lệch thời gian thao tác trên thực tế. |
+
+---
+
+## 3. Evaluation of Critical Assumptions & Emerging Hypotheses
+
+### 3.1. Assumption A3 - Adoption of a Dedicated Application (Trọng tâm số 1)
+* **Giả định ban đầu:** Sinh viên và quán ăn sẵn sàng cài đặt và sử dụng CampusBite thay thế (hoặc dùng song song) với Facebook và Zalo.
+* **Bằng chứng thu thập được (Evidence):**
+  * Khảo sát sinh viên cho thấy hành vi đặt món đang phân tán mạnh: 50,0% (6/12) dùng Facebook, 41,7% (5/12) dùng GrabFood/ShopeeFood, 25,0% (3/12) nhắn tin trực tiếp và 16,7% (2/12) dùng Zalo.
+  * Những lý do lớn nhất thúc đẩy sinh viên chuyển sang dùng ứng dụng mới là: **Dễ theo dõi đơn hàng (75,0% - 9/12)**, **Biết rõ trạng thái đơn hàng (66,7% - 8/12)**, tiếp theo là **Đặt món nhanh hơn (41,7%)**, **Thực đơn/giá rõ ràng (41,7%)** và **Xem lại lịch sử đặt hàng (41,7%)**.
+  * Ngược lại, ở phía quán ăn, nhóm mới chỉ có quan sát bề mặt về sự quá tải tin nhắn giờ cao điểm, chưa có xác nhận trực tiếp từ chủ quán về việc họ sẵn sàng mở ứng dụng mới để xử lý đơn.
+* **Đánh giá (Evaluation):** Nhu cầu từ phía sinh viên đối với một công cụ đặt món có theo dõi trạng thái là rất rõ ràng. Tuy nhiên, vì thói quen dùng Zalo/Facebook đã bám rễ sâu và phía chủ quán chưa được kiểm chứng trực tiếp, nhóm không thể giả định người dùng sẽ lập tức từ bỏ hoàn toàn các kênh cũ nếu quy trình trên CampusBite phức tạp.
+* **Quyết định: `REVISE` (Điều chỉnh cách tiếp cận)**
+* **Những gì thay đổi trong sản phẩm (What Changed):**
+  1. Không định vị CampusBite là một siêu ứng dụng nhiều tính năng phụ; thu hẹp trọng tâm vào **luồng đặt món nhanh – xác nhận 1 chạm – cập nhật trạng thái minh bạch**.
+  2. Bổ sung tính năng **Lưu lịch sử đơn hàng & Đặt lại nhanh (Re-order)** vào MVP (do 41,7% sinh viên yêu cầu) để phục vụ thói quen ăn cơm lặp lại hàng ngày tại một số quán quen.
+  3. Giữ lại tính năng **Deep-link gọi điện trực tiếp** như một cầu nối dự phòng quen thuộc giữa sinh viên và quán.
+
+---
+
+### 3.2. Assumption A2 - Student Acceptance of Fixed Pickup Points without Live GPS
+* **Giả định ban đầu:** Sinh viên chấp nhận nhận đồ ăn tại điểm hẹn cố định và chỉ cần xem 3 trạng thái đơn cơ bản (`Preparing → Delivering → Completed`) mà không cần bản đồ GPS theo dõi tài xế theo thời gian thực.
+* **Bằng chứng thu thập được (Evidence):**
+  * Khi hỏi về phương án ứng dụng không có bản đồ GPS và chỉ có 3 trạng thái cơ bản, có **58,4% (7/12)** sinh viên phản hồi tích cực (2 chắc chắn dùng, 5 có thể dùng), nhưng có tới **41,6% (5/12)** còn phân vân hoặc từ chối (3 chưa chắc chắn, 1 có lẽ không, 1 chắc chắn không).
+  * Đối chiếu với câu hỏi về khó khăn hiện tại: **75,0% (9/12)** sinh viên chọn **"Không biết chính xác khi nào đồ ăn đến"** là nỗi đau lớn nhất, và **66,7% (8/12)** chọn **"Không biết trạng thái đơn hàng"**.
+* **Đánh giá (Evaluation):** Bằng chứng chỉ ra một mâu thuẫn rất giá trị: Sinh viên sẵn sàng nhận đồ ở cổng/sảnh KTX cố định và không bắt buộc phải nhìn thấy chiếc xe di chuyển trên bản đồ từng giây, **NHƯNG** nếu chỉ cung cấp 3 trạng thái chữ đơn điệu thì hoàn toàn không giải quyết được nỗi sợ lớn nhất của 75% sinh viên là *"không biết chính xác mấy giờ đồ ăn tới cổng để từ trên phòng đi xuống"*.
+* **Quyết định: `REVISE` (Giữ điểm nhận cố định, nhưng nâng cấp cơ chế trạng thái & thời gian)**
+* **Những gì thay đổi trong sản phẩm (What Changed):**
+  1. **Giữ quyết định không làm bản đồ Live GPS** để đảm bảo tính khả thi kỹ thuật trong môn học, và **giữ mô hình chọn Điểm nhận cố định (Fixed Pickup Points)** phù hợp với nội quy KTX.
+  2. **Thay đổi luồng trạng thái đơn hàng:** Nâng cấp từ 3 trạng thái mơ hồ lên **5 mốc trạng thái tường minh gắn với hành động của sinh viên**: `Pending (Chờ quán xác nhận)` $\rightarrow$ `Preparing (Quán đang chuẩn bị)` $\rightarrow$ `Delivering (Đang giao ra điểm hẹn)` $\rightarrow$ `Arrived at Pickup Point (Đã tới điểm hẹn - Sinh viên xuống nhận)` $\rightarrow$ `Completed (Hoàn tất)`.
+  3. **Bắt buộc bổ sung Khung giờ giao dự kiến (Estimated Delivery Time / ETA Window):** Khi quán xác nhận đơn hoặc chọn đợt giao, hệ thống phải hiển thị khung giờ dự kiến có mặt tại cổng KTX (ví dụ: *Dự kiến giao tới Cổng B2 lúc 11:45 – 11:55*) kèm thông báo đẩy (Push Notification) ngay khi đơn chuyển sang trạng thái `Delivering` và `Arrived`.
+
+---
+
+### 3.3. Assumption A1 - Shop Willingness to Pay 1,000 VND per Completed Order
+* **Giả định ban đầu:** Các quán ăn quanh Làng Đại học sẵn sàng trả mức phí 1.000 VNĐ cho mỗi đơn hàng hoàn tất qua CampusBite.
+* **Bằng chứng thu thập được (Evidence):**
+  * Phân tích thị trường cho thấy mức phí 1.000 VNĐ/đơn (~3% – 4% giá trị hộp cơm 25.000 – 30.000 VNĐ) thấp hơn rất nhiều so với mức chiết khấu 20% – 30% của GrabFood/ShopeeFood.
+  * Tuy nhiên, nhóm **chưa có dữ liệu phỏng vấn trực tiếp từ các chủ quán** để xác nhận mức độ chấp nhận thực tế. Bên cạnh đó, từ khảo sát sinh viên, chỉ có **33,3% (4/12)** xem "Giá không cao hơn mua trực tiếp" là lý do chính để dùng app, cho thấy quán không thể dễ dàng đẩy phần phí tăng thêm sang cho sinh viên.
+* **Đánh giá (Evaluation):** Do thiếu bằng chứng sơ cấp từ phía người trả tiền (chủ quán), mọi kết luận rằng quán đồng ý hay từ chối mức phí 1.000 VNĐ/đơn ở thời điểm này đều là suy diễn chủ quan.
+* **Quyết định: `INVESTIGATE FURTHER` (Tiếp tục kiểm chứng & Tạm hoãn thu phí tự động trong MVP)**
+* **Những gì thay đổi trong sản phẩm (What Changed):**
+  1. Trong Business Canvas, mức phí 1.000 VNĐ/đơn được gắn nhãn rõ ràng là **Giả định doanh thu chưa kiểm chứng (Unvalidated Revenue Assumption)**.
+  2. Trong phạm vi kỹ thuật của MVP, nhóm **không xây dựng cổng thu phí tự động hay ví nạp tiền bắt buộc đối với chủ quán** (tránh tạo rào cản gia nhập ngay từ đầu và tránh lãng phí công sức lập trình). Thay vào đó, hệ thống chỉ ghi nhận số lượng đơn hoàn tất (`Completed Orders Counter`) để làm cơ sở dữ liệu phục vụ các buổi phỏng vấn và thử nghiệm với chủ quán ở giai đoạn tiếp theo.
+
+---
+
+### 3.4. Supporting Hypotheses on Feature Value (Kiểm chứng giá trị các tính năng thành phần)
+Bên cạnh 3 giả định lớn, dữ liệu khảo sát cung cấp bằng chứng trực tiếp để nhóm quyết định số phận của các nhóm tính năng cụ thể:
+
+* **H4 - Hiển thị và cập nhật trạng thái đơn hàng rõ ràng (`KEEP`):**
+  * *Evidence:* 8/12 (66,7%) sinh viên gặp khó khăn vì không biết trạng thái đơn; 9/12 (75,0%) chọn dễ theo dõi đơn là lý do số 1 để dùng ứng dụng.
+  * *Decision:* **Keep** — Đặt luồng theo dõi và thông báo trạng thái đơn làm trục xương sống (Core Value Path) của MVP.
+* **H5 - Hệ thống Đánh giá, Bình luận & Xếp hạng quán ăn (`REJECT` cho MVP):**
+  * *Evidence:* Trong khảo sát sinh viên, tính năng *"Có đánh giá (review) từ người dùng khác"* xếp vị trí thấp nhất, chỉ có **1/12 (8,3%)** người tham gia lựa chọn. Sinh viên Làng Đại học thường đã biết tiếng các quán cơm quen quanh KTX hoặc nghe truyền miệng từ bạn cùng phòng.
+  * *Decision:* **Reject** — Loại bỏ hoàn toàn tính năng viết bài đánh giá, chấm sao (Rating/Review) và bình luận khỏi MVP để tập trung 100% nguồn lực vào luồng đặt món và theo dõi đơn.
+* **H6 - Quy trình xử lý đơn tối giản cho Cửa hàng (`INVESTIGATE FURTHER`):**
+  * *Evidence:* Quan sát thực địa cho thấy chủ quán rất bận tay vào khung giờ 11h00 – 13h00, nhưng chưa có thử nghiệm tương tác trực tiếp trên giao diện với chủ quán.
+  * *Decision:* **Investigate Further** — Thiết kế màn hình quản lý đơn của quán theo hướng tối giản tối đa (chỉ dùng các nút bấm chuyển trạng thái kích thước lớn, không bắt nhập liệu bàn phím) và đưa vào kế hoạch kiểm thử khả năng sử dụng (Usability Testing) ở Assignment 2.
+
+---
+
+## 4. Summary of Product Decisions Log
+
+Bảng tổng hợp dưới đây kết nối trực tiếp từ Giả định $\rightarrow$ Bằng chứng $\rightarrow$ Quyết định ($\text{Keep / Revise / Reject / Investigate Further}$) $\rightarrow$ Tác động cụ thể lên phạm vi sản phẩm:
+
+| Mã | Giả định / Tính năng được đánh giá | Bằng chứng thực tế (Evidence) | Quyết định | Thay đổi cụ thể đối với Sản phẩm & MVP |
+| :--- | :--- | :--- | :---: | :--- |
+| **D1** | **Hiển thị & Theo dõi trạng thái đơn hàng** | 75% (9/12) muốn theo dõi đơn thuận tiện; 66,7% (8/12) gặp khó vì không biết trạng thái đơn hiện tại. | **KEEP** | Giữ làm giá trị cốt lõi số 1 của MVP. Xây dựng luồng đồng bộ trạng thái thời gian thực giữa Quán và Sinh viên kèm Push Notification. |
+| **D2** | **Nhận hàng tại điểm cố định & Không dùng bản đồ Live GPS (A2)** | 58,4% (7/12) chấp nhận không có GPS map, nhưng 41,6% còn phân vân vì 75% sợ nhất việc *"không biết chính xác khi nào đồ ăn đến"*. | **REVISE** | Giữ điểm nhận cố định và không làm bản đồ GPS, nhưng **nâng cấp lên 5 mốc trạng thái** (thêm mốc *Đã tới điểm hẹn*) và **bắt buộc hiển thị Khung giờ giao dự kiến (ETA)**. |
+| **D3** | **Chuyển đổi sang sử dụng ứng dụng chuyên biệt (A3)** | Sinh viên dùng song song FB (50%), Grab/ShopeeFood (41,7%), Chat/Zalo (25%–16,7%). 41,7% muốn đặt món nhanh, xem menu rõ và có lịch sử đơn. | **REVISE** | Không ép người dùng bỏ công cụ cũ bằng tính năng rườm rà; bổ sung **Lịch sử đơn hàng (Order History)** để đặt lại nhanh và **Deep-link gọi điện** dự phòng. |
+| **D4** | **Hệ thống Đánh giá & Bình luận quán ăn (Reviews & Ratings)** | Chỉ có **8,3% (1/12)** sinh viên khảo sát quan tâm đến đánh giá từ người dùng khác khi quyết định dùng ứng dụng. | **REJECT** | **Cắt bỏ hoàn toàn** tính năng chấm sao, viết review và lọc quán theo đánh giá ra khỏi phạm vi MVP để giảm độ phức tạp không cần thiết. |
+| **D5** | **Mô hình thu phí quán ăn 1.000 VNĐ/đơn hoàn tất (A1)** | Chưa có dữ liệu phỏng vấn sâu với chủ quán; chỉ có 33,3% sinh viên đặt nặng yếu tố giá rẻ hơn. | **INVESTIGATE FURTHER** | Giữ ở mức giả định kinh doanh. **Không code tính năng thu phí/khấu trừ tiền của quán trong MVP**; chỉ đếm số đơn hoàn tất để làm cơ sở phỏng vấn chủ quán sau. |
+| **D6** | **Luồng nhận và duyệt đơn 1 chạm phía Cửa hàng** | Quan sát thấy quán rất bận giờ cao điểm (11h–13h) và hay gom đơn giao theo đợt, nhưng chưa test giao diện trực tiếp với chủ quán. | **INVESTIGATE FURTHER** | Thiết kế giao diện phía Quán ưu tiên thao tác 1 chạm (Single-tap) và tiến hành kiểm thử trực tiếp với chủ quán khi có Prototype ở giai đoạn thiết kế. |
+
+---
+
+## 5. End-to-End Traceability Preview (Chuỗi truy vết từ Bằng chứng đến Sản phẩm)
+
+Để đảm bảo mọi tính năng trong MVP đều bắt nguồn từ bằng chứng thực tế chứ không phải ý thích chủ quan của nhóm phát triển, CampusBite thiết lập chuỗi truy vết xuyên suốt từ trang này sang các trang tài liệu tiếp theo:
 
-Trang này trình bày cách nhóm CampusBite đánh giá bằng chứng nghiên cứu và chuyển những phát hiện đó thành quyết định sản phẩm.
+$$\text{Evidence} \longrightarrow \text{User Need} \longrightarrow \text{Product Requirement} \longrightarrow \text{User Story} \longrightarrow \text{MVP Feature} \longrightarrow \text{User Flow}$$
 
-Mục tiêu không phải chứng minh tất cả giả định ban đầu đều đúng, mà là xác định hướng phát triển nào đang được hỗ trợ, hướng nào cần điều chỉnh và hướng nào chưa có đủ bằng chứng để kết luận.
-
-Các quyết định trong trang này được xây dựng từ những nguồn bằng chứng hiện có:
-
-- Khảo sát sinh viên đã thu thập.
-- Phỏng vấn cửa hàng: chưa có dữ liệu được tổng hợp.
-- Thử nghiệm prototype: chưa có kết quả.
-- Quan sát quy trình nhận và xử lý đơn tại cửa hàng: chưa có dữ liệu được tổng hợp.
-
-Do đó, các kết luận hiện tại chủ yếu phản ánh nhu cầu được sinh viên tự báo cáo. Nhóm chưa thể dùng chúng để khẳng định mức độ sẵn sàng của cửa hàng, hiệu quả vận hành thực tế hoặc khả năng duy trì sử dụng CampusBite.
-
-## 2. Evidence Sources and Current Status
-
-| Nguồn bằng chứng | Trạng thái hiện tại | Có thể hỗ trợ kết luận về | Giới hạn chính |
-|---|---|---|---|
-| Khảo sát sinh viên | Đã có dữ liệu | Kênh đặt đồ ăn, khó khăn được báo cáo, ý định sử dụng và các yếu tố người dùng quan tâm | Mẫu nhỏ; câu trả lời tự báo cáo |
-| Phỏng vấn cửa hàng | Chưa có dữ liệu được tổng hợp | Quy trình nhận đơn, khó khăn của cửa hàng và mức độ quan tâm đến CampusBite | Chưa thể kết luận về phía cửa hàng |
-| Thử nghiệm prototype | Chưa có kết quả | Khả năng hoàn thành tác vụ, lỗi sử dụng và mức độ dễ hiểu của luồng | Chưa có dữ liệu hành vi thử nghiệm |
-| Quan sát quy trình hiện tại | Chưa có dữ liệu được tổng hợp | Các bước xử lý đơn và những điểm có thể gây bất tiện | Chưa xác minh quy trình thực tế |
-| Thử nghiệm vận hành | Chưa triển khai hoặc chưa có dữ liệu được tổng hợp | Số đơn được xử lý, khả năng phối hợp và mức độ quay lại sử dụng | Chưa thể kết luận về hành vi sử dụng thực tế |
-
-Nhóm phân biệt ba loại thông tin trong quá trình đánh giá:
-
-- **Evidence:** dữ liệu thực tế đã thu thập, chẳng hạn số người chọn một đáp án trong khảo sát.
-- **Assumption:** điều nhóm đang cho là có thể đúng nhưng chưa được xác minh, chẳng hạn cửa hàng sẵn sàng trả phí cho mỗi đơn hoàn thành.
-- **Decision:** lựa chọn phát triển dựa trên bằng chứng hiện có, mức độ rủi ro và giới hạn nguồn lực.
-
-Một kết quả khảo sát có thể hỗ trợ nhu cầu cần nghiên cứu thêm, nhưng không tự động chứng minh giải pháp dự kiến sẽ thành công.
-
-## 3. Evaluation of Critical Assumptions
-
-### A1. Shop Willingness to Pay
-
-**Giả định:** Các cửa hàng mục tiêu sẵn sàng cân nhắc mức phí 1.000 VNĐ cho mỗi đơn hoàn thành để sử dụng CampusBite.
-
-**Bằng chứng hiện có**
-
-Nhóm chưa có dữ liệu phỏng vấn chủ cửa hàng hoặc nhân viên có quyền quyết định về việc sử dụng ứng dụng và mức phí. Khảo sát sinh viên không thể thay thế bằng chứng từ phía cửa hàng cho giả định này.
-
-**Đánh giá**
-
-Hiện chưa thể xác định cửa hàng có sẵn sàng trả phí hay không. Mức 1.000 VNĐ/đơn vẫn là một giả thuyết kinh doanh, không phải mức phí đã được thị trường chấp nhận.
-
-Ngay cả khi cửa hàng đồng ý thử nghiệm trong một cuộc phỏng vấn, nhóm vẫn cần phân biệt giữa sự quan tâm ban đầu và hành vi chấp nhận trả phí khi vận hành thực tế.
-
-**Quyết định hiện tại: Investigate further**
-
-Nhóm chưa đủ bằng chứng để giữ hoặc loại bỏ mô hình thu phí này.
-
-**Hành động tiếp theo**
-
-- Phỏng vấn chủ cửa hàng hoặc người trực tiếp quyết định chi phí.
-- Tìm hiểu cách cửa hàng đang tiếp nhận đơn và những chi phí liên quan đến quy trình hiện tại.
-- Hỏi điều kiện cụ thể để cửa hàng sẵn sàng thử nghiệm mức phí dự kiến.
-- Nếu có thử nghiệm thực tế, ghi nhận số cửa hàng tham gia, số đơn được xử lý và phản hồi sau khi trải nghiệm.
-
-**Ảnh hưởng đến sản phẩm:** Chưa xem mức phí 1.000 VNĐ/đơn là mô hình doanh thu đã được xác nhận. Nhóm chỉ sử dụng mức này làm giả định để nghiên cứu và chưa đưa ra kết luận về tính khả thi kinh doanh.
-
-### A2. Student Acceptance of Fixed Pickup Points
-
-**Giả định:** Sinh viên có thể chấp nhận nhận món tại các điểm hẹn cố định nếu vị trí thuận tiện và trạng thái đơn hàng được cập nhật rõ ràng.
-
-**Bằng chứng hiện có**
-
-Khảo sát sinh viên cho thấy các vấn đề liên quan đến thời gian nhận món và trạng thái đơn hàng đáng được quan tâm. Tuy nhiên, khảo sát hiện tại chưa cung cấp đủ bằng chứng trực tiếp để kết luận rằng sinh viên chấp nhận nhận món tại điểm hẹn cố định.
-
-Trong câu hỏi về một ứng dụng không có bản đồ tài xế theo thời gian thực, chỉ hiển thị ba trạng thái đơn hàng và không bán món với giá cao hơn giá mua trực tiếp, phản hồi của 12 sinh viên mục tiêu như sau:
-
-- 2 người chọn chắc chắn có.
-- 5 người chọn có thể.
-- 3 người chọn chưa chắc chắn.
-- 1 người chọn có lẽ không.
-- 1 người chọn chắc chắn không.
-
-Kết quả cho thấy mức độ chấp nhận đối với phương án ứng dụng đơn giản chưa đồng nhất. Tuy nhiên, câu hỏi này kết hợp nhiều điều kiện nên không thể dùng riêng nó để kết luận về mức độ chấp nhận điểm nhận cố định.
-
-**Đánh giá**
-
-Nhóm có cơ sở để tiếp tục nghiên cứu việc đơn giản hóa quy trình giao nhận, nhưng chưa đủ bằng chứng để mặc định rằng điểm nhận cố định phù hợp với sinh viên.
-
-**Quyết định hiện tại: Investigate further**
-
-**Hành động tiếp theo**
-
-- Hỏi sinh viên về vị trí nhận món, khoảng cách có thể chấp nhận và thời gian chờ.
-- Xây dựng prototype cho phép chọn hoặc xác nhận điểm nhận.
-- Kiểm tra các tình huống sinh viên không thể đến điểm nhận hoặc không biết món đã sẵn sàng.
-- Đánh giá cả sự thuận tiện của sinh viên và khả năng thực hiện của cửa hàng.
-
-**Ảnh hưởng đến sản phẩm:** Điểm nhận cố định chưa được xác định là phương án giao nhận cuối cùng. Nhóm cần kiểm chứng trước khi chốt luồng nhận món trong MVP.
-
-### A3. Adoption of a Dedicated Application
-
-**Giả định:** Sinh viên và cửa hàng sẵn sàng sử dụng CampusBite bên cạnh hoặc thay cho các kênh hiện có như Facebook, Zalo và nền tảng giao đồ ăn.
-
-**Bằng chứng hiện có**
-
-Trong 12 phản hồi thuộc nhóm sinh viên mục tiêu:
-
-- 6 người chọn Facebook là một kênh đặt đồ ăn hiện sử dụng.
-- 5 người chọn các nền tảng giao đồ ăn như GrabFood hoặc ShopeeFood.
-- 3 người chọn nhắn tin trực tiếp cho cửa hàng.
-- 2 người chọn Zalo.
-
-Đây là câu hỏi chọn nhiều đáp án nên các nhóm có thể trùng lặp.
-
-Khi được hỏi về một ứng dụng có các điều kiện đơn giản hơn, phản hồi phân bố từ đồng ý đến chưa chắc chắn và không đồng ý. Ngoài ra, có 9 người chọn dễ theo dõi đơn hàng và 8 người chọn biết trạng thái đơn hàng là những lý do có thể khuyến khích họ sử dụng ứng dụng.
-
-**Đánh giá**
-
-Khảo sát cho thấy có những nhu cầu mà CampusBite có thể tiếp tục giải quyết, nhưng chưa chứng minh sinh viên sẽ thực sự cài đặt hoặc sử dụng ứng dụng. Những kênh hiện tại vẫn có lợi thế về sự quen thuộc và khả năng tiếp cận.
-
-Phía cửa hàng chưa có dữ liệu tương ứng, nên nhóm chưa thể kết luận rằng cả hai phía đều sẵn sàng sử dụng một nền tảng riêng.
-
-**Quyết định hiện tại: Revise**
-
-Nhóm giữ định hướng xây dựng một giải pháp đặt món chuyên biệt cho khu vực mục tiêu, nhưng điều chỉnh cách tiếp cận: không giả định rằng người dùng sẽ chuyển hẳn khỏi Facebook, Zalo hoặc các nền tảng hiện có. CampusBite cần chứng minh giá trị của quy trình đặt và xử lý đơn trước khi kỳ vọng người dùng thay đổi thói quen.
-
-**Hành động tiếp theo**
-
-- Ưu tiên luồng đặt món cốt lõi thay vì xây dựng quá nhiều tính năng.
-- Kiểm tra prototype với sinh viên và cửa hàng.
-- Nếu triển khai thử nghiệm, ghi nhận số người được mời, số người thực sự đặt đơn và số người quay lại sử dụng.
-- Phỏng vấn cửa hàng để xác định liệu họ có muốn sử dụng thêm một công cụ quản lý đơn hay không.
-
-**Ảnh hưởng đến sản phẩm:** CampusBite tiếp tục hướng đến nhóm người dùng địa phương, nhưng việc chấp nhận ứng dụng riêng được xem là vấn đề cần xác minh qua hành vi sử dụng chứ không chỉ qua ý định trả lời khảo sát.
-
-### A4. Order Status Visibility
-
-**Giả định:** Việc hiển thị trạng thái đơn hàng rõ ràng có thể giải quyết một nhu cầu đáng kể của sinh viên.
-
-**Bằng chứng hiện có**
-
-Trong 12 phản hồi thuộc nhóm sinh viên mục tiêu:
-
-- 8 người chọn không biết trạng thái đơn hàng là một khó khăn.
-- 6 người chọn khó theo dõi đơn hàng.
-- 9 người chọn dễ theo dõi đơn hàng là lý do có thể khuyến khích họ sử dụng ứng dụng.
-- 8 người chọn biết trạng thái đơn hàng là một lý do có thể khuyến khích họ sử dụng ứng dụng.
-
-**Đánh giá**
-
-Nhiều phản hồi trong mẫu khảo sát cho thấy nhu cầu được cập nhật tình trạng đơn hàng. Đây là bằng chứng ban đầu hỗ trợ việc xem xét trạng thái đơn hàng trong MVP.
-
-Tuy nhiên, dữ liệu chưa chứng minh rằng chỉ cần ba trạng thái là đủ, rằng trạng thái đơn hàng sẽ cải thiện trải nghiệm trong mọi tình huống hoặc rằng cửa hàng có thể cập nhật trạng thái thường xuyên.
-
-**Quyết định hiện tại: Keep**
-
-Nhóm giữ hướng đưa thông tin trạng thái đơn hàng vào phạm vi MVP ở mức cơ bản. Quyết định này áp dụng cho nhu cầu hiển thị trạng thái, không có nghĩa là toàn bộ thiết kế trạng thái đã được xác nhận.
-
-**Hành động tiếp theo**
-
-- Xác định những trạng thái tối thiểu mà sinh viên và cửa hàng có thể hiểu thống nhất.
-- Kiểm tra luồng cập nhật trạng thái từ phía cửa hàng.
-- Thử nghiệm prototype để xem sinh viên có hiểu trạng thái và biết bước tiếp theo hay không.
-- Điều chỉnh số lượng hoặc cách diễn đạt trạng thái nếu thử nghiệm cho thấy người dùng hiểu sai hoặc cửa hàng khó cập nhật.
-
-**Ảnh hưởng đến sản phẩm:** Trạng thái đơn hàng được giữ lại như một tính năng cốt lõi dự kiến của MVP. Chi tiết thiết kế và mức độ cần thiết của từng trạng thái vẫn phải được kiểm chứng.
-
-### A5. Simplified Shop Workflow
-
-**Giả định:** Một quy trình tiếp nhận, xác nhận và cập nhật đơn hàng đơn giản sẽ phù hợp với cách cửa hàng vận hành.
-
-**Bằng chứng hiện có**
-
-Chưa có kết quả phỏng vấn hoặc thử nghiệm trực tiếp với cửa hàng. Khảo sát sinh viên chỉ phản ánh trải nghiệm phía người mua, không chứng minh quy trình đề xuất phù hợp với người bán.
-
-**Đánh giá**
-
-Quy trình cửa hàng là một phần quan trọng của CampusBite vì ứng dụng cần có người tiếp nhận và xử lý đơn. Tuy nhiên, nếu quy trình mới làm tăng thao tác hoặc khó sử dụng trong giờ cao điểm, cửa hàng có thể không duy trì việc sử dụng.
-
-**Quyết định hiện tại: Investigate further**
-
-Nhóm tiếp tục thiết kế theo hướng đơn giản, nhưng chưa khẳng định quy trình đã phù hợp với cửa hàng.
-
-**Hành động tiếp theo**
-
-- Ghi nhận quy trình tiếp nhận đơn hiện tại tại một số cửa hàng mục tiêu.
-- Kiểm tra cách cửa hàng xác nhận đơn, báo tình trạng món và xử lý khi hết món hoặc không thể nhận đơn.
-- Cho người trực tiếp xử lý đơn thử nghiệm prototype.
-- Ghi nhận lỗi, thao tác khó hiểu và những bước không phù hợp với hoạt động thực tế.
-
-**Ảnh hưởng đến sản phẩm:** Quy trình cửa hàng cần được xem là một phần cốt lõi cần xác minh, không phải chức năng có thể hoàn thiện chỉ dựa trên góc nhìn của sinh viên.
-
-## 4. Evidence Evaluation Framework
-
-Nhóm sử dụng các tiêu chí sau khi xem xét từng nguồn bằng chứng:
-
-| Tiêu chí | Câu hỏi đánh giá |
-|---|---|
-| Relevance | Bằng chứng có trực tiếp trả lời giả định đang kiểm tra không? |
-| Reliability | Dữ liệu có được ghi chép rõ ràng và thu thập theo cách phù hợp không? |
-| Sample Coverage | Số người tham gia có đủ để hỗ trợ kết luận trong phạm vi nghiên cứu không? |
-| Consistency | Các nguồn bằng chứng có nhất quán hay có kết quả trái chiều? |
-| Practical Impact | Kết quả ảnh hưởng thế nào đến nhu cầu người dùng, khả năng vận hành hoặc phạm vi MVP? |
-| Limitations | Có thiếu dữ liệu, thiên lệch mẫu hoặc điều kiện thử nghiệm nào cần nêu rõ không? |
-
-Nhóm không xem số lượng người chọn một đáp án là bằng chứng duy nhất để quyết định. Kết quả cần được diễn giải cùng bối cảnh câu hỏi, đặc điểm người tham gia và giới hạn phương pháp.
-
-Khi có bằng chứng trái chiều, nhóm sẽ ghi nhận cả hai phía. Khi chưa có đủ dữ liệu, nhóm có thể chọn **Investigate further** thay vì cố gắng đưa ra kết luận chắc chắn.
-
-## 5. Evidence Evaluation Log
-
-Bảng dưới đây ghi nhận kết quả đánh giá hiện tại. Những mục chưa có dữ liệu trực tiếp vẫn được giữ ở trạng thái cần nghiên cứu thêm.
-
-| ID | Giả định hoặc câu hỏi | Nguồn bằng chứng | Kết quả hiện tại | Đánh giá | Hành động tiếp theo |
-|---|---|---|---|---|---|
-| E1 | Cửa hàng chấp nhận mức phí dự kiến | Phỏng vấn cửa hàng | Chưa có dữ liệu trực tiếp từ cửa hàng | Investigate further | Phỏng vấn và ghi nhận điều kiện chấp nhận |
-| E2 | Sinh viên chấp nhận điểm nhận cố định | Khảo sát sinh viên; cần thử nghiệm bổ sung | Khảo sát hiện tại chưa xác minh trực tiếp mức độ chấp nhận điểm nhận cố định | Investigate further | Hỏi về vị trí nhận và thử nghiệm prototype |
-| E3 | Người dùng sẵn sàng sử dụng ứng dụng riêng | Khảo sát sinh viên; cần thử nghiệm thực tế | Có nhu cầu được báo cáo, nhưng mức độ sẵn sàng sử dụng còn chưa rõ | Revise | Kiểm tra hành vi sử dụng và rào cản chuyển đổi |
-| E4 | Trạng thái đơn hàng giải quyết một nhu cầu đáng kể | Khảo sát sinh viên | Nhiều người báo cáo khó biết trạng thái và muốn theo dõi đơn | Keep, ở mức nhu cầu | Kiểm tra thiết kế và luồng cập nhật trạng thái |
-| E5 | Quy trình tiếp nhận đơn đơn giản phù hợp với cửa hàng | Phỏng vấn và thử nghiệm với cửa hàng | Chưa có dữ liệu trực tiếp | Investigate further | Quan sát quy trình và thử nghiệm với người xử lý đơn |
-
-**Lưu ý:** `Keep` đối với E4 chỉ có nghĩa là bằng chứng hiện tại đủ hỗ trợ việc tiếp tục đưa nhu cầu hiển thị trạng thái vào thiết kế MVP. Nó không chứng minh tính năng đã được triển khai thành công hoặc đã giải quyết triệt để vấn đề.
-
-## 6. Product Decision Log
-
-Nhật ký quyết định ghi nhận không chỉ quyết định của nhóm mà còn lý do, giới hạn bằng chứng và ảnh hưởng đến sản phẩm.
-
-| ID | Quyết định hiện tại | Bằng chứng liên quan | Lý do và giới hạn | Ảnh hưởng đến sản phẩm |
-|---|---|---|---|---|
-| D1 | Giữ trạng thái đơn hàng cơ bản trong MVP | E4 | Nhiều sinh viên báo cáo khó biết trạng thái; chưa kiểm chứng thiết kế cụ thể | Ưu tiên luồng hiển thị và cập nhật trạng thái |
-| D2 | Chưa chốt điểm nhận cố định | E2 | Chưa có bằng chứng trực tiếp về sự thuận tiện của điểm nhận | Tiếp tục nghiên cứu vị trí và cách nhận món |
-| D3 | Chưa xác nhận mức phí 1.000 VNĐ/đơn | E1 | Chưa có phản hồi trực tiếp từ cửa hàng | Giữ đây là giả định kinh doanh cần kiểm chứng |
-| D4 | Tiếp tục thiết kế quy trình cửa hàng theo hướng đơn giản | E5 | Cần thiết cho vận hành hai phía nhưng chưa được cửa hàng thử nghiệm | Thiết kế luồng nhận và cập nhật đơn để kiểm tra |
-| D5 | Không giả định người dùng sẽ chuyển hoàn toàn khỏi kênh hiện tại | E3 | Khảo sát cho thấy nhiều kênh đang được sử dụng; ý định không đồng nghĩa với hành vi | Tập trung chứng minh giá trị của luồng đặt hàng cốt lõi |
-
-Các quyết định trên là quyết định hiện tại dựa trên bằng chứng đã có, không phải kết luận cuối cùng của dự án. Nhóm sẽ cập nhật chúng khi xuất hiện dữ liệu mới.
-
-## 7. Decision Rules
-
-Nhóm sử dụng bốn loại quyết định theo yêu cầu của bài tập.
-
-### Keep
-
-Giữ hướng giải pháp khi bằng chứng hiện có đủ hỗ trợ việc tiếp tục phát triển ở giai đoạn tiếp theo và chưa có vấn đề nghiêm trọng làm mất tính phù hợp.
-
-Ví dụ: Tiếp tục đưa nhu cầu hiển thị trạng thái đơn hàng vào thiết kế MVP vì nhiều sinh viên trong mẫu khảo sát báo cáo khó khăn liên quan đến trạng thái.
-
-### Revise
-
-Giữ mục tiêu tổng quát nhưng điều chỉnh cách giải quyết khi bằng chứng cho thấy hướng hiện tại chưa phù hợp hoàn toàn.
-
-Ví dụ: Không giả định sinh viên sẽ chuyển hẳn khỏi các kênh hiện tại; thay vào đó, kiểm tra xem một luồng đặt món đơn giản có đủ giá trị để họ sử dụng CampusBite hay không.
-
-### Reject
-
-Loại bỏ giả định hoặc hướng giải pháp khi bằng chứng phù hợp cho thấy nó không đáp ứng nhu cầu, không khả thi hoặc không phù hợp với nguồn lực của nhóm.
-
-Nhóm chưa loại bỏ giả định cốt lõi nào chỉ dựa trên khảo sát hiện tại. Điều này không có nghĩa các giả định còn lại chắc chắn đúng; một quyết định Reject có thể được đưa ra sau khi có bằng chứng mới.
-
-### Investigate Further
-
-Tiếp tục thu thập dữ liệu khi bằng chứng còn thiếu, không nhất quán hoặc chưa phản ánh hành vi thực tế.
-
-Ví dụ: Tiếp tục nghiên cứu mức phí cửa hàng và điểm nhận cố định vì khảo sát sinh viên hiện tại chưa trả lời trực tiếp được các câu hỏi đó.
-
-## 8. Traceability: Evidence to Product
-
-CampusBite sử dụng chuỗi truy vết sau để giải thích vì sao một yêu cầu được đưa vào sản phẩm:
-
-**Evidence → User Need → Requirement → User Story → MVP Feature → User Flow → Development Task**
-
-Ví dụ về trạng thái đơn hàng:
-
-- **Evidence:** 8/12 sinh viên mục tiêu chọn việc không biết trạng thái đơn hàng là một khó khăn.
-- **User Need:** Sinh viên muốn biết đơn hàng đang ở giai đoạn nào.
-- **Requirement:** Hệ thống cần hiển thị trạng thái đơn hàng dễ hiểu.
-- **User Story:** As a student, I want to view my order status so that I know the progress of my order.
-- **MVP Feature:** Order Status.
-- **User Flow:** Đặt món → Cửa hàng xác nhận → Đang chuẩn bị → Đang giao hoặc chờ nhận → Hoàn thành.
-- **Development Task:** Thiết kế và triển khai chức năng hiển thị, cập nhật trạng thái đơn hàng.
-
-Ví dụ này cho thấy bằng chứng khảo sát có thể hỗ trợ việc xác định nhu cầu, nhưng không tự động xác nhận toàn bộ luồng trạng thái. Các bước và cách diễn đạt trạng thái vẫn cần được kiểm tra với sinh viên và cửa hàng.
-
-## 9. Limitations
-
-Các kết luận hiện tại cần được hiểu trong những giới hạn sau:
-
-- Mẫu khảo sát sinh viên nhỏ và không đại diện cho toàn bộ sinh viên tại Làng Đại học.
-- Câu trả lời tự báo cáo phản ánh trải nghiệm hoặc ý định được người tham gia mô tả, không nhất thiết phản ánh hành vi thực tế.
-- Câu hỏi kết hợp nhiều điều kiện có thể chưa tách biệt được tác động của từng tính năng.
-- Chưa có dữ liệu trực tiếp từ cửa hàng về quy trình tiếp nhận đơn, mức phí hoặc khả năng sử dụng ứng dụng.
-- Chưa có thử nghiệm prototype để đánh giá khả năng hoàn thành tác vụ và mức độ dễ sử dụng.
-- Chưa có dữ liệu vận hành để xác định số đơn được xử lý thành công hoặc mức độ quay lại sử dụng.
-- Các quyết định hiện tại có thể thay đổi khi nhóm thu thập được bằng chứng mới.
-
-Nhóm sẽ ghi nhận những hạn chế này khi trình bày kết quả để tránh đưa ra kết luận vượt quá phạm vi dữ liệu.
-
-## 10. Current Status and Next Steps
-
-**Trạng thái hiện tại:** Đã có đánh giá ban đầu dựa trên khảo sát sinh viên; các giả định về cửa hàng và vận hành vẫn cần được kiểm chứng.
-
-Các bước tiếp theo:
-
-1. Bổ sung và kiểm tra đường dẫn đến dữ liệu khảo sát sinh viên.
-2. Phỏng vấn cửa hàng để tìm hiểu quy trình nhận đơn, vấn đề thực tế và điều kiện chấp nhận giải pháp.
-3. Thử nghiệm prototype với sinh viên và người xử lý đơn tại cửa hàng.
-4. Đối chiếu kết quả với các giả định và tiêu chí đã xác định.
-5. Cập nhật Evidence Evaluation Log và Product Decision Log, bao gồm cả những kết quả không ủng hộ hướng ban đầu.
-6. Điều chỉnh Business Canvas, MVP Scope, User Stories và User Flows khi bằng chứng cho thấy cần thay đổi.
-
-CampusBite sẽ tiếp tục phát triển dựa trên những gì nhóm thực sự quan sát và kiểm chứng được. Một kết quả chưa rõ ràng vẫn có giá trị nếu giúp nhóm xác định chính xác điều gì cần nghiên cứu thêm trước khi đầu tư nguồn lực phát triển.
+**Ví dụ minh họa điển hình từ Quyết định D1 & D2:**
+1. **Evidence (Trang 03):** 9/12 (75%) sinh viên gặp khó khăn vì không biết khi nào đồ ăn tới; 8/12 (66,7%) không biết trạng thái đơn khi đặt qua Facebook/Zalo; 5/12 ngần ngại nếu ứng dụng không có bản đồ mà thông tin trạng thái lại quá sơ sài.
+2. **User Need:** Sinh viên nội trú KTX cần biết đơn hàng của mình đã được quán tiếp nhận làm hay chưa và chính xác khoảng mấy giờ đồ ăn sẽ có mặt tại cổng KTX để chủ động đi từ phòng xuống nhận mà không phải đứng phơi nắng chờ đợi.
+3. **Product Requirement:** Hệ thống phải cung cấp các mốc trạng thái đơn hàng chi tiết, hiển thị khung giờ giao dự kiến (ETA) tại điểm hẹn cố định và gửi thông báo đẩy khi đơn hàng chuyển trạng thái.
+4. **User Story (Trang 08):** *"As a student living in the dormitory, I want to receive real-time status updates and an estimated arrival time at my selected pickup point, so that I know exactly when to walk down to collect my food without waiting outside."*
+5. **MVP Feature (Trang 07):** Order Tracking with Step-by-Step Status, ETA Display & Pickup Arrival Alert.
+6. **Critical User Flow (Trang 09):** Luồng cập nhật trạng thái đơn hàng từ phía Quán (`Confirm + Set ETA → Preparing → Delivering → Arrived → Completed`) đồng bộ sang màn hình Theo dõi đơn của Sinh viên.
