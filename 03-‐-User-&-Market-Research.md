@@ -155,5 +155,5 @@ Từ những bằng chứng và giới hạn nêu trên, nhóm rút ra 4 định
 
 ## 7. Research Artifacts
 Toàn bộ biểu mẫu và dữ liệu thô của đợt khảo sát được lưu trữ công khai để phục vụ việc kiểm tra và đối chiếu:
-* **Biểu mẫu khảo sát sinh viên (Google Form):** [Link khảo sát]
-* **Bảng tổng hợp dữ liệu phản hồi (Raw Data & Charts):** [Link bảng tính tổng hợp phản hồi]
+* **Biểu mẫu khảo sát sinh viên (Google Form):** [Link khảo sát](https://forms.gle/Md7TDKaZpBmJXnRC7)
+* **Bảng tổng hợp dữ liệu phản hồi (Raw Data & Charts):** [Link bảng tính tổng hợp phản hồi](https://docs.google.com/spreadsheets/d/14GrYgdV_YcfOEwOTGumTs8V2pDuwr9h9V3vfj5s3MpA/edit?usp=sharing)
