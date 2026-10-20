@@ -1,278 +1,128 @@
 # 02 - Critical Assumptions & Evidence Plan
 
 ## 1. Purpose
+Trang này xác định những giả định quan trọng có thể ảnh hưởng đến tính khả thi của CampusBite và mô tả kế hoạch kiểm chứng chúng trước khi quyết định phạm vi MVP.
 
-Trang này xác định những giả định quan trọng có thể ảnh hưởng đến tính khả thi của CampusBite và mô tả cách nhóm dự kiến kiểm chứng chúng trước khi quyết định phạm vi MVP.
+Nhóm không xem các giả định dưới đây là sự thật đã được xác nhận. Các phương pháp và tiêu chí trong trang này là kế hoạch định hướng để thu thập và đánh giá bằng chứng thực tế ở giai đoạn nghiên cứu người dùng.
 
-Nhóm không xem các giả định dưới đây là sự thật đã được xác nhận. Các tiêu chí trong kế hoạch là tiêu chí dự kiến để đánh giá kết quả nghiên cứu, không phải kết quả nghiên cứu thực tế.
+---
 
 ## 2. Critical Assumptions
 
 ### 2.1. Assumption A1 - Shop Willingness to Pay
-
-**Giả định:**
-
-Các quán ăn quanh Làng Đại học sẵn sàng trả mức phí dự kiến 1.000 VNĐ cho mỗi đơn hàng hoàn tất để sử dụng CampusBite, nếu ứng dụng giúp họ quản lý đơn hàng thuận tiện và giảm những bất tiện trong quy trình nhận đơn hiện tại.
-
-**Why It Matters:**
-
-Mô hình thu phí trên mỗi đơn hàng có thể trở thành nguồn doanh thu của CampusBite. Nếu các quán không chấp nhận mức phí này, nhóm cần xem xét lại mô hình kinh doanh hoặc giá trị mà ứng dụng cung cấp.
-
-**What We Need to Learn:**
-
-* Các quán đang tiếp nhận và quản lý đơn hàng như thế nào?
-* Những vấn đề nào xuất hiện trong quy trình hiện tại?
-* Các quán có sẵn sàng thử một ứng dụng mới không?
-* Mức phí 1.000 VNĐ/đơn có được chấp nhận không?
-* Những điều kiện nào khiến các quán đồng ý hoặc từ chối trả phí?
-
-**Decision if the Assumption Is Not Supported:**
-
-Nhóm sẽ xem xét điều chỉnh mức phí, thử nghiệm giai đoạn đầu miễn phí để tạo thói quen sử dụng, hoặc đánh giá lại mô hình doanh thu. Nhóm không mặc định rằng việc chuyển phí sang sinh viên sẽ phù hợp nếu chưa có bằng chứng.
+* **Giả định:** Các quán ăn quanh Làng Đại học sẵn sàng trả mức phí dự kiến **1.000 VNĐ cho mỗi đơn hàng hoàn tất** để sử dụng CampusBite, nếu ứng dụng giúp họ gom đơn tập trung, giảm sót đơn và đối soát thanh toán thuận tiện hơn so với nhận đơn thủ công qua Zalo/Facebook.
+* **Why It Matters:** Mô hình thu phí 1.000 VNĐ/đơn hoàn tất là nguồn doanh thu cốt lõi dự kiến của CampusBite. Nếu các quán ăn bình dân (vốn có biên lợi nhuận mỏng) từ chối mức phí này, nhóm buộc phải thay đổi mô hình doanh thu hoặc điều chỉnh lại giá trị cốt lõi cung cấp cho quán.
+* **What We Need to Learn:**
+  * Các quán đang tiếp nhận, ghi chép và quản lý đơn hàng qua Zalo/Facebook như thế nào vào giờ cao điểm?
+  * Tần suất xảy ra các vấn đề như trôi tin nhắn, sót đơn, nhầm món hoặc mất thời gian kiểm tra biên lai chuyển khoản là bao nhiêu?
+  * Các quán từng sử dụng các ứng dụng giao đồ ăn lớn (GrabFood, ShopeeFood) chưa và thái độ của họ đối với việc trả phí hoa hồng như thế nào?
+  * Mức phí cố định 1.000 VNĐ/đơn hoàn tất có được chủ quán chấp nhận không, và đi kèm điều kiện gì?
+* **Decision if the Assumption Is Not Supported:** Nhóm sẽ xem xét miễn phí giai đoạn đầu để xây dựng thói quen sử dụng, chuyển sang thu phí theo gói cố định hàng tháng khi đạt lượng đơn nhất định, hoặc điều chỉnh lại mô hình kinh doanh. Nhóm không mặc định chuyển khoản phí này sang sinh viên nếu chưa có bằng chứng ủng hộ.
 
 ### 2.2. Assumption A2 - Student Acceptance of Fixed Pickup Points
-
-**Giả định:**
-
-Sinh viên chấp nhận nhận đồ ăn tại các điểm giao nhận cố định và theo dõi trạng thái đơn hàng cơ bản, ngay cả khi ứng dụng chưa có bản đồ theo dõi người giao hàng theo thời gian thực, nếu trải nghiệm đặt đồ ăn vẫn thuận tiện và tổng chi phí phù hợp.
-
-**Why It Matters:**
-
-Theo dõi vị trí theo thời gian thực có thể làm tăng độ phức tạp của MVP. Nếu sinh viên chấp nhận điểm nhận cố định và trạng thái đơn cơ bản, nhóm có thể tập trung nguồn lực vào quy trình đặt hàng và xử lý đơn cốt lõi.
-
-**What We Need to Learn:**
-
-* Sinh viên có chấp nhận các điểm nhận đồ ăn cố định không?
-* Những địa điểm nào thuận tiện và an toàn cho việc nhận đồ?
-* Sinh viên cần biết những thông tin nào trong quá trình giao hàng?
-* Trạng thái đơn hàng có đủ để họ chủ động nhận đồ không?
-* Việc thiếu bản đồ theo dõi trực tiếp có khiến họ từ bỏ đơn hàng không?
-
-**Decision if the Assumption Is Not Supported:**
-
-Nhóm sẽ xem xét bổ sung thông tin về thời gian nhận dự kiến, thông báo trạng thái chi tiết hơn hoặc điều chỉnh cách tổ chức điểm nhận. Chỉ cân nhắc theo dõi vị trí theo thời gian thực nếu nghiên cứu cho thấy đây là nhu cầu quan trọng và nhóm có đủ nguồn lực triển khai.
+* **Giả định:** Sinh viên chấp nhận nhận đồ ăn tại **các điểm giao nhận cố định** (cổng KTX, sảnh tòa nhà) và theo dõi tiến độ qua **các mốc trạng thái đơn hàng cơ bản**, ngay cả khi ứng dụng không có bản đồ GPS theo dõi vị trí người giao hàng theo thời gian thực, miễn là chi phí hợp lý và biết được thời gian nhận đồ dự kiến.
+* **Why It Matters:** Việc xây dựng tính năng định vị GPS thời gian thực (real-time tracking) đòi hỏi nỗ lực kỹ thuật lớn, tiêu tốn pin và buộc người giao hàng của quán phải bật định vị liên tục. Nếu sinh viên chấp nhận điểm hẹn cố định kèm trạng thái đơn theo mốc, nhóm có thể giữ cho MVP gọn nhẹ, khả thi và phù hợp với quy định cấm xe lạ vào sâu trong KTX.
+* **What We Need to Learn:**
+  * Hiện tại sinh viên đang nhận đồ ăn ở đâu và gặp bất tiện gì khi chờ người giao hàng gọi điện ở cổng KTX?
+  * Những địa điểm cố định nào quanh KTX/nhà trọ là thuận tiện và quen thuộc nhất để nhận đồ ăn?
+  * Sinh viên thực sự cần thông tin gì trong lúc chờ đợi để chủ động đi từ phòng xuống cổng nhận đồ mà không phải đứng đợi lâu?
+  * Việc không có bản đồ theo dõi di chuyển trực tiếp của người giao hàng có phải là rào cản khiến họ từ bỏ đặt món không?
+* **Decision if the Assumption Is Not Supported:** Nhóm sẽ bổ sung cơ chế hiển thị khung giờ giao dự kiến (Estimated Time of Arrival - ETA), thêm trạng thái thông báo nhắc nhở trước khi đồ ăn tới cổng 3–5 phút, hoặc chuẩn hóa lại danh sách điểm hẹn rõ ràng hơn thay vì lập tức phức tạp hóa MVP bằng bản đồ GPS.
 
 ### 2.3. Assumption A3 - Adoption of a Dedicated App
+* **Giả định:** Sinh viên và các quán ăn địa phương có đủ động lực để cài đặt và sử dụng ứng dụng CampusBite thay thế (hoặc dùng song song) với thói quen nhắn tin qua Facebook và Zalo hiện tại.
+* **Why It Matters:** Đây là giả định nền tảng nhất. Dù quy trình đặt hàng hay mô hình phí có hợp lý đến đâu, sản phẩm vẫn sẽ thất bại nếu cả hai phía (sinh viên và chủ quán) cảm thấy quy trình chat Zalo/Facebook cũ đã "đủ dùng" và ngại cài thêm một ứng dụng mới hoặc ngại thao tác cập nhật trạng thái đơn.
+* **What We Need to Learn:**
+  * Những điểm bất tiện lớn nhất (pain points) mà sinh viên và chủ quán vừa trải qua trong những lần đặt/nhận đơn gần đây qua Zalo/Facebook là gì?
+  * Những bất tiện đó có xảy ra thường xuyên đến mức tạo ra nhu cầu cần một công cụ chuyên biệt không?
+  * Rào cản lớn nhất khiến chủ quán ngại bấm xác nhận/cập nhật đơn trên ứng dụng trong giờ cao điểm (11h00–13h00) là gì?
+  * Lợi ích tối thiểu nào (về giá cả, tốc độ xác nhận, sự rõ ràng của thực đơn) sẽ thuyết phục sinh viên tải và mở ứng dụng?
+* **Decision if the Assumption Is Not Supported:** Nhóm sẽ phân tích sâu nguyên nhân gây cản trở ở từng phía để tối giản hóa tối đa thao tác trên ứng dụng (ví dụ: giảm số bước bấm cho chủ quán), hoặc thu hẹp phạm vi giải quyết vào đúng nhóm quán có lượng đơn giao KTX lớn nhất thay vì làm một nền tảng dàn trải.
 
-**Giả định:**
-
-Sinh viên và quán ăn sẵn sàng sử dụng CampusBite thay cho hoặc song song với Facebook và Zalo nếu ứng dụng giúp tìm quán, đặt món và quản lý đơn hàng thuận tiện hơn.
-
-**Why It Matters:**
-
-Ngay cả khi ứng dụng có các tính năng hữu ích, CampusBite vẫn khó phát triển nếu người dùng không muốn thay đổi thói quen hiện tại. Việc thu hút cả sinh viên và quán ăn là điều cần thiết để hình thành quy trình đặt hàng có người sử dụng ở cả hai phía.
-
-**What We Need to Learn:**
-
-* Người dùng đang hài lòng và chưa hài lòng với quy trình hiện tại ở điểm nào?
-* Những bất tiện nào đủ quan trọng để họ thử một ứng dụng mới?
-* Các quán có sẵn sàng mở ứng dụng và cập nhật trạng thái đơn thường xuyên không?
-* Sinh viên có thể hoàn thành quy trình đặt món mà không cần hỗ trợ trực tiếp không?
-* Điều gì khiến người dùng quay lại hoặc ngừng sử dụng sau lần đầu?
-
-**Decision if the Assumption Is Not Supported:**
-
-Nhóm sẽ tìm hiểu nguyên nhân không sử dụng, điều chỉnh giá trị cốt lõi hoặc thu hẹp phạm vi người dùng và tính năng. Nhóm sẽ tránh mở rộng thành một nền tảng marketplace nhiều chức năng khi chưa chứng minh được nhu cầu đối với quy trình đặt hàng cốt lõi.
+---
 
 ## 3. Prioritization of Assumptions
 
-Nhóm ưu tiên các giả định dựa trên hai tiêu chí:
+Nhóm đánh giá và sắp xếp thứ tự ưu tiên kiểm chứng các giả định dựa trên hai tiêu chí:
+* **Importance:** Mức độ ảnh hưởng đến sự sống còn và hướng đi của sản phẩm nếu giả định bị sai.
+* **Uncertainty:** Mức độ thiếu hụt bằng chứng thực tế ở thời điểm hiện tại.
 
-* **Importance:** Mức độ ảnh hưởng đến tính khả thi của sản phẩm nếu giả định sai.
-* **Uncertainty:** Mức độ chưa chắc chắn do thiếu bằng chứng thực tế.
+| Assumption | Importance | Uncertainty | Priority |
+| :--- | :--- | :--- | :--- |
+| **A1 - Shop Willingness to Pay** | Cao | Cao | **Cao (Số 2)** |
+| **A2 - Fixed Pickup Acceptance** | Cao | Trung bình – Cao | **Cao (Số 3)** |
+| **A3 - Dedicated App Adoption** | Rất cao | Rất cao | **Rất cao (Số 1 - Ưu tiên nhất)** |
 
-| Assumption                   | Importance | Uncertainty   | Priority |
-| ---------------------------- | ---------- | ------------- | -------- |
-| A1 - Shop Willingness to Pay | Cao        | Chưa xác định | Cao      |
-| A2 - Fixed Pickup Acceptance | Cao        | Chưa xác định | Cao      |
-| A3 - Dedicated App Adoption  | Rất cao    | Chưa xác định | Rất cao  |
+**Giả định trọng tâm cần ưu tiên kiểm chứng trước nhất: A3 - Adoption of a Dedicated App.**
+* **Lý do lựa chọn:** A3 là giả định "sống còn" (make-or-break) của toàn bộ dự án. Nếu sinh viên và quán ăn không nhận thấy nỗi đau đủ lớn ở quy trình nhắn tin Zalo/Facebook hiện tại và không có động lực chuyển sang sử dụng một ứng dụng riêng, thì cả cơ chế chọn điểm nhận hàng cố định (A2) lẫn mô hình thu phí 1.000 VNĐ/đơn (A1) đều không còn ý nghĩa. Do đó, nhóm đặt A3 làm trọng tâm xuyên suốt trong quá trình khảo sát và phỏng vấn, đồng thời kết hợp thu thập dữ liệu để kiểm chứng A1 và A2 trong cùng đợt nghiên cứu thực địa.
 
-Bảng này thể hiện đánh giá ban đầu của nhóm, không phải kết quả đo lường thực nghiệm.
-
-**Giả định cần ưu tiên kiểm chứng:** A3 - Adoption of a Dedicated App.
-
-Lý do: nếu sinh viên và quán ăn không có động lực sử dụng một ứng dụng riêng, các tính năng và mô hình thu phí khác sẽ khó tạo ra giá trị thực tế. Nhóm cần xác định liệu CampusBite có giải quyết một vấn đề đủ quan trọng để người dùng thay đổi hoặc bổ sung thói quen hiện tại hay không.
-
-A1 và A2 vẫn cần được kiểm chứng song song trong các hoạt động nghiên cứu phù hợp.
+---
 
 ## 4. Evidence Plan
 
-### 4.1. Evidence Plan for A1 - Shop Willingness to Pay
+### 4.1. Evidence Plan for A3 - Dedicated App Adoption (Primary Focus)
+* **Exact Claim Investigated:** Sinh viên và quán ăn tại Làng Đại học gặp bất tiện đủ lớn khi đặt/nhận đơn qua Zalo, Facebook và sẵn sàng chuyển sang sử dụng ứng dụng chuyên biệt CampusBite.
+* **Why It Matters:** Quyết định trực tiếp việc có nên xây dựng luồng tương tác hai chiều (Student App – Shop App) hay phải thay đổi hoàn toàn cách tiếp cận bài toán.
+* **Existing Evidence:** Quan sát ban đầu cho thấy nhiều sinh viên đặt cơm qua tin nhắn Zalo/Facebook và các hội nhóm KTX, nhưng nhóm chưa có số liệu cụ thể về mức độ hài lòng hay tần suất gặp sự cố của họ.
+* **What Remains Uncertain:** Chưa rõ tần suất xảy ra lỗi (trôi tin nhắn, hết món, chờ đợi lâu) có đủ lớn để vượt qua sự ngại thay đổi thói quen của cả sinh viên và chủ quán hay không.
+* **Research Question:** Những bất tiện thực tế nào trong quy trình đặt/nhận đơn qua mạng xã hội đang gây khó khăn cho sinh viên và chủ quán, và điều kiện nào khiến họ chấp nhận sử dụng CampusBite?
+* **Selected Research Method:** Kết hợp **Khảo sát trực tuyến (Survey)** với sinh viên để đo lường tần suất hành vi/vấn đề trên diện rộng, và **Phỏng vấn bán cấu trúc kết hợp quan sát thực tế (Contextual Interview & Observation)** tại các quán ăn quanh Làng Đại học để hiểu sâu quy trình vận hành giờ cao điểm.
+* **Participants / Sources:**
+  * Sinh viên đang sinh sống tại KTX ĐHQG (Khu A, Khu B) hoặc nhà trọ lân cận, có đặt đồ ăn giao tận nơi.
+  * Chủ quán hoặc người trực tiếp quản lý đơn hàng tại các quán cơm, quán ăn bình dân quanh khu vực Làng Đại học đang nhận đơn qua Zalo/Facebook.
+* **Evaluation Criteria:**
+  * **What evidence would support the assumption (Ủng hộ):** Đa số sinh viên khảo sát (từ 60% trở lên) và phần lớn chủ quán phỏng vấn xác nhận thường xuyên gặp bất tiện với cách nhắn tin thủ công (chờ phản hồi lâu, menu không cập nhật, sót đơn, rối loạn lúc đối soát) VÀ bày tỏ sự sẵn sàng sử dụng ứng dụng chuẩn hóa nếu giữ nguyên mức giá bán tại quán.
+  * **What evidence would challenge the assumption (Bác bỏ):** Phần lớn sinh viên và chủ quán cho biết việc nhắn tin qua Zalo/Facebook hiện tại hoàn toàn trơn tru, không có nhu cầu tách riêng kênh đặt đồ ăn, hoặc chủ quán khẳng định không thể thao tác trên ứng dụng trong giờ bán hàng.
+  * **What result would leave the question unresolved (Chưa thể kết luận):** Sinh viên rất hào hứng muốn dùng ứng dụng để tìm quán và đặt món, nhưng phía chủ quán lại ngần ngại không muốn thay đổi cách nhận đơn (hoặc ngược lại), dẫn đến lệch pha giữa hai nhóm người dùng trên nền tảng.
 
-**Research Question:**
+---
 
-Các quán ăn quanh Làng Đại học có sẵn sàng sử dụng CampusBite và trả 1.000 VNĐ cho mỗi đơn hàng hoàn tất hay không?
+### 4.2. Evidence Plan for A1 - Shop Willingness to Pay
+* **Exact Claim Investigated:** Các quán ăn địa phương quanh Làng Đại học sẵn sàng trả mức phí cố định 1.000 VNĐ cho mỗi đơn hàng hoàn tất qua CampusBite.
+* **Why It Matters:** Kiểm chứng tính khả thi của mô hình doanh thu (Revenue Stream) và định vị lợi thế chi phí thấp so với mức chiết khấu 20–30% của các nền tảng giao đồ ăn lớn.
+* **Existing Evidence:** Nhiều quán ăn nhỏ quanh Làng Đại học không xuất hiện trên các ứng dụng lớn hoặc bán giá trên ứng dụng cao hơn giá tại quán do gánh nặng chiết khấu.
+* **What Remains Uncertain:** Chưa biết biên lợi nhuận mỗi phần ăn sinh viên (25.000 – 35.000 VNĐ) có cho phép chủ quán chi trả 1.000 VNĐ/đơn hay không, và họ đặt ra điều kiện gì trước khi đồng ý trả phí.
+* **Research Question:** Chủ quán đánh giá như thế nào về mức phí 1.000 VNĐ/đơn hoàn tất so với giá trị quản lý đơn mà CampusBite mang lại, và những rào cản nào khiến họ từ chối trả phí?
+* **Selected Research Method:** **Phỏng vấn sâu bán cấu trúc (Semi-structured Interview)** trực tiếp với chủ quán ngoài khung giờ cao điểm, tập trung hỏi về chi phí/hành vi hiện tại và phản ứng trước kịch bản thu phí của CampusBite.
+* **Participants / Sources:** Chủ các quán ăn quanh Làng Đại học có tự tổ chức giao hàng cho sinh viên.
+* **Evaluation Criteria:**
+  * **What evidence would support the assumption (Ủng hộ):** Ít nhất 2/3 số quán được phỏng vấn đánh giá mức phí 1.000 VNĐ/đơn hoàn tất là hợp lý, không làm ảnh hưởng đến giá bán cho sinh viên và sẵn sàng chi trả khi có đơn hàng thực tế từ hệ thống.
+  * **What evidence would challenge the assumption (Bác bỏ):** Đa số các quán từ chối trả bất kỳ khoản phí nào trên mỗi đơn hàng (chỉ chấp nhận dùng miễn phí hoàn toàn) hoặc cho biết sẽ cộng thẳng khoản phí đó vào giá món ăn của sinh viên.
+  * **What result would leave the question unresolved (Chưa thể kết luận):** Chủ quán cho rằng mức phí 1.000 VNĐ/đơn là rẻ và có thể chấp nhận được về mặt con số, nhưng yêu cầu phải được dùng thử miễn phí trong một khoảng thời gian để kiểm chứng lượng đơn hàng thật trước khi cam kết trả tiền.
 
-**Existing Evidence:**
+---
 
-Hiện tại, nhóm có hiểu biết ban đầu rằng một số quán tiếp nhận đơn qua Facebook và Zalo. Tuy nhiên, nhóm chưa có đủ bằng chứng để kết luận các quán gặp vấn đề nghiêm trọng hoặc sẵn sàng trả phí cho giải pháp mới.
+### 4.3. Evidence Plan for A2 - Fixed Pickup Acceptance
+* **Exact Claim Investigated:** Sinh viên chấp nhận nhận đồ ăn tại các điểm giao nhận cố định (cổng KTX/sảnh tòa nhà) và theo dõi đơn qua các mốc trạng thái cơ bản mà không cần bản đồ GPS theo dõi người giao hàng theo thời gian thực.
+* **Why It Matters:** Giúp xác định phạm vi kỹ thuật của MVP, tránh việc đầu tư nguồn lực vào tính năng bản đồ định vị phức tạp nếu các mốc trạng thái đơn và điểm hẹn cố định đã giải quyết đúng nhu cầu thực tế.
+* **Existing Evidence:** Nội quy KTX ĐHQG không cho phép người lạ và xe giao hàng chạy vào tận phòng; sinh viên vốn đã có thói quen xuống cổng hoặc chân tòa nhà để lấy đồ ăn/hàng hóa.
+* **What Remains Uncertain:** Chưa rõ nếu thiếu bản đồ GPS trực tiếp, chỉ dựa vào trạng thái đơn (`Preparing → Delivering → Completed`), sinh viên có cảm thấy bị động hoặc lo lắng khi canh thời gian xuống cổng nhận đồ hay không.
+* **Research Question:** Sinh viên cần những thông tin cụ thể nào trong quá trình chờ giao hàng để cảm thấy yên tâm nhận đồ tại điểm hẹn cố định mà không cần theo dõi vị trí GPS trực tiếp?
+* **Selected Research Method:** **Khảo sát định lượng kết hợp câu hỏi tình huống (Survey & Scenario-based Questions)** với sinh viên về thói quen nhận hàng tại KTX và mức độ ưu tiên thông tin khi theo dõi đơn hàng.
+* **Participants / Sources:** Sinh viên đang ở tại KTX (Khu A, Khu B) và khu trọ quanh Làng Đại học có thói quen đặt đồ ăn giao tới nơi ở.
+* **Evaluation Criteria:**
+  * **What evidence would support the assumption (Ủng hộ):** Từ 70% sinh viên trở lên đồng ý rằng việc chọn điểm nhận cố định là thuận tiện VÀ việc nhận thông báo theo mốc trạng thái đơn là đủ để họ chủ động xuống lấy đồ mà không bắt buộc phải có bản đồ GPS thời gian thực.
+  * **What evidence would challenge the assumption (Bác bỏ):** Đa số sinh viên cho rằng việc không nhìn thấy vị trí di chuyển trực tiếp của shipper trên bản đồ khiến họ không thể canh giờ xuống cổng và sẽ không sử dụng ứng dụng.
+  * **What result would leave the question unresolved (Chưa thể kết luận):** Sinh viên hoàn toàn đồng ý với điểm nhận cố định và không đòi hỏi phải có bản đồ GPS, nhưng phản hồi rằng các trạng thái cơ bản là chưa đủ rõ ràng — yêu cầu phải có thêm **thời gian giao dự kiến (ETA)** hoặc **thông báo báo trước vài phút khi shipper sắp tới cổng**.
 
-**Evidence Gap:**
-
-Chưa xác định được mức độ bất tiện của quy trình hiện tại, giá trị mà quán kỳ vọng và mức phí mà quán chấp nhận trong điều kiện sử dụng thực tế.
-
-**Method:**
-
-* Phỏng vấn bán cấu trúc với chủ quán hoặc người quản lý.
-* Cho người tham gia trải nghiệm nguyên mẫu nhận đơn.
-* Yêu cầu họ thực hiện các thao tác nhận đơn, xác nhận và cập nhật trạng thái.
-* Trao đổi về mức phí 1.000 VNĐ/đơn và các điều kiện ảnh hưởng đến quyết định sử dụng.
-
-**Participants:**
-
-Các quán ăn quanh Làng Đại học có hoạt động kinh doanh thực tế, có khả năng tự giao hàng hoặc bố trí người giao hàng, và hiện tiếp nhận đơn qua Facebook, Zalo hoặc các kênh tương tự.
-
-**Recruitment:**
-
-* Đến trực tiếp các quán để xin phỏng vấn.
-* Liên hệ qua trang Facebook hoặc Zalo của quán.
-* Tiếp cận qua nhóm cộng đồng kinh doanh địa phương và giới thiệu từ người quen.
-
-**Planned Evaluation Criteria:**
-
-Giả định được xem là có tín hiệu hỗ trợ ban đầu nếu ít nhất 2/3 quán được phỏng vấn đồng ý thử nghiệm ứng dụng với mức phí dự kiến 1.000 VNĐ/đơn hoàn tất và không phát hiện trở ngại lớn trong quy trình xử lý đơn.
-
-**Limitations:**
-
-* Mẫu phỏng vấn nhỏ, không đại diện cho toàn bộ các quán.
-* Ý định đồng ý trả phí không đảm bảo hành vi sử dụng thực tế.
-* Nguyên mẫu chưa phản ánh đầy đủ điều kiện vận hành của ứng dụng hoàn chỉnh.
-
-**Next Step if Unresolved:**
-
-Phỏng vấn thêm quán, kiểm tra các điều kiện sử dụng và cân nhắc thử nghiệm các mức phí khác nhau.
-
-### 4.2. Evidence Plan for A2 - Fixed Pickup Acceptance
-
-**Research Question:**
-
-Sinh viên có thể hoàn thành quy trình đặt món và chấp nhận nhận đồ ăn tại điểm cố định mà không cần theo dõi người giao hàng theo thời gian thực hay không?
-
-**Existing Evidence:**
-
-Nhóm đã xác định rằng điều kiện giao nhận trong khu vực ký túc xá có thể hạn chế việc giao hàng đến tận vị trí của sinh viên. Tuy nhiên, mức độ chấp nhận điểm nhận cố định và nhu cầu theo dõi trực tiếp chưa được xác nhận.
-
-**Evidence Gap:**
-
-Chưa biết sinh viên cần thông tin gì để cảm thấy đủ yên tâm về đơn hàng và việc nhận đồ ăn.
-
-**Method:**
-
-* Thử nghiệm khả năng sử dụng nguyên mẫu với sinh viên.
-* Yêu cầu người tham gia tìm quán, chọn món, tạo đơn và chọn điểm nhận.
-* Cho người tham gia theo dõi các trạng thái `Preparing → Delivering → Delivered`.
-* Phỏng vấn sau thử nghiệm về mức độ dễ hiểu, thông tin còn thiếu và mức độ chấp nhận việc không có bản đồ theo dõi trực tiếp.
-
-**Participants:**
-
-Sinh viên học tập tại khu vực Làng Đại học, sống trong ký túc xá hoặc nhà trọ lân cận và có kinh nghiệm đặt đồ ăn giao tận nơi.
-
-**Recruitment:**
-
-* Tiếp cận sinh viên qua bạn bè và người quen.
-* Đăng lời mời tham gia trong các nhóm sinh viên hoặc nhóm ký túc xá phù hợp.
-* Nhờ người tham gia giới thiệu thêm người có đặc điểm phù hợp.
-
-**Planned Evaluation Criteria:**
-
-Giả định được xem là có tín hiệu hỗ trợ ban đầu nếu ít nhất 7/10 sinh viên hoàn thành quy trình đặt món trong thử nghiệm và cho biết trạng thái đơn hàng cùng điểm nhận cố định cung cấp đủ thông tin cho họ.
-
-**Limitations:**
-
-* Số lượng người tham gia nhỏ.
-* Thử nghiệm nguyên mẫu không phản ánh đầy đủ trải nghiệm giao hàng thật.
-* Kết quả có thể bị ảnh hưởng bởi bối cảnh thử nghiệm và cách hướng dẫn.
-
-**Next Step if Unresolved:**
-
-Bổ sung thông tin trạng thái hoặc thời gian nhận dự kiến, điều chỉnh cách trình bày điểm nhận và thử nghiệm lại.
-
-### 4.3. Evidence Plan for A3 - Dedicated App Adoption
-
-**Research Question:**
-
-Sinh viên và quán ăn có sẵn sàng sử dụng CampusBite thay cho hoặc song song với Facebook và Zalo trong các đơn hàng thực tế hay không?
-
-**Existing Evidence:**
-
-Nhóm có định hướng rằng Facebook và Zalo đang được sử dụng để liên hệ và đặt món. Tuy nhiên, nhóm chưa có đủ dữ liệu để xác định mức độ không hài lòng với các kênh hiện tại hoặc mức độ sẵn sàng chuyển sang ứng dụng mới.
-
-**Evidence Gap:**
-
-Chưa xác định được động lực sử dụng, rào cản chuyển đổi và khả năng duy trì thói quen sử dụng CampusBite của cả sinh viên lẫn quán ăn.
-
-**Method:**
-
-* Phỏng vấn sinh viên và chủ quán về hành vi hiện tại.
-* Cho sinh viên thử tìm quán và tạo đơn trên nguyên mẫu.
-* Cho quán thử nhận và xử lý đơn trên nguyên mẫu.
-* Nếu điều kiện cho phép, thực hiện thử nghiệm nhỏ với đơn hàng thực tế.
-* Ghi nhận người dùng có hoàn thành tác vụ, gặp khó khăn ở bước nào và có quay lại sử dụng hay không.
-
-**Participants:**
-
-* Sinh viên tại khu vực Làng Đại học, sống trong ký túc xá hoặc nhà trọ lân cận và đã từng đặt đồ ăn qua Facebook hoặc Zalo.
-* Các quán ăn trong khu vực có khả năng tự giao hàng và đang tiếp nhận đơn qua những kênh trực tuyến tương tự.
-
-**Recruitment:**
-
-* Mạng lưới sinh viên, bạn bè và người quen.
-* Nhóm sinh viên và cộng đồng ký túc xá.
-* Tiếp cận trực tiếp quán ăn hoặc qua kênh liên hệ của quán.
-* Giới thiệu từ những người đã tham gia nghiên cứu.
-
-**Planned Evaluation Criteria:**
-
-Giả định được xem là có tín hiệu hỗ trợ ban đầu nếu thử nghiệm đạt các tiêu chí dự kiến sau:
-
-* Có ít nhất 20 sinh viên tham gia thử nghiệm.
-* Ít nhất 12/20 sinh viên thực hiện được ít nhất một đơn hàng thực tế.
-* Ít nhất 2/3 số quán tham gia thực sự nhận và xử lý đơn trên CampusBite.
-* Có dấu hiệu sinh viên quay lại sử dụng sau lần đầu.
-
-Các tiêu chí trên là ngưỡng đánh giá dự kiến, không phải kết quả đã đạt được.
-
-**Limitations:**
-
-* Quy mô và thời gian thử nghiệm nhỏ.
-* Kết quả có thể chịu ảnh hưởng bởi sự mới lạ của sản phẩm hoặc sự hỗ trợ từ nhóm phát triển.
-* Một thử nghiệm ngắn chưa đủ để kết luận về khả năng duy trì người dùng lâu dài.
-
-**Next Step if Unresolved:**
-
-Phỏng vấn người không sử dụng hoặc bỏ dở, xác định nguyên nhân và điều chỉnh giá trị cốt lõi, quy trình hoặc phạm vi MVP trước khi thử nghiệm lại.
+---
 
 ## 5. Research Ethics and Data Handling
+Trong quá trình thu thập dữ liệu, nhóm tuân thủ các nguyên tắc sau:
+* Giải thích rõ mục đích học tập và nghiên cứu của môn học trước khi tiến hành khảo sát hoặc phỏng vấn.
+* Chỉ thu thập những thông tin phục vụ trực tiếp cho việc tìm hiểu hành vi đặt/xử lý đơn hàng.
+* Xin phép sự đồng ý của người tham gia trước khi ghi chép, chụp ảnh hiện trường hoặc lưu trữ thông tin.
+* Bảo mật thông tin cá nhân của sinh viên và các số liệu kinh doanh nhạy cảm của quán ăn.
+* Phân biệt minh bạch giữa: (1) hành vi người dùng đã làm trong quá khứ, (2) ý định họ nói sẽ làm trong tương lai, (3) quan sát trực tiếp của nhóm, và (4) nhận định chủ quan của nhóm phát triển.
 
-Trong quá trình nghiên cứu, nhóm dự kiến:
-
-* Giải thích mục đích nghiên cứu trước khi phỏng vấn hoặc thử nghiệm.
-* Chỉ thu thập thông tin cần thiết cho mục tiêu nghiên cứu.
-* Xin phép trước khi ghi âm, chụp ảnh hoặc lưu lại nội dung trao đổi.
-* Không công khai thông tin cá nhân hoặc thông tin kinh doanh nhạy cảm nếu chưa được đồng ý.
-* Phân biệt rõ ý kiến người tham gia, quan sát thực tế và nhận định của nhóm.
-* Không trình bày các giả định hoặc tiêu chí dự kiến như kết quả nghiên cứu đã được xác nhận.
+---
 
 ## 6. Decision Rules
+Sau khi thu thập bằng chứng ở giai đoạn nghiên cứu, nhóm sẽ đối chiếu kết quả thực tế với các tiêu chí trên để ra một trong bốn quyết định cho từng giả định:
 
-Sau mỗi hoạt động nghiên cứu, nhóm sẽ đánh giá từng giả định theo bốn hướng:
-
-| Decision            | Meaning                                                                 |
-| ------------------- | ----------------------------------------------------------------------- |
-| Keep                | Bằng chứng hiện có ủng hộ giả định và chưa phát hiện trở ngại lớn       |
-| Revise              | Giả định có cơ sở nhưng cần điều chỉnh nội dung hoặc phạm vi            |
-| Reject              | Bằng chứng cho thấy giả định không phù hợp trong bối cảnh đã nghiên cứu |
-| Investigate Further | Bằng chứng chưa đủ, mâu thuẫn hoặc chưa phản ánh hành vi thực tế        |
-
-Nhóm sẽ ghi lại bằng chứng, giới hạn của nghiên cứu và lý do ra quyết định để bảo đảm các thay đổi về sản phẩm có thể truy vết.
-
-## 7. Current Status
-
-**Trạng thái:** Đã xác định các giả định quan trọng và xây dựng kế hoạch kiểm chứng ban đầu.
-
-* A1: Chưa xác nhận mức phí mà các quán chấp nhận.
-* A2: Chưa xác nhận mức độ chấp nhận điểm nhận cố định và trạng thái đơn cơ bản.
-* A3: Chưa xác nhận mức độ sẵn sàng sử dụng ứng dụng riêng.
-* Các phương pháp nghiên cứu và tiêu chí đánh giá hiện là kế hoạch dự kiến.
-* Kết quả nghiên cứu thực tế sẽ được cập nhật trong trang `03 - User & Market Research`.
-* Quyết định thay đổi sản phẩm sẽ được ghi nhận trong trang `05 - Evidence Evaluation & Product Decisions`.
+| Decision | Meaning |
+| :--- | :--- |
+| **Keep** | Bằng chứng thực tế ủng hộ mạnh mẽ giả định; giữ nguyên định hướng để đưa vào thiết kế MVP. |
+| **Revise** | Giả định có cơ sở đúng một phần nhưng phát sinh điều kiện mới hoặc điểm nghẽn phụ; giữ định hướng chung nhưng phải điều chỉnh lại tính năng, quy trình hoặc mô hình. |
+| **Reject** | Bằng chứng thực tế bác bỏ giả định; loại bỏ tính năng hoặc thay đổi hướng tiếp cận. |
+| **Investigate Further** | Bằng chứng thu được còn mâu thuẫn, mẫu chưa đủ đại diện hoặc chỉ mới dừng ở lời hứa tương lai; cần kiểm chứng thêm ở giai đoạn tiếp theo. |
