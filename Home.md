@@ -92,7 +92,7 @@ Kết quả nghiên cứu sẽ được sử dụng để đánh giá, điều c
 * **Research Evidence:** [Google Sheets — Research Data & Charts](https://docs.google.com/spreadsheets/d/14GrYgdV_YcfOEwOTGumTs8V2pDuwr9h9V3vfj5s3MpA/edit?usp=sharing)
 * **Figma Design & Interactive Prototype:** [CampusBite Figma Prototype](https://www.figma.com/design/2Y21l0UMCQif6ZENJBYrqA/Untitled?node-id=104-6597)
 * **Behance Case Study:** [Sẽ cập nhật sau khi xuất bản Behance]
-* **Product Landing Page:** [Sẽ cập nhật link Landing Page công khai của nhóm]
+* **Product Landing Page:** [campusbite-team.github.io/CampusBite](https://campusbite-team.github.io/CampusBite/)
 
 ## 9. Trạng thái dự án (Project Status)
 

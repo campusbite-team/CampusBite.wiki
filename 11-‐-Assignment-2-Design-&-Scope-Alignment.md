@@ -13,6 +13,7 @@ Trang này ghi nhận toàn bộ quá trình chuyển hóa từ tài liệu **Pr
   1. `CampusBite · Assignment 2`: Lưu trữ bộ màn hình thiết kế gốc và Design System.
   2. `02 · Interactive Prototype`: Tập trung **42 màn hình** (41 màn hình thiết kế riêng biệt + 1 bản sao chuyên biệt `S08 · Đơn #8842 [QR]` để tách luồng COD/QR không xung đột dây) với **4 Flow Starting Points**.
   3. `03 · Behance Case Study`: Bộ **10 frames** trình bày Case Study tiếng Việt (`00 · Behance Cover` + Slides `01`–`09`).
+* **Product Landing Page:** [campusbite-team.github.io/CampusBite](https://campusbite-team.github.io/CampusBite/) *(triển khai công khai qua GitHub Pages)*.
 
 ---
 
@@ -30,7 +31,7 @@ Trong quá trình thiết kế UI/UX và chạy thử tương tác đầu-cuối
 
 ### Những quyết định từ Assignment 1 được giữ nguyên 100%
 Dựa trên bằng chứng khảo sát (`n = 12`) tại [05 - Evidence Evaluation](05-%E2%80%90-Evidence-Evaluation-&-Product-Decisions) và [07 - MVP Scope](07-%E2%80%90-Impact%E2%80%90Effort-Matrix-%26-MVP-Scope), Assignment 2 **tiếp tục loại trừ** 5 hạng mục sau để giữ MVP khả thi cho Assignment 3:
-1. **Không làm bản đồ Live GPS theo dõi tài xế (`D2`):** Thay bằng **Điểm nhận cố định (`Cổng B2 · KTX khu B`) + 5 mốc trạng thái + chọn nhanh ETA `15 / 20 / 30 phút`**.
+1. **Không làm bản đồ Live GPS theo dõi tài xế (`D2`):** Thay bằng **Điểm nhận cố định (`Cổng B2 · KTX khu B`, cùng các điểm hẹn cố định tại khu phòng trọ & chung cư quanh Làng Đại học) + 5 mốc trạng thái + chọn nhanh ETA `15 / 20 / 30 phút`**. *(Làm rõ sự đồng bộ với Landing Page: ngoài sinh viên nội trú KTX, CampusBite phục vụ cả sinh viên ở phòng trọ và chung cư quanh Làng Đại học — giao tới cổng/sảnh điểm hẹn cố định của khu trọ/chung cư mà không cần Live GPS).*
 2. **Không làm hệ thống Rating/Review & Bình luận (`D4`):** Chỉ `1/12 (8,3%)` sinh viên khảo sát quan tâm đến tính năng này.
 3. **Không tích hợp Payment Gateway / Ví điện tử tự động (`F14`):** Dùng mã QR chuyển khoản tĩnh gắn theo mã đơn (`CB8842`) kết hợp COD và đối soát thủ công (`H11`).
 4. **Không làm hệ thống thu phí tự động `1.000 VNĐ/đơn` (`D5`):** Giả định A1 chưa được phỏng vấn chủ quán để xác nhận; MVP chỉ dừng ở việc đếm đơn hoàn tất.
