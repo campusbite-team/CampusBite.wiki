@@ -54,6 +54,8 @@ Kế hoạch được xây dựng dựa trên phạm vi MVP hiện tại, các u
 
 **Tiêu chí hoàn thành:** Nhóm thống nhất được cách triển khai các luồng chính và có đủ cơ sở kỹ thuật để bắt đầu xây dựng chức năng. Không yêu cầu hoàn thiện UI hoặc thiết kế hệ thống ở mức sản phẩm thương mại.
 
+> **Cập nhật triển khai Phase 2 (Assignment 2):** Chi tiết các quyết định thiết kế, điều chỉnh phạm vi từ A1 → A2, Design System và truy vết 42 màn hình Figma xem tại [11 - Assignment 2: Design Decisions & Scope Alignment](https://github.com/campusbite-team/CampusBite/wiki/11-%E2%80%90-Assignment-2-Design-&-Scope-Alignment); kết quả kiểm thử prototype và cải tiến giao diện xem tại [12 - Usability Testing & Design Iteration](https://github.com/campusbite-team/CampusBite/wiki/12-%E2%80%90-Usability-Testing-&-Design-Iteration).
+
 ### Phase 3 — Core Ordering Flow
 
 **Mục tiêu:** Xây dựng luồng đặt đơn cơ bản dành cho sinh viên.
@@ -139,7 +141,7 @@ Các milestone đại diện cho những kết quả lớn của dự án. Task 
 
 Khi một quyết định sản phẩm thay đổi, nhóm rà soát các task liên quan và điều chỉnh thứ tự ưu tiên, phạm vi hoặc tiêu chí hoàn thành tương ứng.
 
-**GitHub Project Board:** [Bổ sung link bảng quản lý công việc của nhóm]
+**GitHub Project Board:** [CampusBite Project #5](https://github.com/orgs/campusbite-team/projects/5)
 
 ## 6. Nguyên tắc điều chỉnh kế hoạch
 

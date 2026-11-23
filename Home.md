@@ -72,25 +72,32 @@ Kết quả nghiên cứu sẽ được sử dụng để đánh giá, điều c
 
 ## 7. Tài liệu dự án (Project Documentation)
 
-1. [[Project Direction & Mobile Rationale](https://github.com/campusbite-team/CampusBite/wiki/01-%E2%80%90-Project-Direction-&-Mobile-Rationale)](Project-Direction-&-Mobile-Rationale)
-2. [[Critical Assumptions & Evidence Plan](https://github.com/campusbite-team/CampusBite/wiki/02-%E2%80%90-Critical-Assumptions-&-Evidence-Plan)](Critical-Assumptions-&-Evidence-Plan)
-3. [[User & Market Research](https://github.com/campusbite-team/CampusBite/wiki/03-%E2%80%90-User-&-Market-Research)](User-&-Market-Research)
-4. [[Existing Solutions & Alternatives](https://github.com/campusbite-team/CampusBite/wiki/04-%E2%80%90-Existing-Solutions-&-Alternatives)](Existing-Solutions-&-Alternatives)
-5. [[Evidence Evaluation & Product Decisions](https://github.com/campusbite-team/CampusBite/wiki/05-%E2%80%90-Evidence-Evaluation-&-Product-Decisions)](Evidence-Evaluation-&-Product-Decisions)
-6. [[Business Canvas](https://github.com/campusbite-team/CampusBite/wiki/06-%E2%80%90-Business-Canvas)](Business-Canvas)
-7. [[Impact–Effort Matrix & MVP Scope](https://github.com/campusbite-team/CampusBite/wiki/07-%E2%80%90-Impact%E2%80%90Effort-Matrix-&-MVP-Scope)](Impact-Effort-Matrix-&-MVP-Scope)
-8. [[User Stories](https://github.com/campusbite-team/CampusBite/wiki/08-%E2%80%90-User-Stories)](User-Stories)
-9. [[Critical User Flows](https://github.com/campusbite-team/CampusBite/wiki/09-%E2%80%90-Critical-User-Flows)](Critical-User-Flows)
-10. [[Project Plan](https://github.com/campusbite-team/CampusBite/wiki/10-%E2%80%90-Project-Plan)](Project-Plan)
+1. [01 - Project Direction & Mobile Rationale](https://github.com/campusbite-team/CampusBite/wiki/01-%E2%80%90-Project-Direction-&-Mobile-Rationale)
+2. [02 - Critical Assumptions & Evidence Plan](https://github.com/campusbite-team/CampusBite/wiki/02-%E2%80%90-Critical-Assumptions-&-Evidence-Plan)
+3. [03 - User & Market Research](https://github.com/campusbite-team/CampusBite/wiki/03-%E2%80%90-User-&-Market-Research)
+4. [04 - Existing Solutions & Alternatives](https://github.com/campusbite-team/CampusBite/wiki/04-%E2%80%90-Existing-Solutions-&-Alternatives)
+5. [05 - Evidence Evaluation & Product Decisions](https://github.com/campusbite-team/CampusBite/wiki/05-%E2%80%90-Evidence-Evaluation-&-Product-Decisions)
+6. [06 - Business Canvas](https://github.com/campusbite-team/CampusBite/wiki/06-%E2%80%90-Business-Canvas)
+7. [07 - Impact–Effort Matrix & MVP Scope](https://github.com/campusbite-team/CampusBite/wiki/07-%E2%80%90-Impact%E2%80%90Effort-Matrix-&-MVP-Scope)
+8. [08 - User Stories](https://github.com/campusbite-team/CampusBite/wiki/08-%E2%80%90-User-Stories)
+9. [09 - Critical User Flows](https://github.com/campusbite-team/CampusBite/wiki/09-%E2%80%90-Critical-User-Flows)
+10. [10 - Project Plan](https://github.com/campusbite-team/CampusBite/wiki/10-%E2%80%90-Project-Plan)
+11. [11 - Assignment 2: Design Decisions & Scope Alignment (A1 → A2)](https://github.com/campusbite-team/CampusBite/wiki/11-%E2%80%90-Assignment-2-Design-&-Scope-Alignment)
+12. [12 - Usability Testing & Design Iteration](https://github.com/campusbite-team/CampusBite/wiki/12-%E2%80%90-Usability-Testing-&-Design-Iteration)
 
 ## 8. Tài nguyên dự án (Project Resources)
 
-* **GitHub Organization:** [link](https://github.com/campusbite-team)
-* **GitHub Project:** [link](https://github.com/orgs/campusbite-team/projects/5)
-* **Research Evidence:** [link](https://docs.google.com/spreadsheets/d/14GrYgdV_YcfOEwOTGumTs8V2pDuwr9h9V3vfj5s3MpA/edit?usp=sharing)
+* **GitHub Organization:** [campusbite-team](https://github.com/campusbite-team)
+* **GitHub Project:** [CampusBite Project #5](https://github.com/orgs/campusbite-team/projects/5)
+* **Research Evidence:** [Google Sheets — Research Data & Charts](https://docs.google.com/spreadsheets/d/14GrYgdV_YcfOEwOTGumTs8V2pDuwr9h9V3vfj5s3MpA/edit?usp=sharing)
+* **Figma Design & Interactive Prototype:** [CampusBite Figma Prototype](https://www.figma.com/design/2Y21l0UMCQif6ZENJBYrqA/Untitled?node-id=104-6597)
+* **Behance Case Study:** [Sẽ cập nhật sau khi xuất bản Behance]
+* **Product Landing Page:** [Sẽ cập nhật link Landing Page công khai của nhóm]
 
 ## 9. Trạng thái dự án (Project Status)
 
-CampusBite hiện đang trong giai đoạn nghiên cứu và xác định nền tảng sản phẩm. Các giả thuyết, định hướng giải pháp và chức năng dự kiến có thể được điều chỉnh khi nhóm thu thập và đánh giá thêm bằng chứng.
+CampusBite đã hoàn thành giai đoạn Product Discovery & Foundation (Assignment 1) và đang ở giai đoạn **Assignment 2 – Product Design, Prototyping, and Validation**:
 
-Mục tiêu của nhóm không phải chứng minh rằng ý tưởng ban đầu luôn đúng, mà là xác định giải pháp phù hợp nhất với nhu cầu thực tế của người dùng và khả năng thực hiện trong phạm vi môn học. Welcome to the CampusBite wiki!
+* Đã hoàn thiện Design System tái sử dụng (38 Variables, 14 Text Styles, 60 Components `CB/*`, 17 Lucide Icons) và 41 màn hình UI (42 frames Interactive Prototype trên trang `02 · Interactive Prototype` với 4 luồng tương tác khép kín).
+* Đang tiến hành kiểm thử khả năng sử dụng (Usability Testing) với tối thiểu 3 người dùng ngoài nhóm (`P1–P3`) để phát hiện điểm nghẽn và cải tiến giao diện thực tế trước khi xuất bản Behance Case Study và hoàn thiện Product Landing Page.
+* Mọi thay đổi từ Assignment 1 sang Assignment 2 đều được ghi nhận minh bạch tại trang **11 - Assignment 2: Design Decisions & Scope Alignment**, đảm bảo tính nhất quán và khả năng triển khai cho Assignment 3.
