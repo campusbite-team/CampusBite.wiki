@@ -83,7 +83,6 @@ Kết quả nghiên cứu sẽ được sử dụng để đánh giá, điều c
 9. [09 - Critical User Flows](https://github.com/campusbite-team/CampusBite/wiki/09-%E2%80%90-Critical-User-Flows)
 10. [10 - Project Plan](https://github.com/campusbite-team/CampusBite/wiki/10-%E2%80%90-Project-Plan)
 11. [11 - Assignment 2: Design Decisions & Scope Alignment (A1 → A2)](https://github.com/campusbite-team/CampusBite/wiki/11-%E2%80%90-Assignment-2-Design-&-Scope-Alignment)
-12. [12 - Usability Testing & Design Iteration](https://github.com/campusbite-team/CampusBite/wiki/12-%E2%80%90-Usability-Testing-&-Design-Iteration)
 
 ## 8. Tài nguyên dự án (Project Resources)
 
@@ -99,5 +98,5 @@ Kết quả nghiên cứu sẽ được sử dụng để đánh giá, điều c
 CampusBite đã hoàn thành giai đoạn Product Discovery & Foundation (Assignment 1) và đang ở giai đoạn **Assignment 2 – Product Design, Prototyping, and Validation**:
 
 * Đã hoàn thiện Design System tái sử dụng (38 Variables, 14 Text Styles, 60 Components `CB/*`, 17 Lucide Icons) và 41 màn hình UI (42 frames Interactive Prototype trên trang `02 · Interactive Prototype` với 4 luồng tương tác khép kín).
-* Đang tiến hành kiểm thử khả năng sử dụng (Usability Testing) với tối thiểu 3 người dùng ngoài nhóm (`P1–P3`) để phát hiện điểm nghẽn và cải tiến giao diện thực tế trước khi xuất bản Behance Case Study và hoàn thiện Product Landing Page.
+* Kết quả đánh giá nguyên mẫu và các cải tiến thiết kế (`Before → After`) được trình bày trực tiếp trong **Behance Case Study** để tách biệt rạch ròi với phần tài liệu giới thiệu dự án trên Wiki.
 * Mọi thay đổi từ Assignment 1 sang Assignment 2 đều được ghi nhận minh bạch tại trang **11 - Assignment 2: Design Decisions & Scope Alignment**, đảm bảo tính nhất quán và khả năng triển khai cho Assignment 3.

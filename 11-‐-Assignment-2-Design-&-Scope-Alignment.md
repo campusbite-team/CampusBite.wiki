@@ -131,4 +131,4 @@ Nhằm tuân thủ quy định liêm chính học thuật của môn học, nhó
 * **Phần do nhóm tự thực hiện, kiểm chứng và chịu trách nhiệm hoàn toàn:**
   * Toàn bộ dữ liệu khảo sát sinh viên (`n = 12`) và quan sát thực địa tại Làng Đại học (thực hiện từ giai đoạn Assignment 1).
   * Các quyết định thiết kế sản phẩm, chỉnh sửa ranh giới vai trò giữa Sinh viên và Quán ăn, rà soát từng màn hình và từng tương tác trên Figma Desktop.
-  * Hoạt động **Usability Testing trực tiếp với `≥ 3` người dùng ngoài nhóm (`P1–P3`)**, thu thập phản hồi thật và quyết định chỉnh sửa thiết kế (tài liệu hóa trung thực tại trang [12 - Usability Testing & Design Iteration](12-%E2%80%90-Usability-Testing-&-Design-Iteration)).
+  * Hoạt động **đánh giá nguyên mẫu trực tiếp trên Figma Prototype với người dùng ngoài nhóm (`P1`)**, thu thập phản hồi thật và triển khai 3 cải tiến giao diện (`Before → After`) trên Figma (trình bày chi tiết trong **Behance Case Study**).
